@@ -39,8 +39,7 @@
   --t-other:#A8B6B8; --t-other-bg:#243032;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.7 var(--sans)}
 .shell{display:grid;grid-template-columns:minmax(0,1fr);max-width:1240px;margin:0 auto;padding-inline:16px}
 @media (min-width:1080px){.shell{grid-template-columns:290px minmax(0,1fr);gap:48px;padding-inline:32px}}
@@ -113,9 +112,9 @@ nav.toc a.active{color:var(--accent);background:var(--accent-soft)}
 </head>
 <body>
 <div class="shell">
-<aside class="side" id="toc" aria-label="Mục lục"><div class="drawer-head"><button type="button">Đóng</button></div><nav class="toc"><p class="toc-title">Mục lục</p><ol><li class="intro"><a href="#nhan-nguon-oc-truoc">Nhãn nguồn — đọc trước</a></li><li class="intro"><a href="#ban-o">Bản đồ</a></li><li class="part"><a href="#1-ngan-hang-kiem-tien-bang-cach-nao-nen">1. Ngân hàng kiếm tiền bằng cách nào</a><ol><li><a href="#11-mot-cau">1.1 Một câu</a></li><li><a href="#12-ieu-lam-ngan-hang-khac-moi-nganh-khac">1.2 Điều làm ngân hàng khác mọi ngành khác</a></li><li><a href="#13-tu-nguyen-lieu-en-loi-nhuan-bay-tang">1.3 Từ nguyên liệu đến lợi nhuận — bảy tầng</a></li></ol></li><li class="part"><a href="#2-bang-can-oi-cua-mot-ngan-hang-nen">2. Bảng cân đối của một ngân hàng</a><ol><li><a href="#21-hai-ben-cua-bang">2.1 Hai bên của bảng</a></li><li><a href="#22-hai-khai-niem-la-mau-so-cua-moi-ty-le">2.2 Hai khái niệm là mẫu số của mọi tỷ lệ</a></li><li><a href="#23-ty-trong-e-co-cam-giac-ve-o-lon">2.3 Tỷ trọng để có cảm giác về độ lớn</a></li></ol></li><li class="part"><a href="#3-muoi-mot-quy-trinh-nghiep-vu-va-chi-so-cua-tung-quy-trinh">3. Mười một quy trình nghiệp vụ và chỉ số của từng quy trình</a><ol><li><a href="#31-huy-ong-von-funding-deposit-taking">3.1 Huy động vốn (Funding / Deposit taking)</a></li><li><a href="#32-cap-tin-dung-credit-origination-underwriting">3.2 Cấp tín dụng (Credit origination &amp; underwriting)</a></li><li><a href="#33-quan-ly-chat-luong-tai-san-asset-quality-collection">3.3 Quản lý chất lượng tài sản (Asset quality &amp; collection)</a></li><li><a href="#34-thanh-toan-va-giao-dich-payments-transactions">3.4 Thanh toán và giao dịch (Payments &amp; transactions)</a></li><li><a href="#35-dich-vu-va-thu-nhap-ngoai-lai-fee-non-interest-income">3.5 Dịch vụ và thu nhập ngoài lãi (Fee &amp; non-interest income)</a></li><li><a href="#36-quan-ly-tai-san-no-va-thanh-khoan-alm-treasury">3.6 Quản lý tài sản – nợ và thanh khoản (ALM / Treasury)</a></li><li><a href="#37-quan-ly-von-va-tuan-thu-capital-regulatory-compliance">3.7 Quản lý vốn và tuân thủ (Capital &amp; regulatory compliance)</a></li><li><a href="#38-khach-hang-va-trai-nghiem-customer-lifecycle-cx">3.8 Khách hàng và trải nghiệm (Customer lifecycle &amp; CX)</a></li><li><a href="#39-van-hanh-va-chi-phi-operations-cost">3.9 Vận hành và chi phí (Operations &amp; cost)</a></li><li><a href="#310-ke-hoach-va-chi-tieu-planning-targets">3.10 Kế hoạch và chỉ tiêu (Planning &amp; targets)</a></li><li><a href="#311-phong-chong-rua-tien-gian-lan-va-an-ninh-giao-dich-aml-fraud">3.11 Phòng chống rửa tiền, gian lận và an ninh giao dịch (AML / Fraud)</a></li></ol></li><li class="part"><a href="#4-cay-metric-cac-chi-so-noi-voi-nhau-ra-sao">4. Cây metric — các chỉ số nối với nhau ra sao</a><ol><li><a href="#41-loi-nhuan-cua-mot-chi-nhanh-mot-san-pham-inh-gia-ieu-chuyen-von-noi-bo-ftp-nen">4.1 Lợi nhuận của một chi nhánh, một sản phẩm — định giá điều chuyển vốn nội bộ (FTP)</a></li><li><a href="#42-thi-truong-inh-gia-mot-ngan-hang-bang-gi-nen">4.2 Thị trường định giá một ngân hàng bằng gì</a></li><li><a href="#43-khi-giao-muc-tieu-chi-so-ich-au-vao-bao-ve-nen">4.3 Khi giao mục tiêu: chỉ số đích, đầu vào, bảo vệ</a></li></ol></li><li class="part"><a href="#5-quy-inh-bat-buoc-phai-biet-q">5. Quy định bắt buộc phải biết</a><ol><li><a href="#51-nam-nhom-no-va-ty-le-du-phong">5.1 Năm nhóm nợ và tỷ lệ dự phòng</a></li><li><a href="#52-hai-loai-du-phong-va-vi-sao-tsb-quan-trong">5.2 Hai loại dự phòng — và vì sao TSBĐ quan trọng</a></li><li><a href="#53-cam-bay-quan-trong-nhat-ve-no-xau-bo-loc-chinh-sach">5.3 Cạm bẫy quan trọng nhất về nợ xấu: bộ lọc chính sách</a></li><li><a href="#54-cac-han-muc-an-toan">5.4 Các hạn mức an toàn</a></li><li><a href="#55-lai-du-thu-thu-nhap-a-ghi-nhung-chua-thu-uoc-tien">5.5 Lãi dự thu — thu nhập đã ghi nhưng chưa thu được tiền</a></li><li><a href="#56-gioi-han-cap-tin-dung-cho-mot-khach-hang-q">5.6 Giới hạn cấp tín dụng cho một khách hàng</a></li><li><a href="#57-cong-cu-cua-nhnn-cham-thang-vao-so-lieu-tung-ngan-hang-q">5.7 Công cụ của NHNN chạm thẳng vào số liệu từng ngân hàng</a></li></ol></li><li class="part"><a href="#6-chuan-oc-so-ngan-hang-nen">6. Chuẩn đọc số ngân hàng</a><ol><li><a href="#61-ky-bao-cao-quy-vs-luy-ke-vs-truot-12-thang">6.1 Kỳ báo cáo: quý vs luỹ kế vs trượt 12 tháng</a></li><li><a href="#62-quy-oi-nam-annualisation">6.2 Quy đổi năm (annualisation)</a></li><li><a href="#63-binh-quan-may-iem">6.3 Bình quân mấy điểm?</a></li><li><a href="#64-hop-nhat-vs-rieng-le">6.4 Hợp nhất vs riêng lẻ</a></li><li><a href="#65-mua-vu-cua-ngan-hang-viet-nam">6.5 Mùa vụ của ngân hàng Việt Nam</a></li><li><a href="#66-khi-tu-dung-so-du-tu-du-lieu-hop-ong-ngay-chot-ieu-kien-bien-gop-ky">6.6 Khi tự dựng số dư từ dữ liệu hợp đồng: ngày chốt, điều kiện biên, gộp kỳ</a></li></ol></li><li class="part"><a href="#7-muoi-tam-cam-bay-khi-lam-so-ngan-hang-bay">7. Mười tám cạm bẫy khi làm số ngân hàng</a></li><li class="part"><a href="#8-boi-canh-nganh-ngan-hang-viet-nam-nen-q">8. Bối cảnh ngành ngân hàng Việt Nam</a><ol><li><a href="#81-bay-ac-thu">8.1 Bảy đặc thù</a></li><li><a href="#82-du-lieu-trong-mot-ngan-hang-nam-o-au-nen">8.2 Dữ liệu trong một ngân hàng nằm ở đâu</a></li></ol></li><li class="part"><a href="#9-tu-ien-thuat-ngu">9. Từ điển thuật ngữ</a></li><li class="part"><a href="#10-hai-ca-mau-va-oc-tiep-gi">10. Hai ca mẫu, và đọc tiếp gì</a><ol><li><a href="#101-tcb-va-vcb-dung-e-lam-gi">10.1 TCB và VCB — dùng để làm gì</a></li><li><a href="#102-oc-tiep-trong-thu-vien-nay">10.2 Đọc tiếp trong thư viện này</a></li><li><a href="#103-cau-tu-kiem">10.3 Câu tự kiểm</a></li></ol></li><li class="part"><a href="#11-cach-chan-oan-khi-mot-con-so-bien-ong-nen">11. Cách chẩn đoán khi một con số biến động</a><ol><li><a href="#111-buoc-0-con-so-co-ung-va-co-so-uoc-khong">11.1 Bước 0 — Con số có đúng và có so được không?</a></li><li><a href="#112-buoc-1-tach-bon-phep-tach-chuan-cua-nganh">11.2 Bước 1 — Tách: bốn phép tách chuẩn của ngành</a></li><li><a href="#113-buoc-2-khoanh-cat-theo-chieu-nao">11.3 Bước 2 — Khoanh: cắt theo chiều nào</a></li><li><a href="#114-buoc-3-cua-nganh-hay-cua-minh">11.4 Bước 3 — Của ngành hay của mình?</a></li><li><a href="#115-buoc-4-hoi-vi-sao-en-khi-cham-ay">11.5 Bước 4 — Hỏi &quot;vì sao&quot; đến khi chạm đáy</a></li><li><a href="#116-truoc-khi-gui-ket-luan-nam-cau-tu-hoi">11.6 Trước khi gửi kết luận — năm câu tự hỏi</a></li></ol></li><li class="part"><a href="#12-cau-hoi-kinh-ien-lam-mau-tung-buoc">12. Câu hỏi kinh điển — làm mẫu từng bước</a><ol><li><a href="#121-nim-thay-oi-chan-nao-keo">12.1 NIM thay đổi — chân nào kéo?</a></li><li><a href="#122-no-xau-tang-that-do-mau-so-hay-do-chinh-sach">12.2 Nợ xấu tăng — thật, do mẫu số, hay do chính sách?</a></li><li><a href="#123-casa-giam-mat-khach-hay-khach-chuyen-sang-co-ky-han">12.3 CASA giảm — mất khách, hay khách chuyển sang có kỳ hạn?</a></li><li><a href="#124-tin-dung-tang-cham-do-room-do-cau-hay-do-lua-chon">12.4 Tín dụng tăng chậm — do room, do cầu, hay do lựa chọn?</a></li><li><a href="#125-chi-nhanh-nao-that-su-hieu-qua">12.5 Chi nhánh nào thật sự hiệu quả?</a></li><li><a href="#126-cir-thay-oi-do-chi-phi-hay-do-thu-nhap">12.6 CIR thay đổi — do chi phí hay do thu nhập?</a></li><li><a href="#127-thu-ngoai-lai-bien-ong-phan-inh-ky-hay-phan-mot-lan">12.7 Thu ngoài lãi biến động — phần định kỳ hay phần một lần?</a></li><li><a href="#128-danh-muc-cho-vay-tieu-dung-co-ang-xau-i-khong">12.8 Danh mục cho vay tiêu dùng có đang xấu đi không?</a></li><li><a href="#129-chien-dich-huy-ong-co-mang-ve-tien-moi-khong">12.9 Chiến dịch huy động có mang về tiền mới không?</a></li><li><a href="#1210-lai-suat-giam-1-iem-thi-nii-thay-oi-bao-nhieu">12.10 Lãi suất giảm 1 điểm thì NII thay đổi bao nhiêu?</a></li><li><a href="#1211-huy-ong-tang-manh-nguon-von-co-on-inh-hon-khong">12.11 Huy động tăng mạnh — nguồn vốn có ổn định hơn không?</a></li></ol></li></ol></nav></aside>
+<aside class="side" id="toc" aria-label="Mục lục"><div class="drawer-head"><button type="button">Đóng</button></div><nav class="toc"><p class="toc-title">Mục lục</p><ol><li class="intro"><a href="#nhan-nguon-oc-truoc">Nhãn nguồn — đọc trước</a></li><li class="intro"><a href="#ban-o">Bản đồ</a></li><li class="part"><a href="#1-ngan-hang-kiem-tien-bang-cach-nao-nen">1. Ngân hàng kiếm tiền bằng cách nào</a><ol><li><a href="#11-mot-cau">1.1 Một câu</a></li><li><a href="#12-ieu-lam-ngan-hang-khac-moi-nganh-khac">1.2 Điều làm ngân hàng khác mọi ngành khác</a></li><li><a href="#13-tu-nguyen-lieu-en-loi-nhuan-bay-tang">1.3 Từ nguyên liệu đến lợi nhuận — bảy tầng</a></li></ol></li><li class="part"><a href="#2-bang-can-oi-cua-mot-ngan-hang-nen">2. Bảng cân đối của một ngân hàng</a><ol><li><a href="#21-hai-ben-cua-bang">2.1 Hai bên của bảng</a></li><li><a href="#22-hai-khai-niem-la-mau-so-cua-moi-ty-le">2.2 Hai khái niệm là mẫu số của mọi tỷ lệ</a></li><li><a href="#23-ty-trong-e-co-cam-giac-ve-o-lon">2.3 Tỷ trọng để có cảm giác về độ lớn</a></li></ol></li><li class="part"><a href="#3-muoi-mot-quy-trinh-nghiep-vu-va-chi-so-cua-tung-quy-trinh">3. Mười một quy trình nghiệp vụ và chỉ số của từng quy trình</a><ol><li><a href="#31-huy-ong-von-funding-deposit-taking">3.1 Huy động vốn (Funding / Deposit taking)</a></li><li><a href="#32-cap-tin-dung-credit-origination-underwriting">3.2 Cấp tín dụng (Credit origination &amp; underwriting)</a></li><li><a href="#33-quan-ly-chat-luong-tai-san-asset-quality-collection">3.3 Quản lý chất lượng tài sản (Asset quality &amp; collection)</a></li><li><a href="#34-thanh-toan-va-giao-dich-payments-transactions">3.4 Thanh toán và giao dịch (Payments &amp; transactions)</a></li><li><a href="#35-dich-vu-va-thu-nhap-ngoai-lai-fee-non-interest-income">3.5 Dịch vụ và thu nhập ngoài lãi (Fee &amp; non-interest income)</a></li><li><a href="#36-quan-ly-tai-san-no-va-thanh-khoan-alm-treasury">3.6 Quản lý tài sản – nợ và thanh khoản (ALM / Treasury)</a></li><li><a href="#37-quan-ly-von-va-tuan-thu-capital-regulatory-compliance">3.7 Quản lý vốn và tuân thủ (Capital &amp; regulatory compliance)</a></li><li><a href="#38-khach-hang-va-trai-nghiem-customer-lifecycle-cx">3.8 Khách hàng và trải nghiệm (Customer lifecycle &amp; CX)</a></li><li><a href="#39-van-hanh-va-chi-phi-operations-cost">3.9 Vận hành và chi phí (Operations &amp; cost)</a></li><li><a href="#310-ke-hoach-va-chi-tieu-planning-targets">3.10 Kế hoạch và chỉ tiêu (Planning &amp; targets)</a></li><li><a href="#311-phong-chong-rua-tien-gian-lan-va-an-ninh-giao-dich-aml-fraud">3.11 Phòng chống rửa tiền, gian lận và an ninh giao dịch (AML / Fraud)</a></li></ol></li><li class="part"><a href="#4-cay-metric-cac-chi-so-noi-voi-nhau-ra-sao">4. Cây metric — các chỉ số nối với nhau ra sao</a><ol><li><a href="#41-loi-nhuan-cua-mot-chi-nhanh-mot-san-pham-inh-gia-ieu-chuyen-von-noi-bo-ftp-nen">4.1 Lợi nhuận của một chi nhánh, một sản phẩm — định giá điều chuyển vốn nội bộ (FTP)</a></li><li><a href="#42-thi-truong-inh-gia-mot-ngan-hang-bang-gi-nen">4.2 Thị trường định giá một ngân hàng bằng gì</a></li><li><a href="#43-khi-giao-muc-tieu-chi-so-ich-au-vao-bao-ve-nen">4.3 Khi giao mục tiêu: chỉ số đích, đầu vào, bảo vệ</a></li></ol></li><li class="part"><a href="#5-quy-inh-bat-buoc-phai-biet-q">5. Quy định bắt buộc phải biết</a><ol><li><a href="#51-nam-nhom-no-va-ty-le-du-phong">5.1 Năm nhóm nợ và tỷ lệ dự phòng</a></li><li><a href="#52-hai-loai-du-phong-va-vi-sao-tsb-quan-trong">5.2 Hai loại dự phòng — và vì sao TSBĐ quan trọng</a></li><li><a href="#53-cam-bay-quan-trong-nhat-ve-no-xau-bo-loc-chinh-sach">5.3 Cạm bẫy quan trọng nhất về nợ xấu: bộ lọc chính sách</a></li><li><a href="#54-cac-han-muc-an-toan">5.4 Các hạn mức an toàn</a></li><li><a href="#55-lai-du-thu-thu-nhap-a-ghi-nhung-chua-thu-uoc-tien">5.5 Lãi dự thu — thu nhập đã ghi nhưng chưa thu được tiền</a></li><li><a href="#56-gioi-han-cap-tin-dung-cho-mot-khach-hang-q">5.6 Giới hạn cấp tín dụng cho một khách hàng</a></li><li><a href="#57-cong-cu-cua-nhnn-cham-thang-vao-so-lieu-tung-ngan-hang-q">5.7 Công cụ của NHNN chạm thẳng vào số liệu từng ngân hàng</a></li></ol></li><li class="part"><a href="#6-chuan-oc-so-ngan-hang-nen">6. Chuẩn đọc số ngân hàng</a><ol><li><a href="#61-ky-bao-cao-quy-vs-luy-ke-vs-truot-12-thang">6.1 Kỳ báo cáo: quý vs luỹ kế vs trượt 12 tháng</a></li><li><a href="#62-quy-oi-nam-annualisation">6.2 Quy đổi năm (annualisation)</a></li><li><a href="#63-binh-quan-may-iem">6.3 Bình quân mấy điểm?</a></li><li><a href="#64-hop-nhat-vs-rieng-le">6.4 Hợp nhất vs riêng lẻ</a></li><li><a href="#65-mua-vu-cua-ngan-hang-viet-nam">6.5 Mùa vụ của ngân hàng Việt Nam</a></li><li><a href="#66-khi-tu-dung-so-du-tu-du-lieu-hop-ong-ngay-chot-ieu-kien-bien-gop-ky">6.6 Khi tự dựng số dư từ dữ liệu hợp đồng: ngày chốt, điều kiện biên, gộp kỳ</a></li></ol></li><li class="part"><a href="#7-muoi-tam-cam-bay-khi-lam-so-ngan-hang-bay">7. Mười tám cạm bẫy khi làm số ngân hàng</a></li><li class="part"><a href="#8-boi-canh-nganh-ngan-hang-viet-nam-nen-q">8. Bối cảnh ngành ngân hàng Việt Nam</a><ol><li><a href="#81-bay-ac-thu">8.1 Bảy đặc thù</a></li><li><a href="#82-du-lieu-trong-mot-ngan-hang-nam-o-au-nen">8.2 Dữ liệu trong một ngân hàng nằm ở đâu</a></li></ol></li><li class="part"><a href="#9-tu-ien-thuat-ngu">9. Từ điển thuật ngữ</a></li><li class="part"><a href="#10-hai-ca-mau-va-oc-tiep-gi">10. Hai ca mẫu, và đọc tiếp gì</a><ol><li><a href="#101-tcb-va-vcb-dung-e-lam-gi">10.1 TCB và VCB — dùng để làm gì</a></li><li><a href="#102-oc-tiep-trong-thu-vien-nay">10.2 Đọc tiếp trong thư viện này</a></li><li><a href="#103-cau-tu-kiem">10.3 Câu tự kiểm</a></li></ol></li><li class="part"><a href="#11-tu-cau-hoi-en-ket-luan-nen">11. Từ câu hỏi đến kết luận</a><ol><li><a href="#110-truoc-khi-mo-du-lieu-gan-quyet-inh-xep-loai-bai-toan">11.0 Trước khi mở dữ liệu — gắn quyết định, xếp loại bài toán</a></li><li><a href="#111-buoc-0-con-so-co-ung-va-co-so-uoc-khong">11.1 Bước 0 — Con số có đúng và có so được không?</a></li><li><a href="#112-buoc-1-tach-bon-phep-tach-chuan-cua-nganh">11.2 Bước 1 — Tách: bốn phép tách chuẩn của ngành</a></li><li><a href="#113-buoc-2-khoanh-cat-theo-chieu-nao">11.3 Bước 2 — Khoanh: cắt theo chiều nào</a></li><li><a href="#114-buoc-3-cua-nganh-hay-cua-minh">11.4 Bước 3 — Của ngành hay của mình?</a></li><li><a href="#115-buoc-4-hoi-vi-sao-en-khi-cham-ay">11.5 Bước 4 — Hỏi &quot;vì sao&quot; đến khi chạm đáy</a></li><li><a href="#116-truoc-khi-gui-ket-luan-nam-cau-tu-hoi">11.6 Trước khi gửi kết luận — năm câu tự hỏi</a></li></ol></li><li class="part"><a href="#12-cau-hoi-kinh-ien-lam-mau-tung-buoc">12. Câu hỏi kinh điển — làm mẫu từng bước</a><ol><li><a href="#121-nim-thay-oi-chan-nao-keo">12.1 NIM thay đổi — chân nào kéo?</a></li><li><a href="#122-no-xau-tang-that-do-mau-so-hay-do-chinh-sach">12.2 Nợ xấu tăng — thật, do mẫu số, hay do chính sách?</a></li><li><a href="#123-casa-giam-mat-khach-hay-khach-chuyen-sang-co-ky-han">12.3 CASA giảm — mất khách, hay khách chuyển sang có kỳ hạn?</a></li><li><a href="#124-tin-dung-tang-cham-do-room-do-cau-hay-do-lua-chon">12.4 Tín dụng tăng chậm — do room, do cầu, hay do lựa chọn?</a></li><li><a href="#125-chi-nhanh-nao-that-su-hieu-qua">12.5 Chi nhánh nào thật sự hiệu quả?</a></li><li><a href="#126-cir-thay-oi-do-chi-phi-hay-do-thu-nhap">12.6 CIR thay đổi — do chi phí hay do thu nhập?</a></li><li><a href="#127-thu-ngoai-lai-bien-ong-phan-inh-ky-hay-phan-mot-lan">12.7 Thu ngoài lãi biến động — phần định kỳ hay phần một lần?</a></li><li><a href="#128-danh-muc-cho-vay-tieu-dung-co-ang-xau-i-khong">12.8 Danh mục cho vay tiêu dùng có đang xấu đi không?</a></li><li><a href="#129-chien-dich-huy-ong-co-mang-ve-tien-moi-khong">12.9 Chiến dịch huy động có mang về tiền mới không?</a></li><li><a href="#1210-lai-suat-giam-1-iem-thi-nii-thay-oi-bao-nhieu">12.10 Lãi suất giảm 1 điểm thì NII thay đổi bao nhiêu?</a></li><li><a href="#1211-huy-ong-tang-manh-nguon-von-co-on-inh-hon-khong">12.11 Huy động tăng mạnh — nguồn vốn có ổn định hơn không?</a></li></ol></li></ol></nav></aside>
 <main>
-<header class="hero"><p class="eyebrow">Domain primer · Ngân hàng</p><h1>Nhập môn domain ngân hàng Việt Nam</h1><p class="meta">Bản HTML của <code>banking/DOMAIN-PRIMER.md</code> · cập nhật 10/11/2026</p></header>
+<header class="hero"><p class="eyebrow">Domain primer · Ngân hàng</p><h1>Nhập môn domain ngân hàng Việt Nam</h1><p class="meta">Bản HTML của <code>banking/DOMAIN-PRIMER.md</code> · cập nhật 30/11/2026</p></header>
 
 <p>Tài liệu này dành cho <strong>người mới tiếp cận ngành</strong>, và nó trả lời năm câu:</p>
 <ol>
@@ -123,7 +122,8 @@ nav.toc a.active{color:var(--accent);background:var(--accent-soft)}
 <li>Một ngân hàng có những <strong>quy trình nghiệp vụ</strong> nào.</li>
 <li>Mỗi quy trình đo bằng <strong>chỉ số</strong> nào, và <strong>từng chỉ số nghĩa là gì</strong>.</li>
 <li>Những <strong>kiến thức nền bắt buộc</strong> khác: quy định, hạn mức, chuẩn đọc số, thuật ngữ.</li>
-<li>Khi một chỉ số <strong>biến động</strong>, chẩn đoán <strong>theo thứ tự nào</strong> — kèm mười một câu hỏi làm mẫu: bảy câu bằng
+<li>Nhận một <strong>câu hỏi phân tích</strong> thì xếp nó vào <strong>loại bài toán</strong> nào; khi một chỉ số <strong>biến động</strong> thì
+   chẩn đoán <strong>theo thứ tự nào</strong> — kèm mười một câu hỏi làm mẫu: bảy câu bằng
    số thật của hai ngân hàng, ba câu cấp danh mục và khách hàng bằng ví dụ giả định, một câu cấp từng sổ
    tiết kiệm trên dữ liệu giả lập.</li>
 </ol>
@@ -237,8 +237,8 @@ mức bình thường.</p>
 </tr>
 <tr>
 <td><strong>11</strong></td>
-<td>Cách chẩn đoán khi một con số biến động — năm bước</td>
-<td><strong>ai phải trả lời câu "vì sao"</strong></td>
+<td>Từ câu hỏi đến kết luận: mười một loại bài toán và kỹ thuật cho từng loại · năm bước chẩn đoán khi một con số biến động</td>
+<td><strong>ai nhận câu hỏi phân tích</strong></td>
 </tr>
 <tr>
 <td><strong>12</strong></td>
@@ -288,11 +288,13 @@ khoản mục bảng cân đối <em>bình quân</em>, không phải doanh thu.<
 <p><strong>b) Rủi ro đến sau doanh thu, có khi nhiều năm sau.</strong> Một khoản vay tồi vẫn ghi nhận lãi bình thường
 cho đến lúc khách ngừng trả. Nghĩa là <strong>lợi nhuận hôm nay có thể là tổn thất chưa lộ của mai sau</strong> —
 và đó là lý do tồn tại cả một hệ thống <em>phân loại nợ</em> và <em>trích lập dự phòng</em> do nhà nước quy định
-(phần 5). Không ngành nào khác bị bắt buộc phải ghi nhận trước một khoản lỗ chưa xảy ra.</p>
+(phần 5). Doanh nghiệp ngành khác cũng trích dự phòng (nợ phải thu khó đòi, giảm giá hàng tồn kho), nhưng
+chỉ ở ngân hàng khoản này lớn đến mức <strong>quyết định lợi nhuận</strong>, và tỷ lệ trích do <strong>NHNN quy định cứng</strong>
+theo nhóm nợ.</p>
 <p><strong>c) Đòn bẩy rất cao, nên sai số nhỏ ăn hết lợi nhuận.</strong> Vốn chủ sở hữu thường chỉ chiếm dưới 15% tổng
-tài sản, tức <strong>tài sản gấp từ 7 lần vốn trở lên</strong> — ngân hàng mỏng vốn còn vượt 12 lần.</p>
+tài sản, tức <strong>tài sản gấp khoảng 7 lần vốn trở lên</strong> — ngân hàng mỏng vốn còn vượt 12 lần.</p>
 <blockquote>
-<p><span class="tag tag-case">TCB</span> <span class="tag tag-case">VCB</span> <em>Minh hoạ:</em> tại 30/6/2026, tài sản ÷ vốn chủ là <strong>6,7 lần</strong> ở TCB và <strong>10,7 lần</strong> ở
+<p><span class="tag tag-case">TCB</span> <span class="tag tag-case">VCB</span> <em>Minh hoạ:</em> tài sản ÷ vốn chủ (bình quân 12 tháng đến 30/6/2026, suy từ ROE ÷ ROA) là <strong>6,7 lần</strong> ở TCB và <strong>10,7 lần</strong> ở
 VCB. Với đòn bẩy 10 lần, mất <strong>1%</strong> giá trị tài sản là mất <strong>10%</strong> vốn chủ.</p>
 </blockquote>
 <p>Hệ quả: nhà nước phải giới hạn đòn bẩy bằng <strong>hệ số an toàn vốn (CAR)</strong>, và CAR trở thành <em>giấy phép
@@ -469,9 +471,22 @@ nhau được:</p>
 </table></div>
 <blockquote>
 <p><span class="tag tag-bay">BẪY</span> <strong>Không trừ được lợi suất tài sản cho chi phí vốn để ra NIM.</strong> Hai tỷ lệ đó có <strong>hai mẫu số
-khác nhau</strong> (tài sản sinh lời vs nợ chịu lãi), nên hiệu của chúng luôn <em>thấp hơn</em> NIM thật. Ở cả hai
-ca mẫu, sai số là 32–46 bps — đủ lớn để đổi kết luận, đủ nhỏ để trông hợp lý. Muốn ra NIM thì phải
-đưa chi phí lãi về <strong>cùng</strong> mẫu số với lợi suất.</p>
+khác nhau</strong> (tài sản sinh lời vs nợ chịu lãi), nên hiệu của chúng thường <em>thấp hơn</em> NIM thật (khi tài
+sản sinh lời lớn hơn nợ chịu lãi — trường hợp phổ biến). Ở cả hai ca mẫu, sai số là 32–46 bps — đủ lớn
+để đổi kết luận, đủ nhỏ để trông hợp lý. Muốn ra NIM thì phải đưa chi phí lãi về <strong>cùng</strong> mẫu số với
+lợi suất.</p>
+<p><span class="tag tag-bay">BẪY</span> <strong>Chính mẫu số của NIM cũng khác nhau giữa các ngân hàng.</strong> Bảng trên là định nghĩa chuẩn, nhưng
+ngân hàng công bố NIM theo cách của mình:</p>
+<ul>
+<li><span class="tag tag-case">TCB</span> NII ÷ <strong>tài sản sinh lãi bình quân theo ngày</strong> (gồm số dư tại NHNN, tại TCTD, cho vay khách
+  hàng, chứng khoán đầu tư).</li>
+<li><span class="tag tag-case">VCB</span> NII ÷ <strong>tổng tài sản bình quân</strong>.</li>
+</ul>
+<p>Cùng một ngân hàng, đổi mẫu số là NIM lệch vài chục bps. So NIM giữa hai ngân hàng khác định nghĩa thì
+<strong>chỉ so chiều</strong>, không so mức.</p>
+<p><strong>📌 Nguyên tắc đọc mọi chỉ số công bố:</strong> đọc kèm <strong>chú thích công thức của chính ngân hàng đó</strong>, thường
+nằm ở phụ lục hoặc chân trang của bản công bố. NIM, CASA, chi phí tín dụng, NPL và tăng trưởng tín dụng
+đều đang có ít nhất hai cách tính được dùng song song (bẫy #11).</p>
 </blockquote>
 <h3 id="23-ty-trong-e-co-cam-giac-ve-o-lon">2.3 Tỷ trọng để có cảm giác về độ lớn</h3>
 <blockquote>
@@ -618,7 +633,7 @@ hàng. Đây là <strong>đầu vào</strong> của cả ngân hàng.</p>
 <tr>
 <td><strong>CASA ratio</strong></td>
 <td>tiền gửi <strong>không kỳ hạn</strong> ÷ tổng tiền gửi</td>
-<td>Tỷ trọng nguồn vốn gần như không phải trả lãi. Nhưng ý nghĩa sâu hơn: CASA sinh ra từ <strong>quan hệ giao dịch</strong> (trả lương, thanh toán, thẻ) chứ không mua được bằng lãi suất → nó là thước đo <strong>độ gắn kết khách hàng</strong>, không chỉ là giá vốn</td>
+<td>Tỷ trọng nguồn vốn trả lãi rất thấp (trần 0,5%/năm, 5.7) — trừ khi ngân hàng tính cả sản phẩm <strong>sinh lời tự động</strong> vào CASA (bẫy dưới). Ý nghĩa sâu hơn: CASA sinh ra từ <strong>quan hệ giao dịch</strong> (trả lương, thanh toán, thẻ) chứ không mua được bằng lãi suất → nó là thước đo <strong>độ gắn kết khách hàng</strong>, không chỉ là giá vốn</td>
 </tr>
 <tr>
 <td><strong>Chi phí vốn</strong> <em>(cost of funds)</em></td>
@@ -645,6 +660,11 @@ thấp hơn mà vẫn gửi.</p>
 <p><span class="tag tag-case">TCB</span> <span class="tag tag-case">VCB</span> <em>Minh hoạ ngược chiều:</em> ngân hàng có CASA <strong>thấp hơn</strong> (32,3% vs 38,3%) lại có chi
 phí vốn <strong>rẻ hơn 192 bps</strong> (2,99% vs 4,91%). Dùng CASA để xếp hạng giá vốn giữa các bank là dùng sai
 chiều.</p>
+<p><span class="tag tag-bay">BẪY</span> <strong>CASA mỗi ngân hàng một định nghĩa.</strong> <span class="tag tag-case">TCB</span> tính tiền gửi không kỳ hạn <strong>gồm cả số dư Sinh lời
+tự động</strong> — một khoản <em>có trả lãi</em> — chia cho (chính nó + tiền gửi có kỳ hạn). <span class="tag tag-case">VCB</span> tính tiền gửi
+không kỳ hạn ÷ tổng tiền gửi, còn tiền gửi ký quỹ và chuyên dùng nằm ở mục "khác". Phép so 32,3% vs 38,3%
+ở trên vì vậy so <strong>hai định nghĩa khác nhau</strong>: một phần lý do "CASA cao mà vốn vẫn đắt" của TCB nằm ngay
+trong định nghĩa. So CASA giữa hai ngân hàng thì kiểm trước: có gồm sinh lời tự động, ký quỹ không?</p>
 </blockquote>
 <h4 id="tien-gui-co-ky-han-o-cap-tung-so-nen">Tiền gửi có kỳ hạn ở cấp từng sổ — <span class="tag tag-nen">NỀN</span></h4>
 <p>Các chỉ số trên đọc được từ BCTC. Người làm <strong>bên trong</strong> ngân hàng còn phải trả lời một câu BCTC không
@@ -789,7 +809,7 @@ là <strong>đầu ra</strong> và cũng là nơi rủi ro được tạo ra.</p
 <tr>
 <td><strong>Tăng trưởng tín dụng (ytd)</strong></td>
 <td>dư nợ cuối kỳ ÷ đầu năm − 1</td>
-<td>Ở Việt Nam chỉ số này <strong>bị chặn bởi hạn mức NHNN cấp</strong> (xem phần 8) → nó vừa là kết quả kinh doanh vừa là kết quả xin hạn mức</td>
+<td>Ở Việt Nam chỉ số này <strong>bị chặn bởi hạn mức NHNN cấp</strong> (xem phần 8) → nó vừa là kết quả kinh doanh vừa là kết quả xin hạn mức. Số "theo hạn mức" là số <strong>riêng lẻ</strong> và loại trừ một số khoản vay ngoài room (TCB ghi rõ: dự án hạ tầng, nhà ở xã hội) — khác số dư nợ hợp nhất trong BCTC</td>
 </tr>
 <tr>
 <td><strong>Lợi suất cho vay bình quân</strong></td>
@@ -865,7 +885,7 @@ hồi, xử lý nợ xấu. Đây là quy trình <strong>quyết định lợi n
 <tr>
 <td><strong>Tỷ lệ bao phủ nợ xấu</strong> <em>(LLR coverage)</em></td>
 <td>tổng dự phòng ÷ nợ xấu</td>
-<td><strong>Đệm đã lập.</strong> Dưới 100% nghĩa là nếu xử lý toàn bộ nợ xấu thì phải ăn thêm vào vốn</td>
+<td><strong>Đệm đã lập.</strong> Dưới 100% nghĩa là ngân hàng đang <strong>dựa vào tài sản bảo đảm và thu hồi</strong> cho phần còn lại — dự phòng cụ thể ở VN đã trừ giá trị TSBĐ (5.2). Muốn biết đệm có đủ không thì đọc kèm giá trị TSBĐ</td>
 </tr>
 <tr>
 <td><strong>Chi phí tín dụng</strong> <em>(credit cost)</em></td>
@@ -878,9 +898,9 @@ hồi, xử lý nợ xấu. Đây là quy trình <strong>quyết định lợi n
 <td>Cho biết nợ đang <strong>xấu đi hay tốt lên</strong>, thứ mà một con số NPL tĩnh không nói. Cần <strong>2 snapshot liền kề</strong></td>
 </tr>
 <tr>
-<td>Nợ xoá sổ <em>(write-off)</em></td>
-<td>dùng dự phòng xử lý trong kỳ</td>
-<td>Xoá sổ <strong>làm NPL giảm mà rủi ro không giảm</strong> — luôn đọc kèm NPL</td>
+<td>Nợ đã xử lý rủi ro <em>(write-off — hay gọi tắt là "xoá sổ")</em></td>
+<td>dùng dự phòng xử lý trong kỳ, chuyển ra theo dõi ngoại bảng</td>
+<td>Nợ <strong>không được tha</strong> — ngân hàng vẫn đòi. Xử lý <strong>làm NPL giảm mà rủi ro không giảm</strong> — luôn đọc kèm NPL</td>
 </tr>
 <tr>
 <td>Thu hồi nợ đã xử lý <em>(recovery)</em></td>
@@ -922,13 +942,19 @@ chi phí tín dụng cao (vì mới trích mạnh). <strong>Ba con số này kh�
 <p><span class="tag tag-bay">BẪY</span> <strong>"Chi phí tín dụng" có ít nhất ba biến thể, cùng một tên.</strong> Tử số có thể là dự phòng <em>gộp</em>
 hoặc <em>ròng sau thu hồi nợ đã xoá</em>; mẫu số có thể là dư nợ cho vay hoặc <strong>cho vay + TPDN</strong>; kỳ có thể là
 quý quy đổi năm hoặc trượt 12 tháng.</p>
-<p><span class="tag tag-case">TCB</span> <em>Minh hoạ:</em> phần định nghĩa trong bản công bố KQKD ghi chi phí tín dụng là <strong>(dự phòng cho vay
-và TPDN − thu hồi nợ) 4 quý gần nhất ÷ bình quân cho vay và TPDN</strong>. Công thức ở bảng trên (dự phòng gộp
-÷ dư nợ) sẽ <strong>không</strong> tái tạo được con số đó — không phải vì sai, mà vì khác định nghĩa.</p>
-<p><span class="tag tag-bay">BẪY</span> <strong>NPL công bố không luôn tái tạo được từ thuyết minh báo cáo tài chính.</strong> Ở một trong hai ca
-mẫu, cộng thẳng nhóm 3+4+5 ra <strong>0,61%</strong> trong khi ngân hàng công bố <strong>0,98%</strong>; ở ca mẫu kia thì khớp
-đến số thập phân thứ hai. Cùng khung quy định, hai kết quả kiểm chứng trái ngược → <strong>không xếp hạng
-chất lượng tài sản giữa các ngân hàng bằng NPL công bố</strong> mà chưa mở thuyết minh.</p>
+<p><span class="tag tag-case">TCB</span> <em>Minh hoạ:</em> chỉ riêng một bản công bố KQKD đã định nghĩa <strong>hai</strong> chỉ số cùng tên:</p>
+<ul>
+<li><strong>Chi phí tín dụng (LTM)</strong> — con số 0,5% được nêu ở trang chính: chi phí dự phòng 12 tháng ÷ số dư
+  <strong>bình quân quý</strong> của cho vay khách hàng và TPDN.</li>
+<li><strong>Chi phí tín dụng sau thu hồi nợ (LTM)</strong>: (dự phòng cho vay và TPDN − thu hồi nợ) 4 quý ÷ bình quân
+  <strong>đầu kỳ và cuối kỳ</strong> của cho vay và TPDN.</li>
+</ul>
+<p>Đặt con số của ngân hàng khác cạnh 0,5% thì phải biết trước nó thuộc biến thể nào.</p>
+<p><span class="tag tag-bay">BẪY</span> <strong>NPL công bố không luôn cùng phạm vi với thuyết minh báo cáo tài chính.</strong> <span class="tag tag-case">VCB</span> cộng thẳng nhóm
+3+4+5 của cho vay khách hàng trong thuyết minh ra <strong>0,61%</strong>, trong khi deck công bố <strong>0,98%</strong> — và chú
+thích của deck ghi rõ NPL này <strong>bao gồm trái phiếu doanh nghiệp</strong>. Đây là khác phạm vi đã được công bố,
+không phải số sai. Ở ca mẫu kia thì khớp đến số thập phân thứ hai. → <strong>Không xếp hạng chất lượng tài sản
+giữa các ngân hàng bằng NPL công bố</strong> khi chưa đọc chú thích và thuyết minh.</p>
 </blockquote>
 <h4 id="o-rui-ro-theo-cach-quan-tri-noi-bo-nen">Đo rủi ro theo cách quản trị nội bộ — <span class="tag tag-nen">NỀN</span></h4>
 <p>Năm nhóm nợ là ngôn ngữ <strong>báo cáo cho NHNN</strong>. Bên trong, khối quản trị rủi ro dùng một bộ khái niệm mịn
@@ -945,7 +971,7 @@ hơn, và dữ liệu phân tích thường mang những cột này:</p>
 <tr>
 <td><strong>DPD</strong> <em>(days past due)</em></td>
 <td>số ngày quá hạn của khoản vay, tính từng ngày</td>
-<td>Nhóm nợ là DPD đã <strong>cắt thành 5 khúc</strong> (10 · 90 · 180 · 360 ngày). Giữ DPD thô thì dựng lại được nhóm nợ, ngược lại thì không</td>
+<td>Đầu vào chính của nhóm nợ, theo các ngưỡng 10 · 90 · 180 · 360 ngày. Nhưng <strong>không dựng lại được nhóm nợ từ DPD của từng khoản vay</strong>: nhóm nợ tính theo <strong>khách hàng</strong> (lấy nhóm cao nhất), bị <strong>CIC kéo lên</strong> theo nợ ở ngân hàng khác, và khoản cơ cấu lại bị đẩy nhóm dù DPD = 0 (5.1, bẫy #12)</td>
 </tr>
 <tr>
 <td><strong>Bucket</strong></td>
@@ -1061,7 +1087,7 @@ thương mại, thanh toán quốc tế, thẻ, ngoại hối, môi giới chứ
 <tr>
 <td>Thu nhập từ <strong>thu hồi nợ đã xử lý</strong></td>
 <td></td>
-<td>Có thật, nhưng <strong>không bền</strong> — đừng ngoại suy</td>
+<td>Ở VN lặp lại hằng năm, nhưng <strong>dao động mạnh</strong> theo từng đợt xử lý — tách riêng khi đọc xu hướng, đừng ngoại suy một kỳ cao (12.7)</td>
 </tr>
 </tbody>
 </table></div>
@@ -1120,7 +1146,7 @@ ngoại hối, đầu tư danh mục trái phiếu. Đây là quy trình <strong
 </table></div>
 <blockquote>
 <p><span class="tag tag-bay">BẪY</span> <span class="tag tag-case">TCB</span> <span class="tag tag-case">VCB</span> <strong>Đặt "LDR quy định" cạnh "cho vay ÷ tiền gửi thô" rồi so.</strong> Ở hai ca mẫu:
-một bên công bố LDR quy định <strong>80,1%</strong> (trần 85%) nhưng tỷ lệ thô là <strong>~132%</strong>; bên kia có tỷ lệ thô
+một bên công bố LDR quy định <strong>80,1%</strong> (trần 85% theo TT 22/2019; từ 12/2026, ngân hàng nào chuyển sang LCR/NSFR sẽ theo trần 95% với công thức khác — 5.4) nhưng tỷ lệ thô là <strong>~132%</strong>; bên kia có tỷ lệ thô
 <strong>102%</strong>. Nếu đặt 80,1% cạnh 102% thì kết luận ngược hẳn với thực tế. <strong>Trước khi so hai con số cùng
 tên, đọc chú thích định nghĩa.</strong></p>
 <p><span class="tag tag-nen">NỀN</span> <strong>Độ trễ tái định giá</strong> <em>(repricing lag)</em>. Tiền gửi có kỳ hạn giữ lãi suất cố định suốt kỳ, nên
@@ -1304,8 +1330,8 @@ con số <strong>vô nghĩa</strong> — phải lọc về đúng kênh quầy t
 </tr>
 <tr>
 <td>Mức sử dụng hạn mức tín dụng được cấp</td>
-<td>dư nợ tăng thêm ÷ room được cấp</td>
-<td>Đặc thù Việt Nam (phần 8)</td>
+<td>dư nợ tăng thêm <strong>thuộc phạm vi room</strong> (số riêng lẻ, trừ các nhóm được loại trừ) ÷ room được cấp</td>
+<td>Đặc thù Việt Nam (phần 8). Lấy toàn bộ dư nợ hợp nhất chia room sẽ ra mức sử dụng sai</td>
 </tr>
 </tbody>
 </table></div>
@@ -1347,8 +1373,8 @@ phạm thì bị phạt nặng và mất uy tín — và ở Việt Nam nó đã
 </tr>
 <tr>
 <td>Giao dịch giá trị lớn phải báo cáo</td>
-<td>đếm giao dịch <strong>từ 400 triệu đồng trở lên</strong></td>
-<td>Ngưỡng <span class="tag tag-qd">QĐ</span> — xem dưới</td>
+<td>giao dịch <strong>tiền mặt</strong> (VND hoặc ngoại tệ), <strong>cộng dồn theo khách × ngày</strong>, từ 400 triệu đồng trở lên</td>
+<td>Ngưỡng <span class="tag tag-qd">QĐ</span> — xem dưới. Đếm cả chuyển khoản thì số phồng lên hàng chục lần</td>
 </tr>
 <tr>
 <td>Tổn thất do gian lận</td>
@@ -1364,18 +1390,33 @@ phạm thì bị phạt nặng và mất uy tín — và ở Việt Nam nó đã
 </table></div>
 <p><span class="tag tag-qd">QĐ</span> Ba mốc cần biết:</p>
 <ul>
-<li><strong>Giao dịch giá trị lớn phải báo cáo: từ 400 triệu đồng trở lên</strong> — Quyết định 11/2023/QĐ-TTg, hiệu
+<li><strong>Giao dịch giá trị lớn phải báo cáo: giao dịch bằng tiền mặt, một hay nhiều lần trong một ngày, tổng từ
+  400 triệu đồng trở lên</strong> — Quyết định 11/2023/QĐ-TTg, hiệu
   lực 01/12/2023 (trước đó là 300 triệu), theo Luật Phòng, chống rửa tiền 2022.</li>
 <li><strong>Xác thực sinh trắc học</strong> — Quyết định 2345/QĐ-NHNN, hiệu lực 01/7/2024: chuyển tiền online <strong>trên
   10 triệu đồng/giao dịch</strong> hoặc <strong>tổng trên 20 triệu đồng/ngày</strong> phải xác thực bằng khuôn mặt/vân tay.</li>
 <li><strong>Tài khoản chưa đối chiếu sinh trắc học bị dừng giao dịch online từ 01/01/2025</strong> — Thông tư
   17/2024/TT-NHNN; khách chỉ còn giao dịch được tại quầy.</li>
+<li><strong>Khách hàng tổ chức mới — Thông tư 77/2025/TT-NHNN</strong> (ký 31/12/2025, sửa TT 50/2024/TT-NHNN về an toàn,
+  bảo mật dịch vụ trực tuyến), hiệu lực <strong>01/3/2026</strong>: tổ chức <strong>mới thành lập trong 12 tháng</strong>, hoặc <strong>mới
+  thiết lập quan hệ với đơn vị trong 12 tháng</strong>, phải được áp dụng hình thức xác thực khớp thông tin sinh
+  trắc học hoặc chữ ký điện tử an toàn khi giao dịch; đơn vị tự đánh giá rủi ro để xác định thời gian áp
+  dụng. Loại trừ: cơ quan nhà nước và đơn vị sự nghiệp công lập, TCTD, tổ chức niêm yết, tổ chức thuộc
+  danh sách Fortune Global 500, nhà đầu tư nước ngoài gián tiếp. Hai điều về xác thực giao dịch (Điều 3 và
+  Điều 10 của Thông tư) áp dụng từ <strong>01/7/2026</strong> với đơn vị phục vụ cả cá nhân và tổ chức, từ <strong>01/10/2026</strong>
+  với đơn vị chỉ phục vụ tổ chức. <em>Ngưỡng giá trị: TT 50/2024/TT-NHNN (ký 31/10/2024) phân loại giao dịch theo giá trị G (cộng tổng T giao dịch trong
+ngày) — ví dụ thanh toán hàng hoá của cá nhân: loại A ≤ 5 triệu, B từ trên 5 đến 100 triệu, C từ trên 100 triệu
+đến 1,5 tỷ, D trên 1,5 tỷ; mỗi loại đòi hình thức xác thực khác nhau (Phụ lục 01). Con số "50 triệu/lần, 100
+triệu/ngày" cho tổ chức mới mà báo chí nêu chưa thấy trong các trang đã đọc — </em><em>chưa xác minh</em><em>; tra Phụ lục
+của TT 50/2024 theo nhóm giao dịch của khách hàng tổ chức.</em></li>
 </ul>
 <blockquote>
 <p><span class="tag tag-bay">BẪY</span> <strong>Chuỗi "số khách hàng" và "khách active" có một điểm gãy quanh 01/01/2025.</strong> Việc dừng giao
 dịch online với tài khoản chưa xác thực sinh trắc học làm số khách còn giao dịch được giảm theo <strong>quy
 định</strong>, không phải theo hành vi — và nhiều ngân hàng đồng thời dọn tài khoản ngủ đông. Một biểu đồ
-"khách active" vắt qua mốc đó mà không chú thích sẽ bị đọc thành "khách rời bỏ".</p>
+"khách active" vắt qua mốc đó mà không chú thích sẽ bị đọc thành "khách rời bỏ". Với <strong>khách
+hàng doanh nghiệp online</strong>, có thêm một điểm gãy trong <strong>2026</strong> (01/3, 01/7 hoặc 01/10 tuỳ đơn vị — TT
+77/2025).</p>
 <p>📌 <strong>Vì sao người làm phân tích phải biết quy trình này.</strong> Dữ liệu giao dịch trong ngân hàng là dữ liệu
 nhạy cảm nhất, và ngoài quy định riêng của ngành (bí mật thông tin khách hàng trong Luật các TCTD),
 việc xử lý nó còn chịu <strong>Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15</strong> (hiệu lực 01/01/2026). Thực tế
@@ -1417,7 +1458,7 @@ vốn thì đang đo một thứ không biết để làm gì.</p>
 lượng</strong>: đòn bẩy là một <em>lựa chọn về vốn</em>, không phải một thành tích.</p>
 <blockquote>
 <p><span class="tag tag-case">TCB</span> <span class="tag tag-case">VCB</span> <em>Minh hoạ:</em> một ca mẫu có ROE <strong>18,2%</strong> với ROA 1,70%; ca mẫu kia ROE <strong>16,0%</strong> với
-ROA <strong>2,35%</strong>. Ngân hàng có ROE <strong>cao hơn</strong> lại có hiệu quả tài sản <strong>thấp hơn 38%</strong> — toàn bộ chênh
+ROA <strong>2,35%</strong>. Ngân hàng có ROE <strong>cao hơn</strong> lại có hiệu quả tài sản <strong>thấp hơn 28%</strong> — toàn bộ chênh
 lệch đến từ đòn bẩy (10,7× vs 6,7×). <strong>Luôn trình bày ROE cùng ROA và đòn bẩy: ba cột, không phải
 một.</strong></p>
 </blockquote>
@@ -1649,7 +1690,30 @@ tài sản bảo đảm. Một mô hình dữ liệu chỉ có cột "nhóm nợ
 </ul>
 <h3 id="53-cam-bay-quan-trong-nhat-ve-no-xau-bo-loc-chinh-sach">5.3 Cạm bẫy quan trọng nhất về nợ xấu: bộ lọc chính sách</h3>
 <p>Trong một số trường hợp, nhà nước cho phép <strong>cơ cấu lại thời hạn trả nợ mà giữ nguyên nhóm nợ</strong> — ví
-dụ khách hàng bị thiệt hại do thiên tai, hoặc theo các chương trình hỗ trợ.</p>
+dụ khách hàng bị thiệt hại do thiên tai, hoặc theo các chương trình hỗ trợ. Các chương trình này <strong>luôn
+có cửa sổ thời gian</strong>.</p>
+<p><span class="tag tag-qd">QĐ</span> <em>Ví dụ:</em> <strong>Thông tư 53/2024/TT-NHNN</strong> (hiệu lực 04/12/2024) cho cơ cấu lại thời hạn trả nợ với
+khách hàng ở 26 tỉnh, thành bị bão số 3 (Yagi): nợ gốc phát sinh trước 07/9/2024, việc xem xét cơ cấu lại
+được thực hiện <strong>đến hết 31/12/2025</strong> (không giới hạn số lần), thời điểm trả nợ cuối cùng không quá
+<strong>31/12/2027</strong>; lãi của khoản giữ nhóm 1 <strong>không hạch toán dự thu</strong> mà theo dõi ngoại bảng (5.5).</p>
+<p><span class="tag tag-qd">QĐ</span> <strong>Quyết định 1510/QĐ-TTg ngày 04/12/2024</strong> là văn bản quyết định việc giữ nhóm và trích lập dự phòng
+cho các khoản này. Ba điểm người làm số cần nhớ:</p>
+<ul>
+<li><strong>Giữ nhóm chỉ trong thời hạn cơ cấu lại.</strong> Khoản quá hạn theo thời hạn đã cơ cấu mà không được cơ cấu
+  tiếp, hoặc không còn dư nợ được cơ cấu, thì phân loại lại theo quy định chung (mục I.3). Khoản còn
+  trong hạn theo thời hạn cơ cấu thì không phải điều chỉnh nhóm (mục I.2).</li>
+<li><strong>Dự phòng cụ thể trích bổ sung dần.</strong> Ngân hàng tính hai số: số trích nếu giữ nhóm (B) và số phải trích
+  nếu <strong>không</strong> giữ nhóm (A); phần bổ sung = A − B được trích tối thiểu <strong>35% đến 31/12/2024, 70% đến
+  31/12/2025, 100% đến 31/12/2026</strong> (mục II.1.d). Khoản cơ cấu từ 01/01/2025 và 01/01/2026 có tỷ lệ riêng
+  theo năm cơ cấu.</li>
+<li><strong>Hệ quả cho chuỗi số:</strong> chi phí dự phòng của các ngân hàng có nhiều khách Yagi <strong>bị đẩy lên theo lịch</strong>,
+  đỉnh vào năm 2026 (phần còn lại để đủ 100%) — một phần của chi phí tín dụng 2026 là <strong>nghĩa vụ trích
+  theo lịch</strong>, không phải chất lượng danh mục xấu đi thêm. Khoản nào đã trích dần càng nhiều thì NPL khi
+  quay về nhóm thật càng ít làm đau lợi nhuận.</li>
+</ul>
+<p>Vì vậy khi chuỗi NPL hoặc chi phí tín dụng đổi chiều, <strong>hỏi chương trình nào đang hết hạn hoặc đang trích
+bổ sung theo lịch</strong> là một giả thuyết bắt buộc (12.2). <em>Thời hạn cơ cấu từng khoản do từng ngân hàng thoả
+thuận với khách; thuyết minh BCTC không cung cấp — cần dữ liệu cấp khoản.</em></p>
 <blockquote>
 <p><strong>📌 Hệ quả:</strong> <strong>nhóm nợ không phải một phán quyết rủi ro thuần — nó là rủi ro đã đi qua một bộ lọc
 chính sách.</strong> NPL công bố có thể thấp hơn rủi ro thực tế đúng bằng lượng nợ đã cơ cấu nhưng giữ
@@ -1701,59 +1765,88 @@ số liệu: <strong>thu hồi nợ đã xử lý</strong> (3.5) và tốc độ
 <tr>
 <th>Chỉ tiêu</th>
 <th>Ngưỡng</th>
-<th>Ý nghĩa</th>
+<th>Văn bản · ai áp dụng · từ khi nào</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Hệ số an toàn vốn (CAR)</td>
-<td><strong>≥ 8,0%</strong></td>
-<td>Đệm vốn tối thiểu</td>
+<td><strong>≥ 8%</strong></td>
+<td>TT 14/2025 Điều 6. Ngân hàng có công ty con giữ <strong>cả</strong> tỷ lệ riêng lẻ và hợp nhất</td>
 </tr>
 <tr>
 <td>↳ Vốn cấp 1 ÷ RWA</td>
 <td><strong>≥ 6%</strong></td>
-<td>Theo TT 14/2025 — khung cũ TT 41/2016 chỉ đặt ngưỡng tổng CAR</td>
+<td>TT 14/2025 — khung cũ TT 41/2016 chỉ đặt ngưỡng tổng CAR</td>
 </tr>
 <tr>
 <td>↳ Vốn cấp 1 cơ bản (CET1) ÷ RWA</td>
 <td><strong>≥ 4,5%</strong></td>
-<td>Theo TT 14/2025</td>
+<td>TT 14/2025</td>
+</tr>
+<tr>
+<td>↳ Đệm bảo toàn vốn (CCB)</td>
+<td>CCB tăng <strong>0,625% → 1,25% → 1,875% → 2,5%</strong> theo năm; khi đủ lộ trình, CAR kèm đệm là <strong>10,5%</strong></td>
+<td>TT 14/2025 Điều 6.5. Muốn chia <strong>cổ tức tiền mặt</strong> phải giữ đủ các tỷ lệ kèm đệm</td>
 </tr>
 <tr>
 <td>Tỷ lệ dự trữ thanh khoản</td>
 <td><strong>≥ 10%</strong></td>
-<td>Tài sản thanh khoản cao trên tổng nợ</td>
+<td>TT 22/2019 — áp dụng cho đến khi ngân hàng chuyển sang LCR/NSFR (xem dưới)</td>
 </tr>
 <tr>
 <td>Khả năng chi trả 30 ngày (VND)</td>
 <td><strong>≥ 50%</strong></td>
-<td>Chịu được kịch bản rút tiền ngắn hạn</td>
+<td>TT 22/2019 — như trên</td>
 </tr>
 <tr>
-<td>Cho vay / tổng tiền gửi (LDR quy định)</td>
-<td><strong>≤ 85%</strong></td>
-<td>Không cho vay quá nguồn huy động</td>
+<td>Cho vay / tổng tiền gửi (LDR)</td>
+<td><strong>≤ 85%</strong> theo TT 22/2019 · <strong>≤ 95%</strong> theo công thức mới của TT 50/2026</td>
+<td>Hai công thức song song từ 01/12/2026 (xem dưới)</td>
 </tr>
 <tr>
 <td>Vốn ngắn hạn cho vay trung–dài hạn</td>
-<td><strong>≤ 40%</strong> <em>(nâng từ 30% trong Q2/2026)</em></td>
-<td>Giới hạn rủi ro kỳ hạn</td>
+<td><strong>≤ 40%</strong></td>
+<td>TT 25/2026 sửa TT 22/2019, <strong>hiệu lực 01/7/2026</strong> — chuỗi theo quý gãy ở Q3/2026</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>Khung vốn mới — Thông tư 14/2025/TT-NHNN</strong> (ban hành 30/6/2025, hiệu lực 15/9/2025, thay TT 41/2016
-theo lộ trình chuyển tiếp — vì vậy hai ca mẫu hiện đang báo cáo theo hai văn bản khác nhau) thêm lần đầu
-các <strong>bộ đệm vốn</strong>: đệm bảo toàn vốn, đệm phản chu kỳ, và đệm cho ngân hàng quan trọng hệ thống; đồng
-thời gắn <strong>điều kiện về vốn cho việc chia cổ tức tiền mặt</strong>. Nghĩa là mục 3.7 ("cổ tức tiền mặt làm CAR
-giảm") giờ chạy <strong>cả hai chiều</strong>: cổ tức làm CAR giảm, và vốn mỏng thì chặn cổ tức.</p>
+<p><strong>Ai áp dụng khung vốn nào.</strong> TT 14/2025 (ký 30/6/2025, hiệu lực 15/9/2025) trở thành căn cứ duy nhất từ
+<strong>01/01/2030</strong>. Đến hết 31/12/2029, ngân hàng <strong>chưa đăng ký phương pháp chuẩn hoá</strong> hoặc chưa được chấp
+thuận xếp hạng nội bộ vẫn thực hiện TT 41/2016 và các văn bản kèm theo (Điều 82.2) — vì vậy hai ca mẫu đang
+báo cáo theo hai văn bản khác nhau. Đệm bảo toàn vốn tính "năm thứ nhất" từ năm ngân hàng bắt đầu áp dụng
+phương pháp chuẩn hoá đã đăng ký, hoặc từ 2030 với các trường hợp còn lại. TT 14 còn có <strong>đệm phản chu kỳ</strong>
+(Thống đốc quyết định trong khoảng 0–2,5%) và đệm cho <strong>ngân hàng quan trọng hệ thống</strong> (theo từng thời kỳ).
+Mục 3.7 ("cổ tức tiền mặt làm CAR giảm") vì vậy chạy <strong>cả hai chiều</strong>: cổ tức làm CAR giảm, và vốn mỏng
+thì chặn cổ tức.</p>
+<p><strong>Thông tư 50/2026/TT-NHNN</strong> (ký 30/9/2026, <strong>hiệu lực 01/12/2026</strong>, đăng Công báo số 550) là khung mới về
+các giới hạn, tỷ lệ an toàn hoạt động: giới hạn cấp tín dụng, <strong>LCR</strong>, <strong>NSFR</strong>, LDR, tỷ lệ đòn bẩy, mua
+trái phiếu Chính phủ, góp vốn. Ba điểm người làm số cần nhớ:</p>
+<ul>
+<li><strong>LCR và NSFR bắt buộc từ 01/10/2028</strong> (ngân hàng được đăng ký áp dụng sớm trước 01/01/2028). Ngưỡng
+  tối thiểu của LCR quy VND riêng lẻ tăng dần <strong>50% → 60% → 70% → 80% → 90% → 100%</strong> (đạt 100% từ
+  01/10/2033); NSFR <strong>90% → 95% → 100%</strong> (đạt 100% từ 01/10/2030).</li>
+<li><strong>Trước khi chuyển sang LCR/NSFR</strong>, ngân hàng vẫn tuân thủ và báo cáo dự trữ thanh khoản, khả năng chi
+  trả 30 ngày, vốn ngắn hạn cho vay trung–dài hạn và LDR theo TT 22/2019 (đã sửa bởi TT 25/2026).</li>
+<li><strong>Từ khi chuyển</strong>, ngân hàng thôi tuân thủ LDR kiểu TT 22 và tuân thủ <strong>LDR theo Điều 12 của TT 50 với
+  trần 95%</strong>; ba tỷ lệ còn lại chuyển thành <strong>chỉ báo cáo</strong>. Khi đạt ngưỡng 100% của cả LCR và NSFR thì
+  được miễn tuân thủ các tỷ lệ này, nhưng <strong>vẫn phải báo cáo LDR</strong>.</li>
+</ul>
+<p>Công thức LDR mới đổi cả tử và mẫu số: tử số trừ cho vay các TCTD khác; mẫu số gồm thêm trái phiếu cấp 2
+đủ điều kiện, nguồn vay nước ngoài, vốn chủ sở hữu (đã trừ một số khoản) và trừ đi dư nợ cấp tín dụng
+không phải cho vay, đầu tư trái phiếu doanh nghiệp. Hai công thức cho ra hai con số khác nhau trên cùng
+một ngân hàng.</p>
+<p><strong>LDR theo TT 25/2026</strong> (sửa Điều 20.4.a của TT 22/2019, bãi bỏ TT 08/2020 và TT 08/2026): khi tính tổng
+tiền gửi, <strong>trừ 80%</strong> số dư tiền gửi có kỳ hạn của Kho bạc Nhà nước (hoặc tỷ lệ khác do Thống đốc quyết
+định), trừ toàn bộ tiền gửi không kỳ hạn của Kho bạc, tiền ký quỹ và tiền gửi vốn chuyên dùng. Mẫu số vì
+vậy chỉ còn gồm <strong>20%</strong> tiền gửi có kỳ hạn của Kho bạc.</p>
 <blockquote>
-<p><span class="tag tag-bay">BẪY</span> <strong>Ngưỡng và công thức thay đổi theo thời gian.</strong> Khung CAR đổi văn bản (TT 41/2016 → TT
-14/2025); trần "vốn ngắn hạn cho vay trung–dài hạn" vừa được nâng 30% → 40%; công thức LDR vừa được
-nới (cho tính một phần tiền gửi Kho bạc Nhà nước vào nguồn huy động).</p>
+<p><span class="tag tag-bay">BẪY</span> <strong>Ngưỡng và công thức thay đổi theo thời gian.</strong> Chỉ trong 2026: trần vốn ngắn hạn cho vay
+trung–dài hạn đổi (01/7), công thức LDR đổi (01/7, rồi lại song song từ 01/12), khung LCR/NSFR ra đời;
+khung CAR đổi văn bản (TT 41/2016 → TT 14/2025) và áp dụng <strong>không đồng loạt</strong> giữa các ngân hàng.</p>
 <p><strong>Nghĩa là một chỉ số tuân thủ có thể "cải thiện" mà không có gì trong ngân hàng thay đổi.</strong> Chuỗi
-thời gian của bất kỳ tỷ lệ tuân thủ nào <strong>bắt buộc phải mang theo phiên bản quy định</strong> — nếu không,
-nó không đọc được.</p>
+thời gian của bất kỳ tỷ lệ tuân thủ nào <strong>bắt buộc phải mang theo phiên bản quy định</strong> — và từ 12/2026,
+<strong>ngân hàng nào đang theo công thức LDR nào</strong>. Nếu không, nó không đọc được.</p>
 </blockquote>
 <h3 id="55-lai-du-thu-thu-nhap-a-ghi-nhung-chua-thu-uoc-tien">5.5 Lãi dự thu — thu nhập đã ghi nhưng chưa thu được tiền</h3>
 <p>Ngân hàng ghi thu nhập lãi theo <strong>dồn tích</strong>: lãi của tháng này được ghi là thu nhập ngay tháng này, dù
@@ -1812,7 +1905,24 @@ khách cùng người có liên quan</strong> theo tỷ lệ <strong>vốn tự 
 </tr>
 </tbody>
 </table></div>
-<p><em>(Luật cũ là 15% và 25%. TCTD phi ngân hàng có mức riêng: 15% và 25%.)</em></p>
+<p><em>(Luật cũ là 15% và 25%. TCTD phi ngân hàng có mức riêng: 15% và 25%. Bảng tỷ lệ trích từ Luật; chưa đối
+chiếu lại với văn bản gốc của Luật.)</em></p>
+<p><strong>Cách tính "dư nợ cấp tín dụng" — Thông tư 50/2026/TT-NHNN, Điều 9</strong> (hiệu lực 01/12/2026). Mẫu số là
+<strong>vốn tự có riêng lẻ</strong> cuối ngày làm việc liền trước. Tử số rộng hơn nhiều so với "dư nợ cho vay":</p>
+<ul>
+<li>dư nợ gốc <strong>nội bảng và ngoại bảng</strong> của cho vay, chiết khấu, cho thuê tài chính, bao thanh toán;</li>
+<li><strong>hạn mức cho vay chưa giải ngân, hạn mức thẻ tín dụng chưa sử dụng</strong>, cam kết bảo lãnh và thư tín dụng
+  (trừ cam kết có thể huỷ ngang vô điều kiện);</li>
+<li><strong>đầu tư trái phiếu doanh nghiệp</strong>; dư nợ cấp tín dụng qua uỷ thác;</li>
+<li><strong>số tiền bán nợ chưa nhận đủ tiền</strong> (đã chuyển giao quyền sở hữu), <strong>số tiền mua nợ</strong>, và <strong>số dư mua
+  hẳn miễn truy đòi bộ chứng từ</strong> theo thư tín dụng (trừ thư tín dụng do chính ngân hàng phát hành).</li>
+</ul>
+<p>Với người làm số, giới hạn này <strong>không tái tạo được từ dư nợ cho vay trên BCTC</strong>: phải cộng thêm ngoại bảng,
+hạn mức chưa dùng và trái phiếu. Điều 30 của Thông tư cho chuyển tiếp: khoản vượt giới hạn chỉ vì phải tính
+cả bán nợ, mua nợ, mua hẳn miễn truy đòi <strong>phát sinh trước 01/12/2026</strong> không bị coi là vi phạm, nhưng
+ngân hàng <strong>chỉ được cấp tín dụng mới</strong> cho khách đó khi đã tuân thủ. Công văn 9608/NHNN-CSTT (5.7) cũng
+nhắc kiểm soát <strong>nhóm khách hàng và người có liên quan</strong> (cùng người quản lý, cùng chủ sở hữu trên 5% vốn,
+chung tài sản bảo đảm, chung nguồn trả nợ).</p>
 <blockquote>
 <p><strong>📌 Hệ quả cho phân tích.</strong> (1) Một tập đoàn lớn không vay thêm được ở một ngân hàng thì sẽ sang ngân
 hàng khác, hoặc chuyển sang <strong>phát hành trái phiếu</strong> — đây là một lý do dư nợ KHDN lớn tăng chậm lại
@@ -1820,8 +1930,8 @@ theo lộ trình. (2) Muốn giám sát giới hạn này, dữ liệu phải c�
 đoàn, cùng chủ sở hữu) — một chiều mà bảng khách hàng thông thường không có, và phải dựng riêng.</p>
 </blockquote>
 <h3 id="57-cong-cu-cua-nhnn-cham-thang-vao-so-lieu-tung-ngan-hang-q">5.7 Công cụ của NHNN chạm thẳng vào số liệu từng ngân hàng — <span class="tag tag-qd">QĐ</span></h3>
-<p>Mục 8 nói NHNN tác động lên toàn ngành. Đây là ba công cụ cụ thể và con số hiện hành <em>(tại 09/2026 —
-kiểm lại trước khi dùng)</em>:</p>
+<p>Mục 8 nói NHNN tác động lên toàn ngành. Đây là ba công cụ cụ thể và con số hiện hành <em>(tại 11/2026 —
+kiểm lại trước khi dùng; mức dự trữ bắt buộc chưa đối chiếu văn bản gốc)</em>:</p>
 <div class="wide"><table>
 <thead>
 <tr>
@@ -1838,12 +1948,12 @@ kiểm lại trước khi dùng)</em>:</p>
 </tr>
 <tr>
 <td><strong>Trần lãi suất huy động VND</strong></td>
-<td>không kỳ hạn &amp; dưới 1 tháng: <strong>0,5%/năm</strong> · 1 đến dưới 6 tháng: <strong>4,75%/năm</strong> · từ 6 tháng trở lên: ngân hàng tự quyết</td>
+<td>không kỳ hạn &amp; dưới 1 tháng: <strong>0,5%/năm</strong> · 1 đến dưới 6 tháng: <strong>4,75%/năm</strong> · từ 6 tháng trở lên: <strong>không có trần pháp lý</strong>, nhưng từ 10/2026 chịu chỉ đạo điều hành (dưới bảng)</td>
 <td>Chặn cạnh tranh giá ở kỳ hạn ngắn → cạnh tranh dồn vào <strong>kỳ hạn từ 6 tháng</strong> và vào <strong>CASA</strong> (bằng dịch vụ, không bằng lãi suất)</td>
 </tr>
 <tr>
 <td><strong>Hạn mức tăng trưởng tín dụng ("room")</strong></td>
-<td>giao riêng cho từng ngân hàng, mỗi năm, có thể điều chỉnh giữa năm</td>
+<td>giao riêng cho từng ngân hàng, mỗi năm, có thể điều chỉnh giữa năm; năm 2026 NHNN dùng nó làm <strong>chế tài</strong> (dưới bảng)</td>
 <td>Tăng trưởng tín dụng (3.2) và mức sử dụng hạn mức (3.10)</td>
 </tr>
 </tbody>
@@ -1851,8 +1961,26 @@ kiểm lại trước khi dùng)</em>:</p>
 <blockquote>
 <p><span class="tag tag-bay">BẪY</span> <strong>Trần lãi suất làm lãi suất niêm yết của các ngân hàng ở kỳ hạn ngắn trông giống hệt nhau.</strong>
 Nhiều ngân hàng cùng niêm yết đúng 4,75% cho kỳ hạn 1–5 tháng — không phải vì cùng chi phí vốn, mà vì
-cùng đụng trần. Muốn so giá huy động giữa các ngân hàng thì nhìn kỳ hạn <strong>từ 6 tháng trở lên</strong>.</p>
+cùng đụng trần. Muốn so giá huy động giữa các ngân hàng thì nhìn kỳ hạn <strong>từ 6 tháng trở lên</strong> — nhưng
+<strong>từ quý 4/2026</strong> giá ở kỳ hạn này cũng bị chỉ đạo hành chính (dưới đây), nên chuỗi giá bị nhiễu chính
+sách.</p>
 </blockquote>
+<p><strong>Công văn 9608/NHNN-CSTT ngày 18/10/2026</strong> (NHNN gửi các TCTD) là ví dụ rõ nhất về một chỉ đạo chạm thẳng
+vào số liệu. Các điểm liên quan đến người làm số:</p>
+<ul>
+<li>Yêu cầu <strong>giảm lãi suất tiền gửi niêm yết tối thiểu 0,5%/năm ở các kỳ hạn từ 6 tháng trở lên</strong>, và giảm
+  lãi suất cho vay (tập trung 1,5–2%/năm với sản xuất kinh doanh và lĩnh vực ưu tiên) — mục 1.2.</li>
+<li>Tăng trưởng tín dụng <strong>không vượt mức dư nợ tối đa năm 2026 đã thông báo, trừ đi số dư mua hẳn miễn
+  truy đòi bộ chứng từ phát sinh trong 2026</strong> — mục 1.6. Nghĩa là room 2026 tính cả khoản này.</li>
+<li>Theo dõi sát nợ nhóm 2, nợ xấu, nợ đã cơ cấu và ngoại bảng; kiểm soát lãi dự thu và chia cổ tức; nâng tỷ
+  lệ bao phủ nợ xấu — mục 1.8–1.9.</li>
+<li><strong>Chế tài đến cuối 2026</strong> với ngân hàng không thực hiện chỉ đạo về lãi suất: xem lại chỉ tiêu tăng trưởng
+  tín dụng 2026, <strong>giao chỉ tiêu thấp cho 2027</strong>, và/hoặc yêu cầu giữ một số tỷ lệ an toàn <strong>cao hơn mức quy
+  định</strong> — mục 3.</li>
+</ul>
+<p>Với người làm số: lãi suất huy động kỳ hạn từ 6 tháng và NIM của quý 4/2026–2027 <strong>mang một biến chính
+sách</strong> mà chuỗi lịch sử không có; room 2027 có thể <strong>không đồng đều</strong> giữa các ngân hàng. Công văn là chỉ
+đạo điều hành, không phải văn bản quy phạm pháp luật.</p>
 <hr />
 <h2 id="6-chuan-oc-so-ngan-hang-nen">6. Chuẩn đọc số ngân hàng — <span class="tag tag-nen">NỀN</span></h2>
 <p>Phần này ngắn nhưng là phần tiết kiệm nhiều thời gian nhất. Bốn tham số ẩn dưới đây, nếu không khai
@@ -1884,8 +2012,11 @@ rõ, sẽ làm hai người tính cùng một chỉ số ra hai con số khác n
 </tr>
 </tbody>
 </table></div>
-<p>⚠️ Báo cáo Việt Nam thường công bố <strong>luỹ kế</strong>, nên muốn có số quý phải <strong>lấy hiệu hai kỳ luỹ kế liền
-nhau</strong>: <code>Q2 = 6 tháng − 3 tháng</code>. Và muốn có trượt 12 tháng: <code>TTM = luỹ kế kỳ này + cả năm trước − luỹ kế cùng kỳ năm trước</code>.</p>
+<p>⚠️ Bảng tóm tắt và bản trình bày cho nhà đầu tư (deck) ở Việt Nam thường chỉ có số <strong>luỹ kế</strong> — bảng
+kết quả kinh doanh của VCB trong deck Q2/2026 là ví dụ. Khi nguồn <strong>chỉ có luỹ kế</strong> thì muốn có số quý phải
+<strong>lấy hiệu hai kỳ luỹ kế liền nhau</strong>: <code>Q2 = 6 tháng − 3 tháng</code> (kiểm thêm xem kỳ trước có bị trình bày lại).
+Báo cáo tài chính quý đầy đủ có thể đã có sẵn cột "quý này" — <em>chưa đối chiếu với BCTC quý thực tế của
+hai ca mẫu</em>; nếu có thì lấy thẳng, không cần trừ. Và muốn có trượt 12 tháng: <code>TTM = luỹ kế kỳ này + cả năm trước − luỹ kế cùng kỳ năm trước</code>.</p>
 <blockquote>
 <p><span class="tag tag-bay">BẪY</span> <strong>Cùng một tên chỉ số, hai kỳ khác nhau, trong cùng một tài liệu.</strong> Ở một ca mẫu, NIM trong
 biểu đồ là <strong>theo quý quy đổi năm</strong> (3,0%) còn NIM trong bảng chỉ số là <strong>luỹ kế quy đổi năm</strong> (2,9%).
@@ -2080,8 +2211,8 @@ hoàn toàn sạch — đó là lỗi của cách đo, không phải của dữ 
 </tr>
 <tr>
 <td style="text-align: center;">11</td>
-<td>Đặt <strong>"tín dụng"</strong> (gồm TPDN) cạnh <strong>"cho vay"</strong>, hoặc hai <strong>"chi phí tín dụng"</strong> khác định nghĩa</td>
-<td>So hai thứ khác nhau cùng một tên (3.2, 3.3)</td>
+<td>Đặt cạnh nhau hai chỉ số <strong>cùng tên, khác định nghĩa</strong>: "tín dụng" (gồm TPDN) vs "cho vay" · hai "chi phí tín dụng" · NIM chia tài sản sinh lời vs chia tổng tài sản · CASA có / không gồm sinh lời tự động · NPL có / không gồm TPDN · tăng trưởng theo room (riêng lẻ) vs theo BCTC (hợp nhất)</td>
+<td>So hai thứ khác nhau cùng một tên. Đọc chú thích công thức của từng ngân hàng trước khi so (2.2, 3.1–3.3)</td>
 </tr>
 <tr>
 <td style="text-align: center;">12</td>
@@ -2333,7 +2464,7 @@ phải nằm trong câu trả lời.</p>
 <tr>
 <td>Tiền gửi không kỳ hạn</td>
 <td><strong>CASA</strong> (Current Account and Savings Account)</td>
-<td>Tiền gửi có thể rút bất cứ lúc nào</td>
+<td>Tiền gửi có thể rút bất cứ lúc nào. "Savings" ở đây là tiết kiệm <strong>không kỳ hạn</strong>, không phải sổ có kỳ hạn. Phạm vi khác nhau giữa các ngân hàng (sinh lời tự động, ký quỹ — 3.1)</td>
 </tr>
 <tr>
 <td>Tỷ lệ nợ xấu</td>
@@ -2351,6 +2482,11 @@ phải nằm trong câu trả lời.</p>
 <td>Chi phí dự phòng ÷ dư nợ bình quân</td>
 </tr>
 <tr>
+<td>Xử lý rủi ro · thu hồi nợ đã xử lý</td>
+<td>Write-off · recovery</td>
+<td>Dùng dự phòng xử lý nợ và đưa ra theo dõi ngoại bảng. Nợ <strong>không được tha</strong>: khách vẫn phải trả, ngân hàng vẫn đòi; số thu được sau đó là <em>thu hồi nợ đã xử lý</em></td>
+</tr>
+<tr>
 <td>Dự phòng chung / cụ thể</td>
 <td>General / specific provision</td>
 <td>Trích cho danh mục / cho từng khoản</td>
@@ -2358,7 +2494,7 @@ phải nằm trong câu trả lời.</p>
 <tr>
 <td>Tài sản bảo đảm (TSBĐ)</td>
 <td>Collateral</td>
-<td>Tài sản khấu trừ khi tính dự phòng</td>
+<td>Tài sản bảo đảm nghĩa vụ trả nợ; <strong>giá trị khấu trừ</strong> của nó được trừ khi tính dự phòng cụ thể (5.2)</td>
 </tr>
 <tr>
 <td>Tỷ lệ cho vay / huy động</td>
@@ -2433,7 +2569,7 @@ phải nằm trong câu trả lời.</p>
 <tr>
 <td>Số ngày quá hạn</td>
 <td>Days past due (<strong>DPD</strong>)</td>
-<td>Nguyên liệu thô của nhóm nợ</td>
+<td>Một đầu vào của nhóm nợ — không đủ để dựng lại nhóm nợ (3.3)</td>
 </tr>
 <tr>
 <td>Xác suất vỡ nợ · tổn thất khi vỡ nợ · dư nợ tại lúc vỡ nợ</td>
@@ -2443,7 +2579,7 @@ phải nằm trong câu trả lời.</p>
 <tr>
 <td>Tổn thất tín dụng kỳ vọng</td>
 <td>Expected Credit Loss (<strong>ECL</strong>)</td>
-<td>Dự phòng theo IFRS 9</td>
+<td>Dự phòng theo IFRS 9. BCTC theo VAS của ngân hàng VN vẫn trích theo nhóm nợ (TT 31/2024, NĐ 86/2024), không theo ECL</td>
 </tr>
 <tr>
 <td>Vốn cấp 1 cơ bản</td>
@@ -2688,7 +2824,8 @@ hoặc bình quân nhóm ngân hàng niêm yết.</p>
 <p>Trả lời được mười câu đầu thì bạn đã nắm phần cơ bản của domain:</p>
 <ol>
 <li>Ngân hàng kiếm tiền từ ba nguồn nào, và nguồn nào là chính? <em>(phần 1)</em></li>
-<li>NIM có mẫu số là gì, và vì sao <strong>không</strong> phải tổng tài sản? <em>(2.2)</em></li>
+<li>Theo định nghĩa chuẩn, NIM có mẫu số là gì? Vì sao NIM công bố của hai ngân hàng có thể không so được
+   mức? <em>(2.2)</em></li>
 <li>Vì sao không trừ lợi suất tài sản cho chi phí vốn để ra NIM? <em>(2.2, bẫy #3)</em></li>
 <li>Ba loại grain trong một ngân hàng là gì, và cái nào không cộng được qua thời gian? <em>(phần 3)</em></li>
 <li>Phân biệt NPL, chi phí tín dụng, và tỷ lệ bao phủ nợ xấu — mỗi cái trả lời câu gì? <em>(3.3)</em></li>
@@ -2720,10 +2857,133 @@ hoặc bình quân nhóm ngân hàng niêm yết.</p>
 <li>Vì sao lọc <code>trạng thái = ACTIVE</code> không dựng được danh mục tiền gửi của tháng trước? <em>(bẫy #16, 6.6)</em></li>
 </ol>
 <hr />
-<h2 id="11-cach-chan-oan-khi-mot-con-so-bien-ong-nen">11. Cách chẩn đoán khi một con số biến động — <span class="tag tag-nen">NỀN</span></h2>
-<p>Phần 1–10 trả lời <em>"ngành là gì"</em>. Phần này trả lời câu đến ngay sau đó trong công việc thật: <strong>sếp hỏi
-"vì sao chỉ số X tăng / giảm?" — làm theo thứ tự nào?</strong></p>
-<p>Năm bước. Thứ tự là điều quan trọng nhất, vì mỗi bước chặn một loại sai mà các bước sau không sửa được:</p>
+<h2 id="11-tu-cau-hoi-en-ket-luan-nen">11. Từ câu hỏi đến kết luận — <span class="tag tag-nen">NỀN</span></h2>
+<p>Phần 1–10 trả lời <em>"ngành là gì"</em>. Phần này trả lời câu đến ngay sau đó trong công việc thật: <strong>nhận một
+câu hỏi phân tích thì làm theo thứ tự nào?</strong> Hai việc làm trước khi mở dữ liệu (11.0), rồi năm bước chẩn
+đoán khi câu hỏi là <em>"vì sao chỉ số X tăng / giảm?"</em> (11.1–11.6).</p>
+<h3 id="110-truoc-khi-mo-du-lieu-gan-quyet-inh-xep-loai-bai-toan">11.0 Trước khi mở dữ liệu — gắn quyết định, xếp loại bài toán</h3>
+<p><strong>Việc 1 — Gắn câu hỏi với một quyết định.</strong> Hỏi lại người giao việc: <em>"Biết câu trả lời rồi thì anh/chị
+sẽ làm gì khác đi?"</em> Không có quyết định nào phía sau thì đó là việc báo cáo, chưa phải việc phân tích. Câu
+trả lời cuối cùng phải quay về đúng quyết định này (11.6).</p>
+<p><strong>Việc 2 — Xếp câu hỏi vào một loại bài toán.</strong> Gặp câu hỏi thì đừng hỏi <em>"dùng kỹ thuật gì"</em>, mà hỏi
+<em>"đây là loại bài toán nào"</em>: loại bài toán quyết định kỹ thuật, không phải ngược lại. Mười một loại dưới đây
+lặp lại ở mọi ngành; chỉ cột ví dụ là của ngân hàng.</p>
+<div class="wide"><table>
+<thead>
+<tr>
+<th>Loại</th>
+<th>Câu hỏi gốc</th>
+<th>Kỹ thuật</th>
+<th>Ví dụ ở ngân hàng</th>
+<th>Xem</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Theo dõi</strong></td>
+<td>Đang thế nào?</td>
+<td>Cây chỉ số; so kế hoạch và cùng kỳ; chỉ số đích đi cùng chỉ số bảo vệ</td>
+<td>Dư nợ, huy động, nợ xấu theo chi nhánh so với kế hoạch tháng</td>
+<td>4.3 · 6</td>
+</tr>
+<tr>
+<td><strong>Chẩn đoán</strong></td>
+<td>Vì sao tăng / giảm?</td>
+<td>Năm bước: kiểm số → tách → khoanh → của ngành hay của mình → chạm đáy</td>
+<td>CASA ratio giảm; NIM đổi; CIR đổi</td>
+<td>11.1–11.6 · 12.1–12.7</td>
+</tr>
+<tr>
+<td><strong>Tập trung</strong></td>
+<td>Làm ở đâu trước?</td>
+<td>Pareto, ABC; đọc bình quân cạnh trung vị</td>
+<td>Bao nhiêu khách giữ phần lớn số dư; chi nhánh nào thật sự hiệu quả</td>
+<td>11.2d · 12.5</td>
+</tr>
+<tr>
+<td><strong>Phân nhóm</strong></td>
+<td>Là ai?</td>
+<td>RFM, phân khúc theo quy tắc</td>
+<td>Khách có số dư cao nhưng ít giao dịch trên app</td>
+<td>3.8</td>
+</tr>
+<tr>
+<td><strong>Theo thời gian</strong></td>
+<td>Có giữ được không? Đang xấu đi không?</td>
+<td>Cohort — ở tín dụng gọi là <strong>vintage</strong>; so ở cùng tuổi</td>
+<td>Lứa vay tiêu dùng mới có xấu hơn lứa cũ ở cùng tháng tuổi; nguồn tiền gửi có ổn định hơn</td>
+<td>12.8 · 12.11</td>
+</tr>
+<tr>
+<td><strong>Hành trình</strong></td>
+<td>Rơi rụng ở bước nào? Đi từ đâu sang đâu?</td>
+<td>Funnel, Sankey</td>
+<td>eKYC → mở tài khoản → giao dịch đầu; khách từ 1 sản phẩm lên 2–3 sản phẩm</td>
+<td>3.8</td>
+</tr>
+<tr>
+<td><strong>Đi kèm</strong></td>
+<td>Cái gì đi cùng cái gì?</td>
+<td>Market basket</td>
+<td>Khách vay mua nhà thường dùng thêm sản phẩm nào → bán chéo</td>
+<td>3.5 · 3.8</td>
+</tr>
+<tr>
+<td><strong>Đánh giá tác động</strong></td>
+<td>Việc đã làm có hiệu quả không?</td>
+<td>Trước/sau có nhóm đối chứng, A/B; tách tiền mới khỏi tiền chuyển chỗ</td>
+<td>Chiến dịch huy động mang về tiền mới, hay chỉ dịch tiền từ không kỳ hạn sang kỳ hạn</td>
+<td>12.9</td>
+</tr>
+<tr>
+<td><strong>Mô phỏng</strong></td>
+<td>Nếu X đổi thì Y đổi bao nhiêu?</td>
+<td>Độ nhạy, kịch bản; khe hở theo kỳ hạn</td>
+<td>Lãi suất giảm 1 điểm thì NII thay đổi bao nhiêu</td>
+<td>12.10</td>
+</tr>
+<tr>
+<td><strong>Ước thực hiện kế hoạch</strong></td>
+<td>Cuối kỳ có đạt chỉ tiêu không? Còn bao nhiêu room?</td>
+<td>Ước theo nhịp mùa vụ của các năm trước — không chia đều theo tháng; so tiến độ với cùng kỳ</td>
+<td>Dư nợ cuối năm so với chỉ tiêu và room; huy động cuối quý của chi nhánh</td>
+<td>3.10 · 6.5</td>
+</tr>
+<tr>
+<td><strong>Chấm điểm / dự đoán</strong></td>
+<td>Khách nào sẽ làm X?</td>
+<td>Mô hình phân loại (scorecard, hồi quy logistic, cây quyết định); kiểm trên tập dữ liệu ngoài mẫu</td>
+<td>Chấm điểm tín dụng tiêu dùng; khách có khả năng mua bảo hiểm; cảnh báo gian lận</td>
+<td>3.2 · 3.5 · 3.11</td>
+</tr>
+</tbody>
+</table></div>
+<p>Câu hỏi lớn thường là chuỗi 2–3 loại nối nhau: <em>"vì sao giảm"</em> → <em>"tập trung vào đâu"</em> → <em>"làm gì cho
+nhóm nào"</em>.</p>
+<blockquote>
+<p>📌 Loại <strong>đánh giá tác động</strong> là loại ngân hàng hỏi nhiều nhất sau mỗi chiến dịch, và dễ sai nhất: so
+trước/sau mà không có nhóm đối chứng thì không tách được tác động của chiến dịch khỏi mùa vụ (6.5) và mặt
+bằng lãi suất.</p>
+</blockquote>
+<p><strong>MECE trong thực tế.</strong> MECE theo khái niệm (<em>"do giá, do đối thủ, do sản phẩm…"</em>) rất dễ trùng và sót mà
+không ai nhận ra. Người làm số có hai cây gần như tự động MECE — luôn bắt đầu từ hai cây này:</p>
+<ul>
+<li><strong>Cây công thức</strong> — MECE vì là phép toán: bốn phép tách chuẩn ở 11.2.</li>
+<li><strong>Cây chiều cắt</strong> — MECE khi mỗi dòng ở grain đang cắt thuộc đúng một nhóm: 11.3.</li>
+</ul>
+<p>Cây giả thuyết theo khái niệm chỉ dùng <strong>sau</strong> hai cây đó, để giải thích <em>vì sao</em> ở đúng chỗ chúng đã chỉ
+ra (11.5), nên nhỏ và dễ làm hơn nhiều.</p>
+<p>Tự kiểm MECE bằng <strong>hai</strong> phép, vì một phép không đủ:</p>
+<ol>
+<li><strong>Cộng các nhánh có ra đúng tổng không?</strong> Cần, nhưng chưa đủ: phần trùng và phần sót có thể bù trừ
+   nhau mà tổng vẫn khớp.</li>
+<li><strong>Khoá có trùng ở grain đang cắt không?</strong> Ở grain khách hàng, chiều <em>sản phẩm</em> hay <em>chi nhánh</em> không
+   MECE, vì một khách có nhiều sản phẩm, nhiều chi nhánh — cộng theo chiều đó là nhân dòng (bẫy #15).</li>
+</ol>
+<p>Với <strong>tỷ lệ</strong>, các nhánh không cộng thẳng ra tổng: tách thành hiệu ứng <strong>cơ cấu</strong> (tỷ trọng các nhóm đổi)
+và hiệu ứng <strong>tỷ lệ</strong> (tỷ lệ trong từng nhóm đổi).</p>
+<p><strong>Khi câu hỏi là "vì sao" — năm bước.</strong> Đây là loại gặp nhiều nhất. Thứ tự là điều quan trọng nhất, vì
+mỗi bước chặn một loại sai mà các bước sau không sửa được:</p>
 <div class="wide"><table>
 <thead>
 <tr>
@@ -2855,11 +3115,14 @@ lệch 1 tỷ do deck làm tròn từng dòng.</p>
 <p><strong>b) Tách khối lượng – lãi suất <em>(volume / rate)</em> — cho thu nhập lãi.</strong> NII thay đổi vì <strong>quy mô</strong> tài
 sản thay đổi, hoặc vì <strong>biên</strong> thay đổi:</p>
 <div class="wide"><pre><code>ΔNII  =  (TS bq mới − TS bq cũ) × NIM cũ      ← hiệu ứng khối lượng
-       + (NIM mới − NIM cũ) × TS bq mới       ← hiệu ứng lãi suất
+       + (NIM mới − NIM cũ) × TS bq mới       ← hiệu ứng biên
        (với số 6 tháng và NIM đã quy năm: nhân thêm ½ cho cả hai số hạng)
 </code></pre></div>
-<p>Hai số hạng cộng lại <strong>đúng bằng</strong> ΔNII, không có phần dư — đây là một phép tách MECE thật. Dùng NIM
-theo <strong>đúng định nghĩa mẫu số</strong> của ngân hàng đó (2.2).</p>
+<p>Hai số hạng cộng lại <strong>đúng bằng</strong> ΔNII, nhưng đó là nhờ một <strong>quy ước thứ tự</strong>: phần tương tác
+(ΔTS × ΔNIM) bị dồn hết vào số hạng thứ hai. Đảo thứ tự — khối lượng × NIM mới, biên × TS cũ — thì tỷ
+trọng hai hiệu ứng đổi theo. Khi trình bày, ghi rõ quy ước và nêu <strong>khoảng</strong> thay vì một con số. Dùng NIM
+theo <strong>đúng định nghĩa mẫu số</strong> của ngân hàng đó (2.2); khi mẫu số là tổng tài sản, "hiệu ứng biên" gồm cả
+thay đổi <strong>cơ cấu tài sản</strong>, không chỉ giá.</p>
 <blockquote>
 <p><span class="tag tag-case">VCB</span> <em>Ví dụ:</em> NII 6M2026 tăng <strong>+32,1%</strong> (+8.946 tỷ). Tổng TS bình quân tăng 18,5% (2.151.669 →
 2.549.685 tỷ); NIM luỹ kế quy năm theo định nghĩa của VCB (÷ tổng TS bình quân) đi từ 2,59% lên 2,89%.</p>
@@ -2878,7 +3141,7 @@ theo <strong>đúng định nghĩa mẫu số</strong> của ngân hàng đó (2
 <td style="text-align: right;">58%</td>
 </tr>
 <tr>
-<td>Hiệu ứng lãi suất</td>
+<td>Hiệu ứng biên</td>
 <td style="text-align: right;">+3.795</td>
 <td style="text-align: right;">42%</td>
 </tr>
@@ -2889,7 +3152,9 @@ theo <strong>đúng định nghĩa mẫu số</strong> của ngân hàng đó (2
 </tr>
 </tbody>
 </table></div>
-<p>"NII tăng 32%" nghe như một thành tích về giá. Thực tế, hơn một nửa đến từ bảng cân đối to ra.</p>
+<p>Đảo thứ tự tách thì ra khoảng +5.744 / +3.203 (64% / 36%). Vậy khối lượng chiếm <strong>58–64%</strong> tuỳ quy ước.
+"NII tăng 32%" nghe như một thành tích về giá. Thực tế, hơn một nửa đến từ bảng cân đối to ra — kết luận
+này đứng vững dù chọn quy ước nào.</p>
 </blockquote>
 <p><strong>c) Tách tử số – mẫu số — cho mọi tỷ lệ.</strong> NPL, CIR, CASA ratio, LDR đều là phân số; tỷ lệ đổi có thể
 vì tử số, vì mẫu số, hoặc vì cả hai đi ngược chiều. Cách tách: tính lại tỷ lệ kỳ mới <strong>với mẫu số kỳ
@@ -2905,14 +3170,16 @@ thích <strong>số dư thay đổi vì đâu giữa hai ngày chốt</strong>:<
 
 tiền gửi có kỳ hạn:
   Gốc vào = mở mới (khách mới + khách cũ gửi thêm) + lãi nhập gốc khi tái tục
-  Gốc ra  = đáo hạn không tái tục + rút trước hạn
+  Gốc ra  = đáo hạn không tái tục + rút trước hạn (toàn bộ hoặc một phần)
   (gốc chuyển từ sổ cũ sang sổ tái tục có mặt ở CẢ HAI vế → triệt tiêu, KHÔNG phải tiền mới)
 
 cho vay:
-  Dư nợ cuối = dư nợ đầu + giải ngân − thu nợ gốc − xoá sổ                           (12.4)
+  Dư nợ cuối = dư nợ đầu + giải ngân − thu nợ gốc − xử lý rủi ro − bán nợ
+               ± chênh lệch tỷ giá (dư nợ ngoại tệ)                                  (12.4)
 </code></pre></div>
-<p>Phép kiểm đi kèm: cộng (vào − ra) qua các tháng phải <strong>khớp</strong> chênh lệch số dư giữa hai ngày chốt. Không
-khớp thì định nghĩa vào/ra đang sai — không có "phần dư" nào hợp lệ ở đây.</p>
+<p>Phép kiểm đi kèm: cộng (vào − ra) qua các tháng phải <strong>khớp</strong> chênh lệch số dư giữa hai ngày chốt. Khi đã
+đủ các dòng trên — kể cả tỷ giá — thì không có "phần dư" nào hợp lệ: không khớp nghĩa là định nghĩa vào/ra
+đang sai.</p>
 <blockquote>
 <p><span class="tag tag-other">AIV</span> <span class="tag tag-bay">BẪY</span> <em>Phép kiểm bắt được lỗi:</em> dòng vốn ròng cộng dồn 45 tháng ra <strong>1.209,4 tỷ</strong>, trong khi
 số dư chỉ tăng <strong>276,7 tỷ</strong> (308,5 → 585,2) — lệch 932,7 tỷ, gấp hơn bốn lần. Chính tài liệu nguồn xếp
@@ -3039,18 +3306,22 @@ lên mọi ngân hàng cùng lúc</strong> (8.1, 5.7). Trước khi tìm nguyên
 </tr>
 <tr>
 <td>Tăng trưởng tín dụng ytd</td>
-<td><strong>+11,6%</strong></td>
-<td><strong>+5,1%</strong></td>
-<td>hệ thống <strong>+7,73%</strong>: hai bên ở hai phía, và cả hai tự nêu là chủ ý</td>
+<td><strong>+11,6%</strong> <em>(theo room, riêng lẻ)</em></td>
+<td><strong>+5,1%</strong> <em>(cho vay KH, hợp nhất)</em></td>
+<td>hệ thống <strong>+7,73%</strong> (deck VCB) hoặc <strong>+8,51%</strong> (deck TCB): hai bên ở hai phía, và cả hai tự nêu là chủ ý</td>
 </tr>
 </tbody>
 </table></div>
-<p>Hai bên đo khác cửa sổ, nên bảng này chỉ dùng để so <strong>chiều</strong>, không so mức (bước 0, kiểm số 3).</p>
+<p>Hai bên đo khác cửa sổ <strong>và khác phạm vi</strong> — ngay cả số hệ thống cũng có hai bản —, nên bảng này chỉ
+dùng để so <strong>chiều</strong>, không so mức (bước 0, kiểm số 3; bẫy #11).</p>
 <p>⚠️ Hai ngân hàng đủ để thấy <em>cùng chiều</em> hay <em>ngược chiều</em>, nhưng <strong>không đủ để kết luận "của
 ngành"</strong> (luật thứ ba của thư viện). <em>"Nhất quán với yếu tố chung"</em> là cách nói đúng; <em>"do thị
 trường"</em> là cách nói quá.</p>
 </blockquote>
 <h3 id="115-buoc-4-hoi-vi-sao-en-khi-cham-ay">11.5 Bước 4 — Hỏi "vì sao" đến khi chạm đáy</h3>
+<p><strong>Viết giả thuyết trước khi đào dữ liệu.</strong> Khoanh xong thì ghi 3–5 giả thuyết, mỗi cái kèm <em>"nếu đúng thì
+dữ liệu sẽ cho thấy …"</em>, rồi mới mở dữ liệu chi tiết. Viết sau thì thấy gì trong dữ liệu cũng "giải thích"
+được. Giữ các dòng đó lại và chấm sau khi có kết quả: nhánh nào hay bị sót chính là điểm mù của mình.</p>
 <p>Lặp câu "vì sao" trên cấu phần đã khoanh. Ở ngân hàng có <strong>ba loại đáy</strong> — chạm một trong ba thì dừng:</p>
 <div class="wide"><table>
 <thead>
@@ -3090,6 +3361,7 @@ ngược lại. Phần còn lại là định giá lại khoản vay theo lãi s
 từng nhóm — <strong>deck không đủ để tách</strong>. Dừng ở đó, và ghi lại đúng như vậy.</p>
 </blockquote>
 <h3 id="116-truoc-khi-gui-ket-luan-nam-cau-tu-hoi">11.6 Trước khi gửi kết luận — năm câu tự hỏi</h3>
+<p>Câu đứng trước cả năm: kết luận có trả lời đúng <strong>quyết định</strong> đã gắn ở 11.0 không? Rồi:</p>
 <ol>
 <li>Con số gốc đã qua <strong>bước 0</strong> chưa — tái tạo được, và cùng định nghĩa giữa hai kỳ?</li>
 <li>Phép tách có <strong>cộng lại đúng</strong> biến động tổng không?</li>
@@ -3243,24 +3515,28 @@ phí tăng 62 bps. Q2/2025 dùng số tự tính 2,62%, không dùng số 3,0% c
 <li><strong>Bước 4:</strong> chân lợi suất chạm đáy dữ liệu — xem chuỗi "vì sao" ở 11.5.</li>
 </ul>
 <p><strong>Ca mẫu <span class="tag tag-case">TCB</span> — NIM giảm, cùng giai đoạn.</strong> NIM trượt 12 tháng công bố 3,9% → 3,6% (TCB ghi −20 bps
-theo số chưa làm tròn). Chi phí vốn 6 tháng 3,5% → 4,6% (<strong>+107 bps</strong>); CASA 41,1% → 38,3%.</p>
+theo số chưa làm tròn). Chuỗi theo quý trong deck, Q2/2025 → Q2/2026: lợi suất tài sản sinh lãi 7,0% →
+<strong>8,1% (+110 bps)</strong>, chi phí vốn 3,5% → <strong>4,8% (+130 bps)</strong>; CASA 41,1% → 38,3%.</p>
 <ul>
-<li>Chi phí vốn tăng hơn 100 bps mà NIM chỉ giảm khoảng 20 bps → chân lợi suất <strong>phải</strong> đã tăng bù phần
-  lớn. Nhưng NIM là trượt 12 tháng còn chi phí vốn là 6 tháng (khác cửa sổ — bước 0, kiểm số 3), và tài
-  liệu đang có không cho chuỗi lợi suất của TCB → kết luận được <strong>chiều</strong>, không ra được <strong>số</strong>.</li>
+<li>Chân chi phí tăng nhanh hơn chân lợi suất → NIM giảm. Hai chuỗi khác mẫu số (tài sản sinh lãi vs nguồn
+  huy động) và NIM công bố là trượt 12 tháng, nên chỉ đọc <strong>chiều</strong>, không trừ thẳng ra số (bước 0, kiểm
+  số 3; bẫy #3).</li>
 <li>Trong nội bộ TCB, CASA giảm cùng lúc chi phí vốn tăng — chuỗi "CASA → chi phí vốn" <strong>đúng theo thời
   gian</strong> ở đây (3.1).</li>
 </ul>
 <blockquote>
-<p>📌 <strong>Đọc hai ca cạnh nhau.</strong> Cùng giai đoạn, chi phí vốn tăng ở cả hai; NIM đi hai hướng ngược nhau.
-Chỗ tách hai ngân hàng nằm ở <strong>chân lợi suất</strong> — tức ở danh mục và chính sách giá, không ở nguồn vốn.
-Đây là loại kết luận chỉ có được khi có hai tổ chức neo.</p>
+<p>📌 <strong>Đọc hai ca cạnh nhau.</strong> Cùng giai đoạn, chân lợi suất của hai bên tăng gần như nhau (TCB +110 bps,
+VCB +94 bps); chân chi phí vốn mới lệch nhiều (TCB +130 bps, VCB +69 bps). Chỗ tách hai ngân hàng nằm ở
+<strong>chân nguồn vốn</strong> — và một phần có thể nằm ngay trong định nghĩa CASA của TCB, vốn gồm số dư sinh lời
+tự động có trả lãi (3.1). Hai bên khác mẫu số NIM nên chỉ so chiều. Đây là loại kết luận chỉ có được khi
+có hai tổ chức neo.</p>
 </blockquote>
 <p><strong>Quy tắc đọc:</strong></p>
 <ol>
 <li>Luôn trình bày NIM <strong>cùng hai chân</strong> của nó. Một con số NIM đứng một mình không hành động được.</li>
 <li>Chân chi phí thường mang nhiều yếu tố <strong>thị trường</strong>; chân lợi suất thường mang nhiều yếu tố <strong>của
-   mình</strong> (danh mục, giá). Đây là quy tắc ngón tay cái, không phải luật — kiểm bằng bước 3.</li>
+   mình</strong> (danh mục, giá). Đây là quy tắc ngón tay cái, không phải luật — kiểm bằng bước 3. Chính hai ca
+   mẫu trên là phản ví dụ: chân chi phí tách hai ngân hàng vì <strong>cơ cấu nguồn vốn</strong> của từng bên.</li>
 <li>NIM giảm cùng lúc nợ xấu tăng → kiểm <strong>lãi dự thu bị ngừng ghi</strong> trước khi đổ cho giá (5.5).</li>
 <li>Câu <em>"có kéo dài không"</em> là câu về <strong>kỳ hạn</strong>: tài sản và nguồn vốn định giá lại nhanh chậm khác
    nhau (3.6). Không có khe hở kỳ hạn thì không trả lời được — nói thẳng như vậy.</li>
@@ -3370,8 +3646,9 @@ tổng dư nợ ở cả hai kỳ. <strong>Không</strong> dùng NPL 0,98% công
 <ol>
 <li><strong>Mẫu số đã che gần một nửa.</strong> Nợ xấu tính bằng tiền tăng 11%; tỷ lệ chỉ nhích 3 bps vì dư nợ tăng
    cùng lúc.</li>
-<li><strong>Bên trong nợ xấu là hai dòng ngược chiều.</strong> Nhóm 3+4 — nợ <em>mới</em> xấu — tăng từ 983 lên 2.412 tỷ
-   (<strong>×2,45</strong>), trong khi nhóm 5 — nợ <em>cũ</em> — giảm 362 tỷ. Con số NPL tổng che mất dòng thứ nhất.</li>
+<li><strong>Bên trong nợ xấu là hai dòng ngược chiều.</strong> Nhóm 3+4 — gần với dòng nợ <em>mới</em> chuyển xấu — tăng từ
+   984 lên 2.413 tỷ (<strong>×2,45</strong>), trong khi nhóm 5 giảm 362 tỷ. Con số NPL tổng che mất dòng thứ nhất.
+   ("Mới" ở đây là suy luận: không có ma trận chuyển nhóm thì không biết chắc nợ đi từ đâu sang đâu.)</li>
 <li><strong>Hàng chờ đang dài ra.</strong> Nhóm 2 tăng 65% (từ 0,16% lên 0,25% dư nợ) — theo 3.3, đây là nợ xấu tiềm
    năng của một đến hai quý tới.</li>
 </ol>
@@ -3382,6 +3659,13 @@ việc lập đệm trước cho chính dòng nợ này.</p>
 <code>12.553 đầu kỳ + 4.421 trích lập + 0,1 tỷ giá = 16.974 tỷ cuối kỳ</code> — <strong>không có dòng sử dụng dự phòng
 để xử lý nợ</strong>. Vậy 362 tỷ nhóm 5 giảm <strong>không</strong> đến từ xoá nợ bằng dự phòng; còn lại là khách trả, thu
 hồi hay chuyển nhóm — <strong>thuyết minh không đủ để tách</strong>.</p>
+<p><strong>Một giả thuyết phải ghi, chưa kiểm được.</strong> Chương trình cơ cấu giữ nhóm sau bão Yagi (Quyết định
+1510/QĐ-TTg; hướng dẫn bằng TT 53/2024) có <strong>cửa sổ xem xét cơ cấu đến hết 31/12/2025</strong>, giữ nhóm <strong>chỉ
+trong thời hạn cơ cấu</strong>, và dự phòng bổ sung phải đủ 100% <strong>trước 31/12/2026</strong> (5.3). Nhóm 3+4 tăng ×2,45
+trong 6 tháng đầu 2026 nhất quán với việc một phần khoản đã cơ cấu quá hạn theo lịch và quay về nhóm theo DPD
+thực; chi phí tín dụng 0,21% → 0,35% cũng có thể gồm phần trích bổ sung theo lịch. Muốn kiểm phải có <strong>cờ
+"đã cơ cấu theo chương trình"</strong> theo từng khoản, mà thuyết minh không cung cấp. Ghi là giả thuyết, kèm đúng
+cái cần để kiểm.</p>
 <blockquote>
 <p><span class="tag tag-bay">BẪY</span> <span class="tag tag-case">VCB</span> <strong>Hai nguồn, hai độ lớn biến động.</strong> Số công bố đi 0,97% → 0,98% (+1 bp); số thuyết
 minh đi 0,578% → 0,611% (+3,3 bps). Hai con số không cùng phạm vi (3.3) — và chúng không chỉ khác
@@ -3394,8 +3678,8 @@ minh đi 0,578% → 0,611% (+3,3 bps). Hai con số không cùng phạm vi (3.3)
    dư nợ 12 tháng trước — 3.3).</li>
 <li>NPL luôn đi cùng <strong>chi phí tín dụng</strong> và <strong>tỷ lệ bao phủ</strong> — ba tầng (3.3). Một mình NPL không nói
    việc đó tốn bao nhiêu.</li>
-<li>NPL <strong>giảm</strong> → hỏi ngay: trong kỳ đã <strong>xoá nợ</strong> bao nhiêu, và có chương trình cơ cấu giữ nhóm nào
-   đang chạy không (5.3)?</li>
+<li>NPL <strong>đổi chiều</strong> → hỏi ngay: trong kỳ đã <strong>xử lý rủi ro</strong> bao nhiêu, và có chương trình cơ cấu giữ
+   nhóm nào đang chạy — <strong>hoặc vừa hết cửa sổ</strong> — không (5.3)?</li>
 </ol>
 <p><strong>Bẫy riêng:</strong> bẫy #8 (NPL không phải thước đo rủi ro đầy đủ) · bẫy #11 (nợ xấu có gồm trái phiếu
 doanh nghiệp hay không) · bẫy #12 (nhóm nợ có grain khách hàng) · NPL công bố không tái tạo được từ
@@ -3463,8 +3747,10 @@ từng tỷ.</p>
 </table></div>
 <ul>
 <li><strong>Bước 1:</strong> ở <strong>cả hai</strong> ngân hàng, số dư CASA <strong>vẫn tăng</strong>; ratio giảm hoàn toàn vì tiền gửi có kỳ
-  hạn tăng nhanh hơn. Câu trả lời cho sếp: <strong>không mất khách</strong> — khách gửi thêm vào kỳ hạn nhiều hơn.
-  Kể cả khi tính theo sai số làm tròn của tỷ lệ, số dư CASA của VCB vẫn tăng (khoảng +0,8% đến +1,4%).</li>
+  hạn tăng nhanh hơn. Câu trả lời cho sếp ở bước này: <strong>chưa thấy dấu hiệu mất số dư</strong> — tiền gửi có kỳ
+  hạn tăng nhanh hơn. Kể cả khi tính theo sai số làm tròn của tỷ lệ, số dư CASA của VCB vẫn tăng (khoảng
+  +0,8% đến +1,4%). Nhưng số dư tổng tăng <strong>không chứng minh</strong> được là không mất khách: vài khách lớn gửi
+  thêm có thể che nhiều khách nhỏ rời đi (quy tắc đọc số 3).</li>
 <li><strong>Bước 3:</strong> hai mô hình khác hẳn nhau mà cùng một hình dạng → nhất quán với yếu tố chung. Chính giai
   đoạn này chi phí vốn tăng ở cả hai (11.4): lãi suất có kỳ hạn hấp dẫn hơn thì tiền dịch từ không kỳ hạn
   sang có kỳ hạn.</li>
@@ -3481,15 +3767,26 @@ từng tỷ.</p>
 <li>Nhớ chiều đúng của chuỗi nhân quả: CASA giải thích chi phí vốn <strong>theo thời gian trong một ngân hàng</strong>,
    không giải thích <strong>mức</strong> chi phí vốn giữa các ngân hàng (3.1, bẫy #4).</li>
 </ol>
-<p><strong>Bẫy riêng:</strong> bẫy #1 (cộng số dư qua nhiều tháng) · bẫy #14 (số dư 31/12 và mốc 01/01/2025) · định
-nghĩa CASA giữa hai ngân hàng chưa được đối chiếu ở thư viện này — ví dụ trên chỉ so <strong>chiều</strong>.</p>
-<p><strong>Bối cảnh Việt Nam:</strong> trần lãi suất không kỳ hạn <strong>0,5%/năm</strong> (5.7) nghĩa là ngân hàng <strong>không thể</strong> giữ
-CASA bằng giá — chỉ bằng dịch vụ: miễn phí chuyển tiền, app, trả lương, hệ sinh thái thanh toán (8.1).
-Nên khi lãi suất có kỳ hạn tăng, CASA ratio giảm gần như là cơ học.</p>
+<p><strong>Bẫy riêng:</strong> bẫy #1 (cộng số dư qua nhiều tháng) · bẫy #14 (số dư 31/12 và mốc 01/01/2025) · bẫy #11:
+định nghĩa CASA của hai ngân hàng <strong>khác nhau</strong> — TCB gồm số dư sinh lời tự động, VCB thì không (3.1) —
+nên ví dụ trên chỉ so <strong>chiều</strong>.</p>
+<p><strong>Bối cảnh Việt Nam:</strong> trần lãi suất không kỳ hạn <strong>0,5%/năm</strong> (5.7) nghĩa là với tiền gửi không kỳ hạn
+thuần, ngân hàng <strong>không</strong> giữ CASA bằng giá được — chỉ bằng dịch vụ: miễn phí chuyển tiền, app, trả lương,
+hệ sinh thái thanh toán (8.1). Ngoại lệ là các sản phẩm <strong>sinh lời tự động</strong>: trả lãi cao hơn cho phần số
+dư nhàn rỗi, và một số ngân hàng tính phần này vào CASA. Với CASA thuần, khi lãi suất có kỳ hạn tăng thì
+CASA ratio giảm gần như là cơ học.</p>
+<blockquote>
+<p><strong>Câu trả lời gửi sếp</strong> — quay về quyết định ở 11.0 (<em>có cần chương trình giữ khách không kỳ hạn không?</em>),
+lấy VCB làm ví dụ: <em>"Chưa thấy dấu hiệu mất số dư: số dư không kỳ hạn vẫn tăng khoảng 1%, tỷ lệ giảm vì
+tiền gửi có kỳ hạn tăng 13% — cùng hình dạng ở một ngân hàng khác mô hình, nhất quán với lãi suất huy
+động đi lên. Có mất khách hay không thì số tổng chưa trả lời được: cần số khách active và số dư bình quân
+theo tháng. Đề xuất: chưa quyết chương trình giữ khách, lấy hai số đó trước."</em></p>
+</blockquote>
 <h3 id="124-tin-dung-tang-cham-do-room-do-cau-hay-do-lua-chon">12.4 Tín dụng tăng chậm — do room, do cầu, hay do lựa chọn?</h3>
 <p><strong>Câu sếp hỏi:</strong> <em>"Tín dụng mới tăng X% — vì sao chậm hơn kế hoạch / chậm hơn ngành?"</em></p>
 <p><strong>Cây tách.</strong></p>
 <div class="wide"><pre><code>Δ dư nợ  =  giải ngân mới  −  thu nợ gốc (đến hạn + trả trước hạn)                  (3.2: flow vs stock)
+            −  xử lý rủi ro  ±  chênh lệch tỷ giá                                       (11.2d)
              │
              ├─ RÀNG BUỘC: room NHNN cấp · CAR · LDR · vốn ngắn hạn cho vay dài hạn   (5.4 · 5.7)
              ├─ CẦU: hồ sơ nộp → duyệt → giải ngân (phễu khởi tạo)                    (3.2)
@@ -3499,45 +3796,57 @@ cắt theo: nhóm khách · sản phẩm · chi nhánh                          
 <p><strong>Dữ liệu cần:</strong> dư nợ theo phân khúc ở hai kỳ · giải ngân và thu nợ trong kỳ (flow) · phễu hồ sơ ·
 room được cấp và mức đã dùng (3.10) · chỉ tiêu theo chi nhánh (đã unpivot — 3.10).</p>
 <p><strong>Ca mẫu <span class="tag tag-case">VCB</span> — 31/12/2025 → 30/6/2026: tín dụng +5,1%, hệ thống +7,73%.</strong></p>
-<p>Bước 2, khoanh theo nhóm khách. Dư nợ từng nhóm <strong>suy ra</strong> từ tỷ trọng công bố (làm tròn đến 1%) × tổng
-dư nợ — 🟡, nên kèm khoảng sai số:</p>
+<p>Bước 2, khoanh theo nhóm khách. Tăng trưởng từng nhóm lấy <strong>trực tiếp từ deck</strong> (deck ghi "khoảng"); tỷ
+trọng đầu năm dùng để tính đóng góp:</p>
 <div class="wide"><table>
 <thead>
 <tr>
 <th>Nhóm khách</th>
-<th>Tỷ trọng FY25 → 2Q26</th>
-<th style="text-align: right;">Tăng trưởng</th>
-<th style="text-align: right;">Đóng góp vào +5,1%</th>
+<th>Tỷ trọng đầu năm</th>
+<th style="text-align: right;">Tăng trưởng ytd <em>(deck)</em></th>
+<th style="text-align: right;">Đóng góp</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Doanh nghiệp</td>
-<td>49% → 51%</td>
-<td style="text-align: right;"><strong>+9,3%</strong> <em>(khoảng 7–12%)</em></td>
-<td style="text-align: right;"><strong>+4,6 pp</strong></td>
+<td>49%</td>
+<td style="text-align: right;"><strong>~+8%</strong></td>
+<td style="text-align: right;"><strong>~+3,9 pp</strong></td>
 </tr>
 <tr>
 <td>SME</td>
-<td>6% → 6%</td>
-<td style="text-align: right;">+5,1%</td>
-<td style="text-align: right;">+0,3 pp</td>
+<td>6%</td>
+<td style="text-align: right;">~+10%</td>
+<td style="text-align: right;">~+0,6 pp</td>
 </tr>
 <tr>
 <td>Cá nhân</td>
-<td>45% → 43%</td>
-<td style="text-align: right;"><strong>+0,4%</strong> <em>(khoảng −2% đến +3%)</em></td>
-<td style="text-align: right;">+0,2 pp</td>
+<td>45%</td>
+<td style="text-align: right;"><strong>~+1,2%</strong></td>
+<td style="text-align: right;">~+0,5 pp</td>
+</tr>
+<tr>
+<td><strong>Cộng</strong></td>
+<td></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"><strong>~+5,0 pp</strong> <em>(khớp +5,1% trong sai số làm tròn)</em></td>
 </tr>
 </tbody>
 </table></div>
-<p>Đọc ra: <strong>gần như toàn bộ tăng trưởng đến từ doanh nghiệp; nửa cá nhân đứng yên.</strong> Cắt sâu thêm một
-tầng thì thấy vì sao "đứng yên" lại che chuyện: bên trong nửa cá nhân, cho vay sản xuất kinh doanh giảm
-khoảng 9% trong khi tiêu dùng và mua nhà tăng (11.3). Còn bên trong doanh nghiệp, nhóm FDI tăng hơn 16%.</p>
+<blockquote>
+<p>Chỉ tự suy tăng trưởng từ tỷ trọng đã làm tròn khi tài liệu <strong>không</strong> ghi số trực tiếp — suy từ tỷ trọng
+làm tròn đến 1% thì sai số lên tới vài điểm phần trăm.</p>
+</blockquote>
+<p>Đọc ra: <strong>khoảng bốn phần năm tăng trưởng đến từ doanh nghiệp; nửa cá nhân gần như đi ngang.</strong> Cắt sâu
+thêm một tầng thì thấy vì sao "đi ngang" lại che chuyện: bên trong nửa cá nhân, cho vay sản xuất kinh
+doanh giảm khoảng 9% trong khi tiêu dùng và mua nhà tăng (11.3). Còn bên trong doanh nghiệp, nhóm FDI tăng
+hơn 16%.</p>
 <ul>
-<li><strong>Bước 3:</strong> hệ thống +7,73% (≈ một nửa mục tiêu cả năm ~15% của NHNN, và tín dụng thường dồn vào quý 4 —
-  6.5) · TCB +11,6% · VCB +5,1%. Cùng một môi trường mà hai bên ở hai phía → đây là <strong>chuyện của từng
-  ngân hàng</strong>.</li>
+<li><strong>Bước 3:</strong> hệ thống +7,73% theo deck VCB (deck TCB ghi +8,51%) — ≈ một nửa mục tiêu cả năm ~15% của
+  NHNN, và tín dụng thường dồn vào quý 4 (6.5) · TCB +11,6% <em>(theo room, riêng lẻ)</em> · VCB +5,1% <em>(cho vay
+  KH, hợp nhất)</em>. Khác phạm vi nên chỉ so chiều (bẫy #11); nhưng khoảng cách đủ lớn để thấy hai bên ở hai
+  phía → đây là <strong>chuyện của từng ngân hàng</strong>.</li>
 <li><strong>Bước 4:</strong> chạm đáy <strong>quyết định</strong> — deck VCB nói rõ <em>"ưu tiên tối ưu hoá danh mục và cải thiện cơ cấu
   tài sản"</em>. Tăng chậm là <strong>lựa chọn</strong>, có người chịu trách nhiệm, không phải thất bại bán hàng.</li>
 </ul>
@@ -3723,10 +4032,10 @@ Cùng một cách làm cho cả hai chiều.</p>
  ├─ ĐỊNH KỲ — lặp lại được
  │    ├─ lãi thuần dịch vụ: thanh toán, thẻ, tài trợ thương mại, bancassurance  (luôn lấy THUẦN — 3.5)
  │    ├─ lãi thuần ngoại hối
- │    └─ chứng khoán, góp vốn — biến động theo thị trường
+ │    ├─ chứng khoán, góp vốn — biến động theo thị trường
+ │    └─ thu hồi nợ đã xử lý — ở VN lặp lại hằng năm, nhưng dao động mạnh      (3.3 · 3.5)
  └─ MỘT LẦN — không ngoại suy
       ├─ đánh giá lại / thanh lý tài sản, bán công ty con
-      ├─ thu hồi nợ đã xử lý (có thật, nhưng không bền)                       (3.3 · 3.5)
       └─ hoàn nhập dự phòng ghi vào &quot;thu khác&quot;
 </code></pre></div>
 <p><strong>Dữ liệu cần:</strong> thu ngoài lãi theo từng dòng ở hai kỳ · thuyết minh "thu nhập khác" (để biết khoản
@@ -3784,14 +4093,18 @@ nào một lần) · tách bancassurance khỏi các dòng phí khác.</p>
 trong bảng đang dùng.</p>
 <ul>
 <li><strong>Bước 1:</strong> <strong>89% mức tăng nằm ở một dòng</strong>, và deck nói rõ mức tăng đó đến từ đánh giá lại tài sản.
-  Ba dòng định kỳ tăng 4,7–8,2%. Loại hẳn dòng thu khác ở cả hai kỳ thì phần còn lại tăng <strong>+6,8%</strong>. Mục
-  3.5 ghi ~6,5%; chênh nhỏ này có thể do cách loại trừ khác nhau (cả dòng, hay chỉ khoản đánh giá lại) —
-  chưa đối chiếu.</li>
-<li><strong>Bước 4:</strong> chạm đáy <strong>sự kiện một lần</strong>. Câu trả lời cho sếp: <em>"+48% không giữ được; mức lặp lại được
-  là khoảng +7%."</em></li>
+  Ba dòng định kỳ tăng 4,7–8,2%. Có hai cách loại, cho hai con số:</li>
+<li>Loại <strong>cả dòng</strong> thu khác ở cả hai kỳ: phần còn lại tăng <strong>+6,8%</strong>.</li>
+<li>Chỉ loại <strong>khoản đánh giá lại 3.100 tỷ</strong> (cách 12.6 đang dùng): (10.759 − 3.100) ÷ 7.286 − 1 = <strong>+5,1%</strong>.</li>
 </ul>
+<p>Cách thứ hai sát thực tế VN hơn: phần còn lại của "thu khác" — thường chủ yếu là thu hồi nợ đã xử lý —
+  <strong>lặp lại hằng năm</strong> (VCB: khoảng 2.400 tỷ năm 2024, 3.600 tỷ năm 2025). Loại cả dòng là đánh giá thấp
+  phần định kỳ. Mục 3.5 ghi ~6,5% theo cách tính của deck.
+- <strong>Bước 4:</strong> chạm đáy <strong>sự kiện một lần</strong>. Câu trả lời cho sếp: <em>"+48% không giữ được; mức lặp lại được
+  là khoảng +5–7%, tuỳ cách loại."</em></p>
 <p><strong>Đặt cạnh <span class="tag tag-case">TCB</span>:</strong> thu ngoài lãi chiếm <strong>29,1%</strong> TOI ở TCB (6M2026) so với <strong>22,6%</strong> ở VCB — nhưng
-loại thu khác của VCB ra thì tỷ trọng của VCB chỉ còn khoảng <strong>13,7%</strong>. Chênh lệch "đa dạng hoá thu nhập"
+loại phần một lần của VCB ra thì tỷ trọng của VCB chỉ còn khoảng <strong>17,2%</strong> (chỉ loại khoản đánh giá lại;
+loại cả dòng thu khác thì còn 13,7%). Chênh lệch "đa dạng hoá thu nhập"
 giữa hai mô hình <strong>lớn hơn nhiều</strong> so với số công bố cho thấy. Muốn so cho đúng thì phải tách cùng cách ở
 TCB — tài liệu đang có chưa cho phân rã đó.</p>
 <p><strong>Quy tắc đọc:</strong></p>
@@ -3799,8 +4112,9 @@ TCB — tài liệu đang có chưa cho phân rã đó.</p>
 <li>Mọi biến động thu ngoài lãi đều bắt đầu bằng câu: <strong>"khoản này có lặp lại năm sau không?"</strong> (3.5)</li>
 <li>Lấy <strong>thuần</strong> (thu − chi) cho dịch vụ; thu gộp không so được giữa các ngân hàng.</li>
 <li>Tỷ trọng ngoài lãi / TOI chỉ đo đa dạng hoá khi đã <strong>loại phần một lần</strong> — cả ở tử lẫn mẫu.</li>
-<li>Thu hồi nợ đã xử lý tăng có thể là tin tốt về thu nợ, nhưng nó <strong>cạn dần</strong> — và có thể tăng nhanh do
-   luật mới về thu giữ tài sản bảo đảm (5.3), không do nghiệp vụ tốt lên.</li>
+<li>Thu hồi nợ đã xử lý ở ngân hàng VN <strong>lặp lại hằng năm</strong>, nên đừng loại cả dòng. Nhưng nó dao động
+   mạnh theo từng đợt xử lý, và có thể tăng nhanh do luật mới về thu giữ tài sản bảo đảm (5.3), không do
+   nghiệp vụ tốt lên — tách riêng khi đọc xu hướng.</li>
 </ol>
 <p><strong>Bẫy riêng:</strong> bẫy #9 (ngoại suy thu nhập bất thường) · thu ngoài lãi theo phạm vi <strong>hợp nhất</strong> gồm cả
 công ty con chứng khoán, bảo hiểm (6.4, 8.1) — so với ngân hàng không có hệ sinh thái đó là so khác phạm vi.</p>
@@ -3957,9 +4271,11 @@ cuối tháng, chưa có DPD; roll-rate và vintage dựng thêm được (04-se
 <ul>
 <li><strong>Bước 1</strong> (tách tử / mẫu — 11.2): nợ xấu +30%, dư nợ +30% → NPL đứng yên vì <strong>mẫu số chạy cùng tốc
   độ</strong>. NPL trễ 6 tháng đã là 2,6%.</li>
-<li><strong>Bước 2</strong> (khoanh): lượng chảy từ đúng hạn sang 90+ <strong>gần gấp đôi</strong>, và <strong>đầu chuỗi tăng mạnh nhất</strong>
-  (+33%) trong khi cuối chuỗi chỉ +7% → vấn đề nằm ở <strong>đầu vào</strong> (khách mới bắt đầu trễ hạn nhiều hơn),
-  không ở khâu thu nợ.</li>
+<li><strong>Bước 2</strong> (khoanh): lượng chảy từ đúng hạn sang 90+ <strong>gần gấp đôi</strong> (×1,89). Đừng so % tăng của từng
+  bước với nhau — các tỷ lệ chuyển có mức nền khác nhau (bước cuối 70% → 75% nghĩa là tỷ lệ khách tự khỏi
+  giảm từ 30% xuống 25%). Tách đúng thì theo <strong>tích</strong>: lấy log từng hệ số, đầu chuỗi chiếm khoảng <strong>45%</strong>
+  mức xấu đi, ba bước sau khoảng <strong>55%</strong> → <strong>cả khâu đầu vào lẫn khâu thu nợ đều xấu đi</strong>. Roll-rate một
+  mình chưa chỉ ra được nguồn chính — vintage ở bước tiếp theo mới chỉ ra.</li>
 <li><strong>Bước 2 tiếp:</strong> so <strong>cùng MOB 6</strong> — 0,8% → 0,9% → <strong>1,4%</strong>: cohort Q3 xấu gần gấp đôi cohort Q1 ở
   cùng tuổi (×1,75). Q4 mới MOB 3 đã 0,5%, gấp 2,5 lần Q1. Đây là <strong>danh mục mới xấu hơn</strong>, không phải danh mục cũ
   đang chín.</li>
@@ -4198,8 +4514,10 @@ quên <strong>trả trước hạn</strong>: lãi suất giảm thì khách tr�
 sản định giá lại <strong>sớm hơn</strong> hợp đồng · nói ΔNII thành ΔNIM mà không nêu mẫu số (bẫy #3).</p>
 <p><strong>Bối cảnh Việt Nam:</strong> <span class="tag tag-nen">NỀN</span> cho vay trung–dài hạn phổ biến dạng <strong>ưu đãi cố định một thời gian đầu rồi
 thả nổi</strong> theo lãi suất cơ sở cộng biên → khi hết ưu đãi, khoản vay <strong>chuyển khung</strong> định giá lại, nên khe
-hở đổi dù danh mục không đổi · <span class="tag tag-qd">QĐ</span> trần lãi suất không kỳ hạn <strong>0,5%/năm</strong> (5.7) nghĩa là CASA vốn đã
-gần sàn — giả định "CASA giảm đủ 1 điểm" ở Việt Nam gần như chắc chắn sai · hạn mức "vốn ngắn hạn cho vay
+hở đổi dù danh mục không đổi · <span class="tag tag-qd">QĐ</span> trần lãi suất không kỳ hạn <strong>0,5%/năm</strong> (5.7) nghĩa là CASA thuần
+vốn đã gần sàn — giả định "CASA giảm đủ 1 điểm" ở Việt Nam gần như chắc chắn sai. Ngoại lệ là phần số dư
+<strong>sinh lời tự động</strong> (3.1): trả lãi cao hơn và đổi giá theo thị trường, nên tách riêng phần này khỏi CASA
+thuần khi đặt giả định độ nhạy · hạn mức "vốn ngắn hạn cho vay
 trung–dài hạn" (5.4) là chỉ số <strong>kỳ hạn</strong>, không phải chỉ số lãi suất — tuân thủ nó không có nghĩa là ít
 nhạy với lãi suất.</p>
 <h3 id="1211-huy-ong-tang-manh-nguon-von-co-on-inh-hon-khong">12.11 Huy động tăng mạnh — nguồn vốn có ổn định hơn không?</h3>
