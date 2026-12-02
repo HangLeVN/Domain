@@ -80,6 +80,11 @@ blockquote p:last-child{margin-bottom:0}
 .tag-other{color:var(--t-other);background:var(--t-other-bg)}
 h2 .tag,h3 .tag{font-size:12px;vertical-align:.3em}
 .path{font:0.86em var(--mono);color:var(--muted);border-bottom:1px dotted var(--muted)}
+figure.fig{margin:1.4rem 0 1.8rem;padding:14px 14px 10px;background:var(--surface);border:1px solid var(--rule);border-radius:8px}
+figure.fig{overflow-x:auto;-webkit-overflow-scrolling:touch}
+figure.fig svg{display:block;width:100%;min-width:600px;height:auto}
+figure.fig figcaption{position:sticky;left:0;max-width:100%}
+figure.fig figcaption{margin-top:10px;padding-top:8px;border-top:1px solid var(--rule);font-size:13.5px;line-height:1.5;color:var(--muted)}
 
 /* mục lục */
 nav.toc{font-size:14px;line-height:1.45}
@@ -114,7 +119,7 @@ nav.toc a.active{color:var(--accent);background:var(--accent-soft)}
 <div class="shell">
 <aside class="side" id="toc" aria-label="Mục lục"><div class="drawer-head"><button type="button">Đóng</button></div><nav class="toc"><p class="toc-title">Mục lục</p><ol><li class="intro"><a href="#nhan-nguon-oc-truoc">Nhãn nguồn — đọc trước</a></li><li class="intro"><a href="#ban-o">Bản đồ</a></li><li class="part"><a href="#1-ngan-hang-kiem-tien-bang-cach-nao-nen">1. Ngân hàng kiếm tiền bằng cách nào</a><ol><li><a href="#11-mot-cau">1.1 Một câu</a></li><li><a href="#12-ieu-lam-ngan-hang-khac-moi-nganh-khac">1.2 Điều làm ngân hàng khác mọi ngành khác</a></li><li><a href="#13-tu-nguyen-lieu-en-loi-nhuan-bay-tang">1.3 Từ nguyên liệu đến lợi nhuận — bảy tầng</a></li></ol></li><li class="part"><a href="#2-bang-can-oi-cua-mot-ngan-hang-nen">2. Bảng cân đối của một ngân hàng</a><ol><li><a href="#21-hai-ben-cua-bang">2.1 Hai bên của bảng</a></li><li><a href="#22-hai-khai-niem-la-mau-so-cua-moi-ty-le">2.2 Hai khái niệm là mẫu số của mọi tỷ lệ</a></li><li><a href="#23-ty-trong-e-co-cam-giac-ve-o-lon">2.3 Tỷ trọng để có cảm giác về độ lớn</a></li></ol></li><li class="part"><a href="#3-muoi-mot-quy-trinh-nghiep-vu-va-chi-so-cua-tung-quy-trinh">3. Mười một quy trình nghiệp vụ và chỉ số của từng quy trình</a><ol><li><a href="#31-huy-ong-von-funding-deposit-taking">3.1 Huy động vốn (Funding / Deposit taking)</a></li><li><a href="#32-cap-tin-dung-credit-origination-underwriting">3.2 Cấp tín dụng (Credit origination &amp; underwriting)</a></li><li><a href="#33-quan-ly-chat-luong-tai-san-asset-quality-collection">3.3 Quản lý chất lượng tài sản (Asset quality &amp; collection)</a></li><li><a href="#34-thanh-toan-va-giao-dich-payments-transactions">3.4 Thanh toán và giao dịch (Payments &amp; transactions)</a></li><li><a href="#35-dich-vu-va-thu-nhap-ngoai-lai-fee-non-interest-income">3.5 Dịch vụ và thu nhập ngoài lãi (Fee &amp; non-interest income)</a></li><li><a href="#36-quan-ly-tai-san-no-va-thanh-khoan-alm-treasury">3.6 Quản lý tài sản – nợ và thanh khoản (ALM / Treasury)</a></li><li><a href="#37-quan-ly-von-va-tuan-thu-capital-regulatory-compliance">3.7 Quản lý vốn và tuân thủ (Capital &amp; regulatory compliance)</a></li><li><a href="#38-khach-hang-va-trai-nghiem-customer-lifecycle-cx">3.8 Khách hàng và trải nghiệm (Customer lifecycle &amp; CX)</a></li><li><a href="#39-van-hanh-va-chi-phi-operations-cost">3.9 Vận hành và chi phí (Operations &amp; cost)</a></li><li><a href="#310-ke-hoach-va-chi-tieu-planning-targets">3.10 Kế hoạch và chỉ tiêu (Planning &amp; targets)</a></li><li><a href="#311-phong-chong-rua-tien-gian-lan-va-an-ninh-giao-dich-aml-fraud">3.11 Phòng chống rửa tiền, gian lận và an ninh giao dịch (AML / Fraud)</a></li></ol></li><li class="part"><a href="#4-cay-metric-cac-chi-so-noi-voi-nhau-ra-sao">4. Cây metric — các chỉ số nối với nhau ra sao</a><ol><li><a href="#41-loi-nhuan-cua-mot-chi-nhanh-mot-san-pham-inh-gia-ieu-chuyen-von-noi-bo-ftp-nen">4.1 Lợi nhuận của một chi nhánh, một sản phẩm — định giá điều chuyển vốn nội bộ (FTP)</a></li><li><a href="#42-thi-truong-inh-gia-mot-ngan-hang-bang-gi-nen">4.2 Thị trường định giá một ngân hàng bằng gì</a></li><li><a href="#43-khi-giao-muc-tieu-chi-so-ich-au-vao-bao-ve-nen">4.3 Khi giao mục tiêu: chỉ số đích, đầu vào, bảo vệ</a></li></ol></li><li class="part"><a href="#5-quy-inh-bat-buoc-phai-biet-q">5. Quy định bắt buộc phải biết</a><ol><li><a href="#51-nam-nhom-no-va-ty-le-du-phong">5.1 Năm nhóm nợ và tỷ lệ dự phòng</a></li><li><a href="#52-hai-loai-du-phong-va-vi-sao-tsb-quan-trong">5.2 Hai loại dự phòng — và vì sao TSBĐ quan trọng</a></li><li><a href="#53-cam-bay-quan-trong-nhat-ve-no-xau-bo-loc-chinh-sach">5.3 Cạm bẫy quan trọng nhất về nợ xấu: bộ lọc chính sách</a></li><li><a href="#54-cac-han-muc-an-toan">5.4 Các hạn mức an toàn</a></li><li><a href="#55-lai-du-thu-thu-nhap-a-ghi-nhung-chua-thu-uoc-tien">5.5 Lãi dự thu — thu nhập đã ghi nhưng chưa thu được tiền</a></li><li><a href="#56-gioi-han-cap-tin-dung-cho-mot-khach-hang-q">5.6 Giới hạn cấp tín dụng cho một khách hàng</a></li><li><a href="#57-cong-cu-cua-nhnn-cham-thang-vao-so-lieu-tung-ngan-hang-q">5.7 Công cụ của NHNN chạm thẳng vào số liệu từng ngân hàng</a></li></ol></li><li class="part"><a href="#6-chuan-oc-so-ngan-hang-nen">6. Chuẩn đọc số ngân hàng</a><ol><li><a href="#61-ky-bao-cao-quy-vs-luy-ke-vs-truot-12-thang">6.1 Kỳ báo cáo: quý vs luỹ kế vs trượt 12 tháng</a></li><li><a href="#62-quy-oi-nam-annualisation">6.2 Quy đổi năm (annualisation)</a></li><li><a href="#63-binh-quan-may-iem">6.3 Bình quân mấy điểm?</a></li><li><a href="#64-hop-nhat-vs-rieng-le">6.4 Hợp nhất vs riêng lẻ</a></li><li><a href="#65-mua-vu-cua-ngan-hang-viet-nam">6.5 Mùa vụ của ngân hàng Việt Nam</a></li><li><a href="#66-khi-tu-dung-so-du-tu-du-lieu-hop-ong-ngay-chot-ieu-kien-bien-gop-ky">6.6 Khi tự dựng số dư từ dữ liệu hợp đồng: ngày chốt, điều kiện biên, gộp kỳ</a></li></ol></li><li class="part"><a href="#7-muoi-tam-cam-bay-khi-lam-so-ngan-hang-bay">7. Mười tám cạm bẫy khi làm số ngân hàng</a></li><li class="part"><a href="#8-boi-canh-nganh-ngan-hang-viet-nam-nen-q">8. Bối cảnh ngành ngân hàng Việt Nam</a><ol><li><a href="#81-bay-ac-thu">8.1 Bảy đặc thù</a></li><li><a href="#82-du-lieu-trong-mot-ngan-hang-nam-o-au-nen">8.2 Dữ liệu trong một ngân hàng nằm ở đâu</a></li></ol></li><li class="part"><a href="#9-tu-ien-thuat-ngu">9. Từ điển thuật ngữ</a></li><li class="part"><a href="#10-hai-ca-mau-va-oc-tiep-gi">10. Hai ca mẫu, và đọc tiếp gì</a><ol><li><a href="#101-tcb-va-vcb-dung-e-lam-gi">10.1 TCB và VCB — dùng để làm gì</a></li><li><a href="#102-oc-tiep-trong-thu-vien-nay">10.2 Đọc tiếp trong thư viện này</a></li><li><a href="#103-cau-tu-kiem">10.3 Câu tự kiểm</a></li></ol></li><li class="part"><a href="#11-tu-cau-hoi-en-ket-luan-nen">11. Từ câu hỏi đến kết luận</a><ol><li><a href="#110-truoc-khi-mo-du-lieu-gan-quyet-inh-xep-loai-bai-toan">11.0 Trước khi mở dữ liệu — gắn quyết định, xếp loại bài toán</a></li><li><a href="#111-buoc-0-con-so-co-ung-va-co-so-uoc-khong">11.1 Bước 0 — Con số có đúng và có so được không?</a></li><li><a href="#112-buoc-1-tach-bon-phep-tach-chuan-cua-nganh">11.2 Bước 1 — Tách: bốn phép tách chuẩn của ngành</a></li><li><a href="#113-buoc-2-khoanh-cat-theo-chieu-nao">11.3 Bước 2 — Khoanh: cắt theo chiều nào</a></li><li><a href="#114-buoc-3-cua-nganh-hay-cua-minh">11.4 Bước 3 — Của ngành hay của mình?</a></li><li><a href="#115-buoc-4-hoi-vi-sao-en-khi-cham-ay">11.5 Bước 4 — Hỏi &quot;vì sao&quot; đến khi chạm đáy</a></li><li><a href="#116-truoc-khi-gui-ket-luan-nam-cau-tu-hoi">11.6 Trước khi gửi kết luận — năm câu tự hỏi</a></li></ol></li><li class="part"><a href="#12-cau-hoi-kinh-ien-lam-mau-tung-buoc">12. Câu hỏi kinh điển — làm mẫu từng bước</a><ol><li><a href="#121-nim-thay-oi-chan-nao-keo">12.1 NIM thay đổi — chân nào kéo?</a></li><li><a href="#122-no-xau-tang-that-do-mau-so-hay-do-chinh-sach">12.2 Nợ xấu tăng — thật, do mẫu số, hay do chính sách?</a></li><li><a href="#123-casa-giam-mat-khach-hay-khach-chuyen-sang-co-ky-han">12.3 CASA giảm — mất khách, hay khách chuyển sang có kỳ hạn?</a></li><li><a href="#124-tin-dung-tang-cham-do-room-do-cau-hay-do-lua-chon">12.4 Tín dụng tăng chậm — do room, do cầu, hay do lựa chọn?</a></li><li><a href="#125-chi-nhanh-nao-that-su-hieu-qua">12.5 Chi nhánh nào thật sự hiệu quả?</a></li><li><a href="#126-cir-thay-oi-do-chi-phi-hay-do-thu-nhap">12.6 CIR thay đổi — do chi phí hay do thu nhập?</a></li><li><a href="#127-thu-ngoai-lai-bien-ong-phan-inh-ky-hay-phan-mot-lan">12.7 Thu ngoài lãi biến động — phần định kỳ hay phần một lần?</a></li><li><a href="#128-danh-muc-cho-vay-tieu-dung-co-ang-xau-i-khong">12.8 Danh mục cho vay tiêu dùng có đang xấu đi không?</a></li><li><a href="#129-chien-dich-huy-ong-co-mang-ve-tien-moi-khong">12.9 Chiến dịch huy động có mang về tiền mới không?</a></li><li><a href="#1210-lai-suat-giam-1-iem-thi-nii-thay-oi-bao-nhieu">12.10 Lãi suất giảm 1 điểm thì NII thay đổi bao nhiêu?</a></li><li><a href="#1211-huy-ong-tang-manh-nguon-von-co-on-inh-hon-khong">12.11 Huy động tăng mạnh — nguồn vốn có ổn định hơn không?</a></li></ol></li></ol></nav></aside>
 <main>
-<header class="hero"><p class="eyebrow">Domain primer · Ngân hàng</p><h1>Nhập môn domain ngân hàng Việt Nam</h1><p class="meta">Bản HTML của <code>banking/DOMAIN-PRIMER.md</code> · cập nhật 30/11/2026</p></header>
+<header class="hero"><p class="eyebrow">Domain primer · Ngân hàng</p><h1>Nhập môn domain ngân hàng Việt Nam</h1><p class="meta">Bản HTML của <code>banking/DOMAIN-PRIMER.md</code> · cập nhật 02/12/2026</p></header>
 
 <p>Tài liệu này dành cho <strong>người mới tiếp cận ngành</strong>, và nó trả lời năm câu:</p>
 <ol>
@@ -278,6 +283,32 @@ mức bình thường.</p>
 </tr>
 </tbody>
 </table></div>
+<figure class="fig"><svg aria-label="Dòng tiền của ngân hàng: nhận tiền gửi với lãi suất rẻ, cho vay với lãi suất đắt hơn, trừ phần cho vay không thu hồi được. Chênh lệch hai mức lãi suất (spread) chưa phải NIM." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 366" width="720" height="366" role="img"><title>Dòng tiền giữa người gửi, ngân hàng và người vay</title><style>
+.fg-t{fill:var(--ink,#172224);font:500 14px var(--sans,'Be Vietnam Pro',system-ui,sans-serif)}
+.fg-b{font-weight:600}
+.fg-m{fill:var(--muted,#56676A)}
+.fg-s{font-size:12.5px}
+.fg-l{font-size:16px}
+.fg-c{text-anchor:middle}
+.fg-e{text-anchor:end}
+.fg-box{fill:var(--surface,#fff);stroke:var(--rule,#D9E1E1);stroke-width:1.5}
+.fg-gray{fill:var(--code-bg,#EBF0F0);stroke:var(--rule,#D9E1E1);stroke-width:1.2}
+.fg-acc{fill:var(--accent,#0F5F63)}
+.fg-accs{fill:var(--accent-soft,#DCEAEA);stroke:var(--accent,#0F5F63);stroke-width:1.2}
+.fg-neg{fill:var(--t-bay,#96460A)}
+.fg-negs{fill:var(--t-bay-bg,#FBE9D8);stroke:var(--t-bay,#96460A);stroke-width:1.2}
+.fg-warns{fill:var(--warn-bg,#FDF3E4);stroke:var(--warn-rule,#D98E2B);stroke-width:1.5}
+.fg-ser2{fill:var(--muted,#56676A)}
+.fg-on{fill:var(--surface,#fff)}
+.fg-tacc{fill:var(--accent,#0F5F63)}
+.fg-tneg{fill:var(--t-bay,#96460A)}
+.fg-ln{stroke:var(--muted,#56676A);stroke-width:1.6;fill:none}
+.fg-lnd{stroke:var(--muted,#56676A);stroke-width:1;fill:none;stroke-dasharray:3 3}
+.fg-lna{stroke:var(--accent,#0F5F63);stroke-width:2;fill:none}
+.fg-lnn{stroke:var(--t-bay,#96460A);stroke-width:2;fill:none}
+.fg-arr{fill:var(--muted,#56676A)}
+</style><defs><marker id="ftc-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fg-arr"/></marker></defs><rect x="10" y="20" width="150" height="80" rx="6" class="fg-box"/><text x="85" y="56" class="fg-t fg-c fg-b">Người gửi tiền</text><text x="85" y="76" class="fg-t fg-c fg-m fg-s">(người A)</text><rect x="285" y="20" width="150" height="80" rx="6" class="fg-acc"/><text x="360" y="66" class="fg-t fg-c fg-b fg-on fg-l">NGÂN HÀNG</text><rect x="560" y="20" width="150" height="80" rx="6" class="fg-box"/><text x="635" y="56" class="fg-t fg-c fg-b">Người vay tiền</text><text x="635" y="76" class="fg-t fg-c fg-m fg-s">(người B)</text><line x1="164" y1="44" x2="281" y2="44" class="fg-ln" marker-end="url(#ftc-a)"/><text x="222" y="36" class="fg-t fg-c fg-s fg-m">gửi tiền</text><line x1="439" y1="44" x2="556" y2="44" class="fg-ln" marker-end="url(#ftc-a)"/><text x="497" y="36" class="fg-t fg-c fg-s fg-m">cho vay</text><line x1="281" y1="80" x2="164" y2="80" class="fg-lna" marker-end="url(#ftc-a)"/><text x="222" y="98" class="fg-t fg-c fg-s fg-tacc fg-b">lãi huy động: rẻ</text><line x1="556" y1="80" x2="439" y2="80" class="fg-lna" marker-end="url(#ftc-a)"/><text x="497" y="98" class="fg-t fg-c fg-s fg-tacc fg-b">lãi cho vay: đắt hơn</text><text x="10" y="150" class="fg-t fg-s fg-m">Hai mức lãi suất đặt cạnh nhau (độ dài chỉ minh hoạ)</text><text x="160" y="187" class="fg-t fg-e">Lãi suất cho vay</text><rect x="170" y="168" width="380" height="26" rx="4" class="fg-acc"/><text x="160" y="221" class="fg-t fg-e">Lãi suất huy động</text><rect x="170" y="202" width="190" height="26" rx="4" class="fg-ser2"/><rect x="360" y="202" width="130" height="26" rx="4" class="fg-accs"/><rect x="490" y="202" width="60" height="26" rx="4" class="fg-negs"/><text x="425" y="220" class="fg-t fg-c fg-s fg-b fg-tacc">chênh lệch</text><text x="520" y="220" class="fg-t fg-c fg-s fg-b fg-tneg">nợ xấu</text><line x1="520" y1="230" x2="520" y2="244" class="fg-lnn"/><text x="520" y="260" class="fg-t fg-c fg-s fg-tneg">phần cho vay không thu hồi được → phải trừ đi</text><rect x="10" y="282" width="700" height="70" rx="6" class="fg-warns"/><text x="24" y="306" class="fg-t fg-b">Chênh lệch giữa hai thanh là spread (chênh lệch lãi suất) — chưa phải NIM.</text><text x="24" y="328" class="fg-t fg-s">NIM = lãi thuần ÷ tài sản sinh lời bình quân của cả ngân hàng: còn phụ thuộc cơ cấu tài sản</text><text x="24" y="345" class="fg-t fg-s">và nguồn vốn (mục 2.2), không chỉ hai mức lãi suất.</text></svg>
+<figcaption>Dòng tiền của ngân hàng: nhận tiền gửi với lãi suất rẻ, cho vay với lãi suất đắt hơn, trừ phần cho vay không thu hồi được. Chênh lệch hai mức lãi suất (spread) chưa phải NIM.</figcaption></figure>
 <h3 id="12-ieu-lam-ngan-hang-khac-moi-nganh-khac">1.2 Điều làm ngân hàng khác mọi ngành khác</h3>
 <p>Đây là bốn đặc thù mà người từ ngành khác sang thường bỏ qua, và cả bốn đều dẫn tới một loại chỉ số
 riêng:</p>
@@ -297,6 +328,32 @@ tài sản, tức <strong>tài sản gấp khoảng 7 lần vốn trở lên</st
 <p><span class="tag tag-case">TCB</span> <span class="tag tag-case">VCB</span> <em>Minh hoạ:</em> tài sản ÷ vốn chủ (bình quân 12 tháng đến 30/6/2026, suy từ ROE ÷ ROA) là <strong>6,7 lần</strong> ở TCB và <strong>10,7 lần</strong> ở
 VCB. Với đòn bẩy 10 lần, mất <strong>1%</strong> giá trị tài sản là mất <strong>10%</strong> vốn chủ.</p>
 </blockquote>
+<figure class="fig"><svg aria-label="Đòn bẩy khuếch đại: cùng mất 1% giá trị tài sản, vốn chủ của TCB mất 6,7% và vốn chủ của VCB mất 10,7%." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 232" width="720" height="232" role="img"><title>Đòn bẩy khuếch đại tổn thất lên vốn chủ sở hữu</title><style>
+.fg-t{fill:var(--ink,#172224);font:500 14px var(--sans,'Be Vietnam Pro',system-ui,sans-serif)}
+.fg-b{font-weight:600}
+.fg-m{fill:var(--muted,#56676A)}
+.fg-s{font-size:12.5px}
+.fg-l{font-size:16px}
+.fg-c{text-anchor:middle}
+.fg-e{text-anchor:end}
+.fg-box{fill:var(--surface,#fff);stroke:var(--rule,#D9E1E1);stroke-width:1.5}
+.fg-gray{fill:var(--code-bg,#EBF0F0);stroke:var(--rule,#D9E1E1);stroke-width:1.2}
+.fg-acc{fill:var(--accent,#0F5F63)}
+.fg-accs{fill:var(--accent-soft,#DCEAEA);stroke:var(--accent,#0F5F63);stroke-width:1.2}
+.fg-neg{fill:var(--t-bay,#96460A)}
+.fg-negs{fill:var(--t-bay-bg,#FBE9D8);stroke:var(--t-bay,#96460A);stroke-width:1.2}
+.fg-warns{fill:var(--warn-bg,#FDF3E4);stroke:var(--warn-rule,#D98E2B);stroke-width:1.5}
+.fg-ser2{fill:var(--muted,#56676A)}
+.fg-on{fill:var(--surface,#fff)}
+.fg-tacc{fill:var(--accent,#0F5F63)}
+.fg-tneg{fill:var(--t-bay,#96460A)}
+.fg-ln{stroke:var(--muted,#56676A);stroke-width:1.6;fill:none}
+.fg-lnd{stroke:var(--muted,#56676A);stroke-width:1;fill:none;stroke-dasharray:3 3}
+.fg-lna{stroke:var(--accent,#0F5F63);stroke-width:2;fill:none}
+.fg-lnn{stroke:var(--t-bay,#96460A);stroke-width:2;fill:none}
+.fg-arr{fill:var(--muted,#56676A)}
+</style><defs></defs><text x="10" y="22" class="fg-t fg-b">Cùng mất 1% giá trị tài sản, vốn chủ mất bao nhiêu?</text><text x="10" y="84" class="fg-t fg-b fg-l">TCB</text><text x="10" y="104" class="fg-t fg-s fg-m">đòn bẩy 6,7×</text><rect x="120" y="60" width="520" height="36" rx="4" class="fg-accs"/><rect x="605.16" y="60" width="34.84" height="36" rx="4" class="fg-neg"/><text x="128" y="84" class="fg-t fg-s">Vốn chủ sở hữu (100%)</text><text x="650" y="84" class="fg-t fg-b fg-tneg">mất 6,7%</text><text x="10" y="154" class="fg-t fg-b fg-l">VCB</text><text x="10" y="174" class="fg-t fg-s fg-m">đòn bẩy 10,7×</text><rect x="120" y="130" width="520" height="36" rx="4" class="fg-accs"/><rect x="584.36" y="130" width="55.64" height="36" rx="4" class="fg-neg"/><text x="128" y="154" class="fg-t fg-s">Vốn chủ sở hữu (100%)</text><text x="650" y="154" class="fg-t fg-b fg-tneg">mất 10,7%</text><text x="10" y="218" class="fg-t fg-s fg-m">Đòn bẩy = tài sản ÷ vốn chủ, bình quân 12 tháng đến 30/6/2026 (suy từ ROE ÷ ROA).</text></svg>
+<figcaption>Đòn bẩy khuếch đại: cùng mất 1% giá trị tài sản, vốn chủ của TCB mất 6,7% và vốn chủ của VCB mất 10,7%.</figcaption></figure>
 <p>Hệ quả: nhà nước phải giới hạn đòn bẩy bằng <strong>hệ số an toàn vốn (CAR)</strong>, và CAR trở thành <em>giấy phép
 tăng trưởng</em> — muốn cho vay thêm thì phải có vốn thêm.</p>
 <p><strong>d) Thanh khoản có thể chết trước khi lợi nhuận chết.</strong> Tiền gửi có thể rút bất cứ lúc nào, còn khoản
@@ -377,6 +434,32 @@ thanh khoản.</p>
 </tr>
 </tbody>
 </table></div>
+<figure class="fig"><svg aria-label="Bảy tầng từ thu nhập lãi xuống lợi nhuận, kèm chỉ số chuẩn hoá của từng tầng." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 424" width="720" height="424" role="img"><title>Chuỗi bảy tầng từ thu nhập lãi xuống lợi nhuận</title><style>
+.fg-t{fill:var(--ink,#172224);font:500 14px var(--sans,'Be Vietnam Pro',system-ui,sans-serif)}
+.fg-b{font-weight:600}
+.fg-m{fill:var(--muted,#56676A)}
+.fg-s{font-size:12.5px}
+.fg-l{font-size:16px}
+.fg-c{text-anchor:middle}
+.fg-e{text-anchor:end}
+.fg-box{fill:var(--surface,#fff);stroke:var(--rule,#D9E1E1);stroke-width:1.5}
+.fg-gray{fill:var(--code-bg,#EBF0F0);stroke:var(--rule,#D9E1E1);stroke-width:1.2}
+.fg-acc{fill:var(--accent,#0F5F63)}
+.fg-accs{fill:var(--accent-soft,#DCEAEA);stroke:var(--accent,#0F5F63);stroke-width:1.2}
+.fg-neg{fill:var(--t-bay,#96460A)}
+.fg-negs{fill:var(--t-bay-bg,#FBE9D8);stroke:var(--t-bay,#96460A);stroke-width:1.2}
+.fg-warns{fill:var(--warn-bg,#FDF3E4);stroke:var(--warn-rule,#D98E2B);stroke-width:1.5}
+.fg-ser2{fill:var(--muted,#56676A)}
+.fg-on{fill:var(--surface,#fff)}
+.fg-tacc{fill:var(--accent,#0F5F63)}
+.fg-tneg{fill:var(--t-bay,#96460A)}
+.fg-ln{stroke:var(--muted,#56676A);stroke-width:1.6;fill:none}
+.fg-lnd{stroke:var(--muted,#56676A);stroke-width:1;fill:none;stroke-dasharray:3 3}
+.fg-lna{stroke:var(--accent,#0F5F63);stroke-width:2;fill:none}
+.fg-lnn{stroke:var(--t-bay,#96460A);stroke-width:2;fill:none}
+.fg-arr{fill:var(--muted,#56676A)}
+</style><defs></defs><text x="10" y="20" class="fg-t fg-s fg-m">Số minh hoạ (thu nhập lãi = 100) để thấy hình dạng chuỗi — không phải của ngân hàng nào.</text><text x="260" y="59" class="fg-t fg-e fg-s">1  Thu nhập lãi</text><rect x="272.0" y="40" width="270.0" height="28" rx="3" class="fg-accs"/><text x="550.0" y="59" class="fg-t fg-s fg-b">100</text><text x="602" y="59" class="fg-t fg-s fg-tacc">lợi suất tài sản</text><text x="260" y="97" class="fg-t fg-e fg-s">2  − Chi phí lãi</text><rect x="407.0" y="78" width="135.0" height="28" rx="3" class="fg-neg"/><text x="550.0" y="97" class="fg-t fg-s fg-b fg-tneg">−50</text><text x="602" y="97" class="fg-t fg-s fg-tacc">chi phí vốn</text><text x="260" y="135" class="fg-t fg-e fg-s fg-b">3  = Thu nhập lãi thuần (NII)</text><rect x="272.0" y="116" width="135.0" height="28" rx="3" class="fg-acc"/><text x="415.0" y="135" class="fg-t fg-s fg-b">50</text><text x="602" y="135" class="fg-t fg-s fg-tacc">NIM</text><text x="260" y="173" class="fg-t fg-e fg-s">4  + Thu nhập ngoài lãi</text><rect x="407.0" y="154" width="40.5" height="28" rx="3" class="fg-accs"/><text x="455.5" y="173" class="fg-t fg-s fg-b">+15</text><text x="602" y="173" class="fg-t fg-s fg-tacc">tỷ trọng ngoài lãi</text><text x="260" y="211" class="fg-t fg-e fg-s fg-b">5  = Tổng thu nhập hoạt động (TOI)</text><rect x="272.0" y="192" width="175.5" height="28" rx="3" class="fg-acc"/><text x="455.5" y="211" class="fg-t fg-s fg-b">65</text><text x="260" y="249" class="fg-t fg-e fg-s">6  − Chi phí hoạt động (OPEX)</text><rect x="380.0" y="230" width="67.5" height="28" rx="3" class="fg-neg"/><text x="455.5" y="249" class="fg-t fg-s fg-b fg-tneg">−25</text><text x="602" y="249" class="fg-t fg-s fg-tacc">CIR</text><text x="260" y="287" class="fg-t fg-e fg-s">7  − Chi phí dự phòng</text><rect x="353.0" y="268" width="27.0" height="28" rx="3" class="fg-neg"/><text x="388.0" y="287" class="fg-t fg-s fg-b fg-tneg">−10</text><text x="602" y="287" class="fg-t fg-s fg-tacc">chi phí tín dụng</text><text x="260" y="325" class="fg-t fg-e fg-s fg-b">=  Lợi nhuận trước thuế (LNTT)</text><rect x="272.0" y="306" width="81.0" height="28" rx="3" class="fg-acc"/><text x="361.0" y="325" class="fg-t fg-s fg-b">30</text><text x="602" y="325" class="fg-t fg-s fg-tacc">chỉ tiêu kế hoạch</text><text x="260" y="363" class="fg-t fg-e fg-s">−  Thuế thu nhập DN (20%)</text><rect x="336.8" y="344" width="16.200000000000003" height="28" rx="3" class="fg-neg"/><text x="361.0" y="363" class="fg-t fg-s fg-b fg-tneg">−6</text><text x="260" y="401" class="fg-t fg-e fg-s fg-b">=  Lợi nhuận sau thuế (LNST)</text><rect x="272.0" y="382" width="64.80000000000001" height="28" rx="3" class="fg-acc"/><text x="344.8" y="401" class="fg-t fg-s fg-b">24</text><text x="602" y="401" class="fg-t fg-s fg-tacc">→ ROA, ROE</text><line x1="272" y1="36" x2="272" y2="416" class="fg-lnd"/></svg>
+<figcaption>Bảy tầng từ thu nhập lãi xuống lợi nhuận, kèm chỉ số chuẩn hoá của từng tầng.</figcaption></figure>
 <blockquote>
 <p><span class="tag tag-bay">BẪY</span> Ngân hàng Việt Nam công bố kế hoạch và tăng trưởng theo <strong>LNTT</strong>, nhưng ROA/ROE theo <strong>LNST</strong>.
 Lấy LNTT chia vốn chủ sẽ ra một "ROE" cao hơn thật khoảng một phần tư.</p>
@@ -435,6 +518,32 @@ xếp hạng ngân hàng bằng một chỉ số duy nhất</strong>.</p>
 </tr>
 </tbody>
 </table></div>
+<figure class="fig"><svg aria-label="Bảng cân đối có hai bên cân bằng nhau: tài sản là tiền đang được dùng vào việc gì, nợ và vốn là tiền đến từ đâu." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430" role="img"><title>Hai bên của bảng cân đối ngân hàng</title><style>
+.fg-t{fill:var(--ink,#172224);font:500 14px var(--sans,'Be Vietnam Pro',system-ui,sans-serif)}
+.fg-b{font-weight:600}
+.fg-m{fill:var(--muted,#56676A)}
+.fg-s{font-size:12.5px}
+.fg-l{font-size:16px}
+.fg-c{text-anchor:middle}
+.fg-e{text-anchor:end}
+.fg-box{fill:var(--surface,#fff);stroke:var(--rule,#D9E1E1);stroke-width:1.5}
+.fg-gray{fill:var(--code-bg,#EBF0F0);stroke:var(--rule,#D9E1E1);stroke-width:1.2}
+.fg-acc{fill:var(--accent,#0F5F63)}
+.fg-accs{fill:var(--accent-soft,#DCEAEA);stroke:var(--accent,#0F5F63);stroke-width:1.2}
+.fg-neg{fill:var(--t-bay,#96460A)}
+.fg-negs{fill:var(--t-bay-bg,#FBE9D8);stroke:var(--t-bay,#96460A);stroke-width:1.2}
+.fg-warns{fill:var(--warn-bg,#FDF3E4);stroke:var(--warn-rule,#D98E2B);stroke-width:1.5}
+.fg-ser2{fill:var(--muted,#56676A)}
+.fg-on{fill:var(--surface,#fff)}
+.fg-tacc{fill:var(--accent,#0F5F63)}
+.fg-tneg{fill:var(--t-bay,#96460A)}
+.fg-ln{stroke:var(--muted,#56676A);stroke-width:1.6;fill:none}
+.fg-lnd{stroke:var(--muted,#56676A);stroke-width:1;fill:none;stroke-dasharray:3 3}
+.fg-lna{stroke:var(--accent,#0F5F63);stroke-width:2;fill:none}
+.fg-lnn{stroke:var(--t-bay,#96460A);stroke-width:2;fill:none}
+.fg-arr{fill:var(--muted,#56676A)}
+</style><defs></defs><text x="170" y="24" class="fg-t fg-c fg-b fg-l">TÀI SẢN</text><text x="170" y="43" class="fg-t fg-c fg-s fg-m">tiền đang được dùng vào việc gì</text><text x="550" y="24" class="fg-t fg-c fg-b fg-l">NỢ + VỐN</text><text x="550" y="43" class="fg-t fg-c fg-s fg-m">tiền đến từ đâu</text><rect x="20" y="56" width="300" height="150" rx="4" class="fg-acc"/><text x="170.0" y="136.0" class="fg-t fg-c fg-s fg-on fg-b">Cho vay khách hàng</text><rect x="20" y="206" width="300" height="55" rx="4" class="fg-box"/><text x="170.0" y="238.5" class="fg-t fg-c fg-s ">Chứng khoán đầu tư</text><rect x="20" y="261" width="300" height="40" rx="4" class="fg-box"/><text x="170.0" y="286.0" class="fg-t fg-c fg-s ">Tiền gửi &amp; cho vay TCTD khác</text><rect x="20" y="301" width="300" height="40" rx="4" class="fg-box"/><text x="170.0" y="326.0" class="fg-t fg-c fg-s ">Tiền mặt + tiền gửi tại NHNN</text><rect x="20" y="341" width="300" height="35" rx="4" class="fg-gray"/><text x="170.0" y="363.5" class="fg-t fg-c fg-s ">Tài sản cố định, tài sản khác</text><rect x="400" y="56" width="300" height="175" rx="4" class="fg-acc"/><text x="550.0" y="148.5" class="fg-t fg-c fg-s fg-on fg-b">Tiền gửi của khách hàng</text><rect x="400" y="231" width="300" height="40" rx="4" class="fg-box"/><text x="550.0" y="256.0" class="fg-t fg-c fg-s ">Giấy tờ có giá</text><rect x="400" y="271" width="300" height="40" rx="4" class="fg-box"/><text x="550.0" y="296.0" class="fg-t fg-c fg-s ">Tiền gửi &amp; vay TCTD khác</text><rect x="400" y="311" width="300" height="35" rx="4" class="fg-gray"/><text x="550.0" y="333.5" class="fg-t fg-c fg-s ">Nợ khác (kể cả nợ CP và NHNN)</text><rect x="400" y="346" width="300" height="30" rx="4" class="fg-negs"/><text x="550.0" y="366.0" class="fg-t fg-c fg-s ">Vốn chủ sở hữu</text><text x="360" y="224" class="fg-t fg-c fg-b" style="font-size:30px">=</text><text x="710" y="394" class="fg-t fg-e fg-s fg-tneg fg-b">↑ vốn chủ mỏng: dưới 15% tổng tài sản</text><text x="10" y="418" class="fg-t fg-s fg-m">Độ cao các khối chỉ minh hoạ thứ tự độ lớn, không theo tỷ lệ của ngân hàng nào. Cho vay được ghi sau khi trừ dự phòng.</text></svg>
+<figcaption>Bảng cân đối có hai bên cân bằng nhau: tài sản là tiền đang được dùng vào việc gì, nợ và vốn là tiền đến từ đâu.</figcaption></figure>
 <p><strong>Phép kiểm bắt buộc trước khi dùng bất kỳ bảng cân đối nào:</strong></p>
 <div class="wide"><pre><code>Tổng tài sản  =  Tổng nợ phải trả  +  Tổng vốn chủ sở hữu  +  Lợi ích cổ đông không kiểm soát
 </code></pre></div>
@@ -469,6 +578,32 @@ nhau được:</p>
 </tr>
 </tbody>
 </table></div>
+<figure class="fig"><svg aria-label="Ba mẫu số không thay thế nhau: tổng tài sản (ROA), tài sản sinh lời (NIM, lợi suất tài sản), nợ chịu lãi (chi phí vốn)." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 376" width="720" height="376" role="img"><title>Ba mẫu số: tổng tài sản, tài sản sinh lời, nợ chịu lãi</title><style>
+.fg-t{fill:var(--ink,#172224);font:500 14px var(--sans,'Be Vietnam Pro',system-ui,sans-serif)}
+.fg-b{font-weight:600}
+.fg-m{fill:var(--muted,#56676A)}
+.fg-s{font-size:12.5px}
+.fg-l{font-size:16px}
+.fg-c{text-anchor:middle}
+.fg-e{text-anchor:end}
+.fg-box{fill:var(--surface,#fff);stroke:var(--rule,#D9E1E1);stroke-width:1.5}
+.fg-gray{fill:var(--code-bg,#EBF0F0);stroke:var(--rule,#D9E1E1);stroke-width:1.2}
+.fg-acc{fill:var(--accent,#0F5F63)}
+.fg-accs{fill:var(--accent-soft,#DCEAEA);stroke:var(--accent,#0F5F63);stroke-width:1.2}
+.fg-neg{fill:var(--t-bay,#96460A)}
+.fg-negs{fill:var(--t-bay-bg,#FBE9D8);stroke:var(--t-bay,#96460A);stroke-width:1.2}
+.fg-warns{fill:var(--warn-bg,#FDF3E4);stroke:var(--warn-rule,#D98E2B);stroke-width:1.5}
+.fg-ser2{fill:var(--muted,#56676A)}
+.fg-on{fill:var(--surface,#fff)}
+.fg-tacc{fill:var(--accent,#0F5F63)}
+.fg-tneg{fill:var(--t-bay,#96460A)}
+.fg-ln{stroke:var(--muted,#56676A);stroke-width:1.6;fill:none}
+.fg-lnd{stroke:var(--muted,#56676A);stroke-width:1;fill:none;stroke-dasharray:3 3}
+.fg-lna{stroke:var(--accent,#0F5F63);stroke-width:2;fill:none}
+.fg-lnn{stroke:var(--t-bay,#96460A);stroke-width:2;fill:none}
+.fg-arr{fill:var(--muted,#56676A)}
+</style><defs></defs><text x="170" y="22" class="fg-t fg-c fg-b">Bên tài sản</text><text x="550" y="22" class="fg-t fg-c fg-b">Bên nguồn vốn</text><rect x="10" y="34" width="320" height="258" rx="6" class="fg-box"/><text x="170" y="54" class="fg-t fg-c fg-s fg-b">Tổng tài sản → mẫu số của ROA</text><rect x="22" y="66" width="296" height="150" rx="6" class="fg-accs"/><text x="170" y="90" class="fg-t fg-c fg-b fg-tacc">Tài sản sinh lời</text><text x="170" y="108" class="fg-t fg-c fg-s fg-b">mẫu số của NIM và lợi suất tài sản</text><text x="170" y="138" class="fg-t fg-c fg-s">tiền gửi tại NHNN</text><text x="170" y="156" class="fg-t fg-c fg-s">gửi &amp; cho vay TCTD khác</text><text x="170" y="174" class="fg-t fg-c fg-s">chứng khoán đầu tư</text><text x="170" y="192" class="fg-t fg-c fg-s">cho vay khách hàng</text><rect x="22" y="226" width="296" height="54" rx="6" class="fg-gray"/><text x="170" y="248" class="fg-t fg-c fg-s fg-b">Không sinh lời — loại khỏi mẫu số NIM</text><text x="170" y="266" class="fg-t fg-c fg-s fg-m">tiền mặt · tài sản cố định · tài sản khác</text><rect x="390" y="34" width="320" height="258" rx="6" class="fg-box"/><text x="550" y="54" class="fg-t fg-c fg-s fg-b">Tổng nguồn vốn</text><rect x="402" y="66" width="296" height="128" rx="6" class="fg-accs"/><text x="550" y="90" class="fg-t fg-c fg-b fg-tacc">Nợ chịu lãi</text><text x="550" y="108" class="fg-t fg-c fg-s fg-b">mẫu số của chi phí vốn</text><text x="550" y="134" class="fg-t fg-c fg-s">nợ CP &amp; NHNN · gửi &amp; vay TCTD</text><text x="550" y="152" class="fg-t fg-c fg-s">tiền gửi khách hàng</text><text x="550" y="170" class="fg-t fg-c fg-s">giấy tờ có giá</text><rect x="402" y="204" width="296" height="34" rx="6" class="fg-gray"/><text x="550" y="226" class="fg-t fg-c fg-s">Nợ khác — không chịu lãi</text><rect x="402" y="246" width="296" height="34" rx="6" class="fg-gray"/><text x="550" y="268" class="fg-t fg-c fg-s">Vốn chủ sở hữu — không chịu lãi</text><rect x="10" y="308" width="700" height="56" rx="6" class="fg-negs"/><text x="24" y="332" class="fg-t fg-b fg-tneg">Không lấy “lợi suất tài sản − chi phí vốn” để ra NIM.</text><text x="24" y="352" class="fg-t fg-s">Hai tỷ lệ có hai mẫu số khác nhau — sai số 32–46 bps ở hai ca mẫu.</text></svg>
+<figcaption>Ba mẫu số không thay thế nhau: tổng tài sản (ROA), tài sản sinh lời (NIM, lợi suất tài sản), nợ chịu lãi (chi phí vốn).</figcaption></figure>
 <blockquote>
 <p><span class="tag tag-bay">BẪY</span> <strong>Không trừ được lợi suất tài sản cho chi phí vốn để ra NIM.</strong> Hai tỷ lệ đó có <strong>hai mẫu số
 khác nhau</strong> (tài sản sinh lời vs nợ chịu lãi), nên hiệu của chúng thường <em>thấp hơn</em> NIM thật (khi tài
@@ -518,6 +653,32 @@ nằm ở phụ lục hoặc chân trang của bản công bố. NIM, CASA, chi 
 </tr>
 </tbody>
 </table></div>
+<figure class="fig"><svg aria-label="Cơ cấu bảng cân đối của TCB và VCB tại 30/6/2026 (hai điểm dữ liệu, không phải chuẩn ngành)." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 354" width="720" height="354" role="img"><title>Cơ cấu bảng cân đối của TCB và VCB</title><style>
+.fg-t{fill:var(--ink,#172224);font:500 14px var(--sans,'Be Vietnam Pro',system-ui,sans-serif)}
+.fg-b{font-weight:600}
+.fg-m{fill:var(--muted,#56676A)}
+.fg-s{font-size:12.5px}
+.fg-l{font-size:16px}
+.fg-c{text-anchor:middle}
+.fg-e{text-anchor:end}
+.fg-box{fill:var(--surface,#fff);stroke:var(--rule,#D9E1E1);stroke-width:1.5}
+.fg-gray{fill:var(--code-bg,#EBF0F0);stroke:var(--rule,#D9E1E1);stroke-width:1.2}
+.fg-acc{fill:var(--accent,#0F5F63)}
+.fg-accs{fill:var(--accent-soft,#DCEAEA);stroke:var(--accent,#0F5F63);stroke-width:1.2}
+.fg-neg{fill:var(--t-bay,#96460A)}
+.fg-negs{fill:var(--t-bay-bg,#FBE9D8);stroke:var(--t-bay,#96460A);stroke-width:1.2}
+.fg-warns{fill:var(--warn-bg,#FDF3E4);stroke:var(--warn-rule,#D98E2B);stroke-width:1.5}
+.fg-ser2{fill:var(--muted,#56676A)}
+.fg-on{fill:var(--surface,#fff)}
+.fg-tacc{fill:var(--accent,#0F5F63)}
+.fg-tneg{fill:var(--t-bay,#96460A)}
+.fg-ln{stroke:var(--muted,#56676A);stroke-width:1.6;fill:none}
+.fg-lnd{stroke:var(--muted,#56676A);stroke-width:1;fill:none;stroke-dasharray:3 3}
+.fg-lna{stroke:var(--accent,#0F5F63);stroke-width:2;fill:none}
+.fg-lnn{stroke:var(--t-bay,#96460A);stroke-width:2;fill:none}
+.fg-arr{fill:var(--muted,#56676A)}
+</style><defs></defs><rect x="210" y="12" width="14" height="14" rx="2" class="fg-acc"/><text x="230" y="24" class="fg-t fg-s fg-b">TCB</text><rect x="290" y="12" width="14" height="14" rx="2" class="fg-ser2"/><text x="310" y="24" class="fg-t fg-s fg-b">VCB</text><text x="400" y="24" class="fg-t fg-s fg-m">phần trăm tổng tài sản, 30/6/2026</text><text x="196" y="73" class="fg-t fg-e fg-s fg-b">Cho vay khách hàng</text><rect x="210" y="44" width="331.2" height="24" rx="3" class="fg-acc"/><text x="549.2" y="61" class="fg-t fg-s fg-b">~72%</text><rect x="210" y="74" width="303.59999999999997" height="24" rx="3" class="fg-ser2"/><text x="521.5999999999999" y="91" class="fg-t fg-s fg-b">66%</text><text x="196" y="151" class="fg-t fg-e fg-s fg-b">Tiền gửi khách hàng</text><rect x="210" y="122" width="252.99999999999997" height="24" rx="3" class="fg-acc"/><text x="471.0" y="139" class="fg-t fg-s fg-b">55%</text><rect x="210" y="152" width="299.0" height="24" rx="3" class="fg-ser2"/><text x="517.0" y="169" class="fg-t fg-s fg-b">65%</text><text x="196" y="229" class="fg-t fg-e fg-s fg-b">Vốn chủ sở hữu</text><rect x="210" y="200" width="69.0" height="24" rx="3" class="fg-acc"/><text x="287.0" y="217" class="fg-t fg-s fg-b">~15%</text><rect x="210" y="230" width="41.4" height="24" rx="3" class="fg-ser2"/><text x="259.4" y="247" class="fg-t fg-s fg-b">9%</text><line x1="210" y1="40" x2="210" y2="264" class="fg-lnd"/><rect x="10" y="278" width="700" height="62" rx="6" class="fg-warns"/><text x="24" y="302" class="fg-t fg-s fg-b">Dòng giữa là chỗ đáng học: TCB dựa vào tiền gửi khách hàng ít hơn ~10 điểm phần trăm.</text><text x="24" y="322" class="fg-t fg-s">Phần còn lại đến từ liên hàng, giấy tờ có giá, vốn vay nước ngoài — đắt hơn và rút nhanh hơn.</text></svg>
+<figcaption>Cơ cấu bảng cân đối của TCB và VCB tại 30/6/2026 (hai điểm dữ liệu, không phải chuẩn ngành).</figcaption></figure>
 <p>Chênh lệch ở dòng giữa là điều đáng học: TCB tài trợ tài sản bằng tiền gửi khách hàng <strong>ít hơn 10 điểm
 phần trăm</strong>, phần còn lại đến từ liên hàng, giấy tờ có giá, vốn vay nước ngoài. Nguồn thị trường thì
 <strong>đắt hơn và rút nhanh hơn</strong> tiền gửi dân cư. Một dòng trong bảng cân đối, và nó giải thích được cả
@@ -526,6 +687,32 @@ chi phí vốn và rủi ro thanh khoản.</p>
 <h2 id="3-muoi-mot-quy-trinh-nghiep-vu-va-chi-so-cua-tung-quy-trinh">3. Mười một quy trình nghiệp vụ và chỉ số của từng quy trình</h2>
 <p>Đây là phần chính. Với mỗi quy trình: <strong>grain</strong> (một dòng dữ liệu = cái gì), <strong>chỉ số</strong>, <strong>ý nghĩa
 từng chỉ số</strong>, và <strong>bẫy</strong>.</p>
+<figure class="fig"><svg aria-label="Bản đồ 11 quy trình đặt lên bảng cân đối và báo cáo kết quả: mỗi quy trình nằm ở ô nào, và bốn quy trình chạy xuyên suốt." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 376" width="720" height="376" role="img"><title>Bản đồ mười một quy trình đặt lên bảng cân đối và báo cáo kết quả</title><style>
+.fg-t{fill:var(--ink,#172224);font:500 14px var(--sans,'Be Vietnam Pro',system-ui,sans-serif)}
+.fg-b{font-weight:600}
+.fg-m{fill:var(--muted,#56676A)}
+.fg-s{font-size:12.5px}
+.fg-l{font-size:16px}
+.fg-c{text-anchor:middle}
+.fg-e{text-anchor:end}
+.fg-box{fill:var(--surface,#fff);stroke:var(--rule,#D9E1E1);stroke-width:1.5}
+.fg-gray{fill:var(--code-bg,#EBF0F0);stroke:var(--rule,#D9E1E1);stroke-width:1.2}
+.fg-acc{fill:var(--accent,#0F5F63)}
+.fg-accs{fill:var(--accent-soft,#DCEAEA);stroke:var(--accent,#0F5F63);stroke-width:1.2}
+.fg-neg{fill:var(--t-bay,#96460A)}
+.fg-negs{fill:var(--t-bay-bg,#FBE9D8);stroke:var(--t-bay,#96460A);stroke-width:1.2}
+.fg-warns{fill:var(--warn-bg,#FDF3E4);stroke:var(--warn-rule,#D98E2B);stroke-width:1.5}
+.fg-ser2{fill:var(--muted,#56676A)}
+.fg-on{fill:var(--surface,#fff)}
+.fg-tacc{fill:var(--accent,#0F5F63)}
+.fg-tneg{fill:var(--t-bay,#96460A)}
+.fg-ln{stroke:var(--muted,#56676A);stroke-width:1.6;fill:none}
+.fg-lnd{stroke:var(--muted,#56676A);stroke-width:1;fill:none;stroke-dasharray:3 3}
+.fg-lna{stroke:var(--accent,#0F5F63);stroke-width:2;fill:none}
+.fg-lnn{stroke:var(--t-bay,#96460A);stroke-width:2;fill:none}
+.fg-arr{fill:var(--muted,#56676A)}
+</style><defs></defs><text x="130" y="22" class="fg-t fg-c fg-b">TÀI SẢN</text><text x="390" y="22" class="fg-t fg-c fg-b">NỢ + VỐN</text><text x="620" y="22" class="fg-t fg-c fg-b">KẾT QUẢ (P&amp;L)</text><rect x="10" y="40" width="240" height="90" rx="5" class="fg-acc"/><text x="20" y="61" class="fg-t fg-s fg-b fg-on">Cho vay khách hàng</text><rect x="20" y="103" width="35.6" height="20" rx="10" class="fg-box"/><text x="37.8" y="117.5" class="fg-t fg-c fg-s fg-b fg-tacc">3.2</text><rect x="60.6" y="103" width="136.4" height="20" rx="10" class="fg-negs"/><text x="128.8" y="117.5" class="fg-t fg-c fg-s fg-b fg-tneg">3.3 chất lượng nợ</text><rect x="10" y="134" width="240" height="56" rx="5" class="fg-box"/><text x="20" y="155" class="fg-t fg-s fg-b">Chứng khoán · liên NH · tiền mặt</text><rect x="20" y="163" width="35.6" height="20" rx="10" class="fg-box"/><text x="37.8" y="177.5" class="fg-t fg-c fg-s fg-b fg-tacc">3.6</text><rect x="10" y="194" width="240" height="32" rx="5" class="fg-gray"/><text x="20" y="215" class="fg-t fg-s fg-b">Tài sản cố định, tài sản khác</text><rect x="270" y="40" width="240" height="90" rx="5" class="fg-acc"/><text x="280" y="61" class="fg-t fg-s fg-b fg-on">Tiền gửi khách hàng</text><rect x="280" y="103" width="35.6" height="20" rx="10" class="fg-box"/><text x="297.8" y="117.5" class="fg-t fg-c fg-s fg-b fg-tacc">3.1</text><rect x="320.6" y="103" width="114.8" height="20" rx="10" class="fg-box"/><text x="378.0" y="117.5" class="fg-t fg-c fg-s fg-b fg-tacc">3.4 thanh toán</text><rect x="270" y="134" width="240" height="56" rx="5" class="fg-box"/><text x="280" y="155" class="fg-t fg-s fg-b">Giấy tờ có giá · vay liên ngân hàng</text><rect x="280" y="163" width="35.6" height="20" rx="10" class="fg-box"/><text x="297.8" y="177.5" class="fg-t fg-c fg-s fg-b fg-tacc">3.1</text><rect x="320.6" y="163" width="35.6" height="20" rx="10" class="fg-box"/><text x="338.40000000000003" y="177.5" class="fg-t fg-c fg-s fg-b fg-tacc">3.6</text><rect x="270" y="194" width="240" height="32" rx="5" class="fg-negs"/><text x="280" y="215" class="fg-t fg-s fg-b">Vốn chủ sở hữu</text><rect x="440" y="200" width="35.6" height="20" rx="10" class="fg-box"/><text x="457.8" y="214.5" class="fg-t fg-c fg-s fg-b fg-tacc">3.7</text><rect x="530" y="40" width="180" height="34" rx="5" class="fg-box"/><text x="540" y="62" class="fg-t fg-s fg-b">Thu nhập lãi</text><rect x="664.4" y="47" width="35.6" height="20" rx="10" class="fg-box"/><text x="682.1999999999999" y="61.5" class="fg-t fg-c fg-s fg-b fg-tacc">3.2</text><rect x="530" y="78" width="180" height="34" rx="5" class="fg-box"/><text x="540" y="100" class="fg-t fg-s fg-b">Chi phí lãi</text><rect x="664.4" y="85" width="35.6" height="20" rx="10" class="fg-box"/><text x="682.1999999999999" y="99.5" class="fg-t fg-c fg-s fg-b fg-tacc">3.1</text><rect x="530" y="116" width="180" height="34" rx="5" class="fg-box"/><text x="540" y="138" class="fg-t fg-s fg-b">Thu ngoài lãi</text><rect x="635.6" y="123" width="64.4" height="20" rx="10" class="fg-box"/><text x="667.8000000000001" y="137.5" class="fg-t fg-c fg-s fg-b fg-tacc">3.4·3.5</text><rect x="530" y="154" width="180" height="34" rx="5" class="fg-box"/><text x="540" y="176" class="fg-t fg-s fg-b">Chi phí hoạt động</text><rect x="664.4" y="161" width="35.6" height="20" rx="10" class="fg-box"/><text x="682.1999999999999" y="175.5" class="fg-t fg-c fg-s fg-b fg-tacc">3.9</text><rect x="530" y="192" width="180" height="34" rx="5" class="fg-negs"/><text x="540" y="214" class="fg-t fg-s fg-b">Chi phí dự phòng</text><rect x="664.4" y="199" width="35.6" height="20" rx="10" class="fg-negs"/><text x="682.1999999999999" y="213.5" class="fg-t fg-c fg-s fg-b fg-tneg">3.3</text><text x="130" y="244" class="fg-t fg-c fg-s fg-m">(cân đối: tổng tài sản = tổng nợ + vốn)</text><text x="390" y="244" class="fg-t fg-s"></text><rect x="10" y="262" width="700" height="84" rx="6" class="fg-gray"/><text x="24" y="284" class="fg-t fg-s fg-b">Bốn quy trình chạy xuyên suốt, không nằm ở một ô</text><rect x="22" y="296" width="164" height="40" rx="5" class="fg-box"/><rect x="28" y="301" width="35.6" height="20" rx="10" class="fg-box"/><text x="45.8" y="315.5" class="fg-t fg-c fg-s fg-b fg-tacc">3.6</text><text x="67.6" y="315" class="fg-t fg-s fg-b">ALM, thanh khoản</text><text x="30" y="330" class="fg-t fg-m" style="font-size:11.5px">khớp kỳ hạn hai bên</text><rect x="194" y="296" width="164" height="40" rx="5" class="fg-box"/><rect x="200" y="301" width="35.6" height="20" rx="10" class="fg-box"/><text x="217.8" y="315.5" class="fg-t fg-c fg-s fg-b fg-tacc">3.8</text><text x="239.6" y="315" class="fg-t fg-s fg-b">Khách hàng</text><text x="202" y="330" class="fg-t fg-m" style="font-size:11.5px">giữ chân, giá trị vòng đời</text><rect x="366" y="296" width="164" height="40" rx="5" class="fg-box"/><rect x="372" y="301" width="42.8" height="20" rx="10" class="fg-box"/><text x="393.4" y="315.5" class="fg-t fg-c fg-s fg-b fg-tacc">3.10</text><text x="418.8" y="315" class="fg-t fg-s fg-b">Kế hoạch, chỉ tiêu</text><text x="374" y="330" class="fg-t fg-m" style="font-size:11.5px">đặt đích cho mọi ô trên</text><rect x="538" y="296" width="164" height="40" rx="5" class="fg-box"/><rect x="544" y="301" width="42.8" height="20" rx="10" class="fg-box"/><text x="565.4" y="315.5" class="fg-t fg-c fg-s fg-b fg-tacc">3.11</text><text x="590.8" y="315" class="fg-t fg-s fg-b">AML, gian lận</text><text x="546" y="330" class="fg-t fg-m" style="font-size:11.5px">chặn rủi ro ở mọi giao dịch</text><text x="10" y="368" class="fg-t fg-s fg-m">Số trong thẻ là mục của phần này. Một quy trình có thể chạm nhiều ô: 3.1 vừa nằm bên nợ, vừa sinh chi phí lãi.</text></svg>
+<figcaption>Bản đồ 11 quy trình đặt lên bảng cân đối và báo cáo kết quả: mỗi quy trình nằm ở ô nào, và bốn quy trình chạy xuyên suốt.</figcaption></figure>
 <p><strong>Trước khi vào quy trình — ngân hàng bán cái gì.</strong> Người mới hay lạc vì không biết một cái tên sản phẩm
 thuộc bên nào của bảng cân đối. Bảng dưới đủ để xếp gần như mọi sản phẩm vào đúng quy trình:</p>
 <div class="wide"><table>
@@ -1427,29 +1614,32 @@ và một dashboard cho phép lọc tới từng khách là một quyết địn
 <h2 id="4-cay-metric-cac-chi-so-noi-voi-nhau-ra-sao">4. Cây metric — các chỉ số nối với nhau ra sao</h2>
 <p>Phần 3 liệt kê chỉ số theo quy trình. Phần này cho thấy <strong>chúng gặp nhau ở đâu</strong> — và đó là điều biến
 một danh sách chỉ số thành một cách hiểu ngành.</p>
-<div class="wide"><pre><code>                    ROE  =  ROA  ×  Đòn bẩy
-                             │           │
-                             │           └── bị CAR chặn trên  ◄── 3.7 Vốn &amp; tuân thủ
-                             │
-              ROA = Lợi nhuận sau thuế ÷ Tổng tài sản bình quân
-                             │
-        ┌────────────────────┴─────────────────────┐
-        │                    │                     │
-      TOI              −  OPEX             −  Chi phí dự phòng
-        │                    │                     │
-        │                  CIR  ◄── 3.9         Chi phí tín dụng  ◄── 3.3
-        │                                          │
-   ┌────┴─────┐                              phân loại nợ 5 nhóm  ◄── phần 5
-   │          │                              tài sản bảo đảm
-  NII    Thu ngoài lãi  ◄── 3.5
-   │
-  NIM = NII ÷ tài sản sinh lời bình quân
-   │
-   ├── Lợi suất tài sản   ◄── 3.2  cơ cấu danh mục: KHCN/KHDN · ngành · kỳ hạn · TSBĐ
-   │
-   └── Chi phí vốn        ◄── 3.1  CASA · cơ cấu nguồn · uy tín tín dụng
-                          ◄── 3.6  quyết định kỳ hạn của ALM
-</code></pre></div>
+<figure class="fig"><svg aria-label="Cây metric: ROE phân rã xuống từng chỉ số, kèm số mục của phần 3 nơi mỗi chỉ số được giải thích." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 534" width="720" height="534" role="img"><title>Cây metric từ ROE xuống lợi suất tài sản và chi phí vốn</title><style>
+.fg-t{fill:var(--ink,#172224);font:500 14px var(--sans,'Be Vietnam Pro',system-ui,sans-serif)}
+.fg-b{font-weight:600}
+.fg-m{fill:var(--muted,#56676A)}
+.fg-s{font-size:12.5px}
+.fg-l{font-size:16px}
+.fg-c{text-anchor:middle}
+.fg-e{text-anchor:end}
+.fg-box{fill:var(--surface,#fff);stroke:var(--rule,#D9E1E1);stroke-width:1.5}
+.fg-gray{fill:var(--code-bg,#EBF0F0);stroke:var(--rule,#D9E1E1);stroke-width:1.2}
+.fg-acc{fill:var(--accent,#0F5F63)}
+.fg-accs{fill:var(--accent-soft,#DCEAEA);stroke:var(--accent,#0F5F63);stroke-width:1.2}
+.fg-neg{fill:var(--t-bay,#96460A)}
+.fg-negs{fill:var(--t-bay-bg,#FBE9D8);stroke:var(--t-bay,#96460A);stroke-width:1.2}
+.fg-warns{fill:var(--warn-bg,#FDF3E4);stroke:var(--warn-rule,#D98E2B);stroke-width:1.5}
+.fg-ser2{fill:var(--muted,#56676A)}
+.fg-on{fill:var(--surface,#fff)}
+.fg-tacc{fill:var(--accent,#0F5F63)}
+.fg-tneg{fill:var(--t-bay,#96460A)}
+.fg-ln{stroke:var(--muted,#56676A);stroke-width:1.6;fill:none}
+.fg-lnd{stroke:var(--muted,#56676A);stroke-width:1;fill:none;stroke-dasharray:3 3}
+.fg-lna{stroke:var(--accent,#0F5F63);stroke-width:2;fill:none}
+.fg-lnn{stroke:var(--t-bay,#96460A);stroke-width:2;fill:none}
+.fg-arr{fill:var(--muted,#56676A)}
+</style><defs></defs><path d="M360.0 48V66.0H260.0V84" class="fg-ln"/><path d="M360.0 48V66.0H635.0V84" class="fg-ln"/><path d="M260.0 128V148.0H155.0V168" class="fg-ln"/><path d="M260.0 128V148.0H365.0V168" class="fg-ln"/><path d="M260.0 128V148.0H550.0V168" class="fg-ln"/><path d="M155.0 208V229.0H75.0V250" class="fg-ln"/><path d="M155.0 208V229.0H225.0V250" class="fg-ln"/><line x1="365.0" y1="208" x2="365.0" y2="250" class="fg-ln"/><line x1="550.0" y1="208" x2="550.0" y2="250" class="fg-ln"/><line x1="75.0" y1="290" x2="75.0" y2="330" class="fg-ln"/><path d="M75.0 370V390.0H95.0V410" class="fg-ln"/><path d="M75.0 370V390.0H375.0V410" class="fg-ln"/><rect x="250" y="8" width="220" height="40" rx="8" class="fg-acc"/><text x="360.0" y="33.0" class="fg-t fg-c fg-s fg-b fg-on">ROE = ROA × Đòn bẩy</text><rect x="160" y="84" width="200" height="44" rx="8" class="fg-accs"/><text x="260.0" y="102.0" class="fg-t fg-c fg-s fg-b">ROA</text><text x="260.0" y="120.0" class="fg-t fg-c fg-s">LNST ÷ tổng tài sản bq</text><rect x="560" y="84" width="150" height="44" rx="8" class="fg-accs"/><text x="635.0" y="102.0" class="fg-t fg-c fg-s fg-b">Đòn bẩy</text><text x="635.0" y="120.0" class="fg-t fg-c fg-s">tài sản ÷ vốn chủ</text><rect x="60" y="168" width="190" height="40" rx="8" class="fg-box"/><text x="155.0" y="184.0" class="fg-t fg-c fg-s fg-b">TOI</text><text x="155.0" y="202.0" class="fg-t fg-c fg-s">tổng thu nhập</text><rect x="300" y="168" width="130" height="40" rx="8" class="fg-box"/><text x="365.0" y="184.0" class="fg-t fg-c fg-s fg-b">OPEX</text><text x="365.0" y="202.0" class="fg-t fg-c fg-s">chi phí hoạt động</text><rect x="470" y="168" width="160" height="40" rx="8" class="fg-box"/><text x="550.0" y="184.0" class="fg-t fg-c fg-s fg-b">Chi phí dự phòng</text><text x="550.0" y="202.0" class="fg-t fg-c fg-s">rủi ro tín dụng</text><rect x="10" y="250" width="130" height="40" rx="8" class="fg-box"/><text x="75.0" y="266.0" class="fg-t fg-c fg-s fg-b">NII</text><text x="75.0" y="284.0" class="fg-t fg-c fg-s">thu nhập lãi thuần</text><rect x="160" y="250" width="130" height="40" rx="8" class="fg-box"/><text x="225.0" y="275.0" class="fg-t fg-c fg-s fg-b">Thu ngoài lãi</text><rect x="300" y="250" width="130" height="40" rx="8" class="fg-box"/><text x="365.0" y="266.0" class="fg-t fg-c fg-s fg-b">CIR</text><text x="365.0" y="284.0" class="fg-t fg-c fg-s">OPEX ÷ TOI</text><rect x="470" y="250" width="160" height="40" rx="8" class="fg-box"/><text x="550.0" y="266.0" class="fg-t fg-c fg-s fg-b">Chi phí tín dụng</text><text x="550.0" y="284.0" class="fg-t fg-c fg-s">dự phòng ÷ dư nợ bq</text><rect x="10" y="330" width="130" height="40" rx="8" class="fg-accs"/><text x="75.0" y="346.0" class="fg-t fg-c fg-s fg-b">NIM</text><text x="75.0" y="364.0" class="fg-t fg-c fg-s">NII ÷ TS sinh lời bq</text><rect x="10" y="410" width="170" height="44" rx="8" class="fg-box"/><text x="95.0" y="437.0" class="fg-t fg-c fg-s fg-b">Lợi suất tài sản</text><rect x="300" y="410" width="150" height="44" rx="8" class="fg-box"/><text x="375.0" y="437.0" class="fg-t fg-c fg-s fg-b">Chi phí vốn</text><text x="275" y="192" class="fg-t fg-c fg-b fg-l">−</text><text x="450" y="192" class="fg-t fg-c fg-b fg-l">−</text><text x="150" y="275" class="fg-t fg-c fg-b fg-l">+</text><rect x="560" y="134" width="29" height="20" rx="10" class="fg-gray"/><text x="574.5" y="148.5" class="fg-t fg-c fg-s fg-m">3.7</text><text x="596" y="149" class="fg-t fg-s fg-m">CAR chặn trên</text><rect x="350" y="296" width="29" height="20" rx="10" class="fg-gray"/><text x="364.5" y="310.5" class="fg-t fg-c fg-s fg-m">3.9</text><rect x="210" y="296" width="29" height="20" rx="10" class="fg-gray"/><text x="224.5" y="310.5" class="fg-t fg-c fg-s fg-m">3.5</text><rect x="480" y="296" width="29" height="20" rx="10" class="fg-gray"/><text x="494.5" y="310.5" class="fg-t fg-c fg-s fg-m">3.3</text><text x="480" y="334" class="fg-t fg-s fg-m">phân loại nợ 5 nhóm</text><text x="480" y="351" class="fg-t fg-s fg-m">tài sản bảo đảm (phần 5)</text><rect x="10" y="460" width="29" height="20" rx="10" class="fg-gray"/><text x="24.5" y="474.5" class="fg-t fg-c fg-s fg-m">3.2</text><text x="10" y="496" class="fg-t fg-s fg-m">cơ cấu danh mục: KHCN/KHDN</text><text x="10" y="512" class="fg-t fg-s fg-m">· ngành · kỳ hạn · TSBĐ</text><rect x="300" y="460" width="71" height="20" rx="10" class="fg-gray"/><text x="335.5" y="474.5" class="fg-t fg-c fg-s fg-m">3.1 · 3.6</text><text x="300" y="496" class="fg-t fg-s fg-m">CASA · cơ cấu nguồn · uy tín tín dụng</text><text x="300" y="512" class="fg-t fg-s fg-m">· kỳ hạn do ALM quyết định</text></svg>
+<figcaption>Cây metric: ROE phân rã xuống từng chỉ số, kèm số mục của phần 3 nơi mỗi chỉ số được giải thích.</figcaption></figure>
 <p>Ba điều đọc ra từ cây này:</p>
 <p><strong>1. Không có chỉ số nào đứng một mình.</strong> CASA không phải một chỉ tiêu doanh số — nó là một đầu vào của
 chi phí vốn, tức là của NIM, tức là của ROE. Ai đặt target CASA cho chi nhánh mà không nối tới chi phí
@@ -1474,14 +1664,32 @@ gửi, chi nhánh B cho vay nhiều. NII toàn hàng chia cho ai?</p>
 <p>Câu trả lời là <strong>FTP</strong> <em>(Funds Transfer Pricing — định giá điều chuyển vốn nội bộ)</em>: một <strong>hội sở</strong> đứng
 giữa, "mua" mọi đồng tiền gửi và "bán" vốn cho mọi khoản vay, theo một <strong>giá vốn nội bộ</strong> do hội sở
 (thường là khối Nguồn vốn / ALM) đặt.</p>
-<div class="wide"><pre><code>Khách gửi tiền ──4%──►  Chi nhánh A  ──bán cho hội sở giá FTP 5%──►  Hội sở / ALM
-                        lãi huy động = 5% − 4% = 1%
-
-Hội sở / ALM  ──bán vốn giá FTP 6%──►  Chi nhánh B  ──cho khách vay 9%──►  Khách vay
-                                        lãi cho vay = 9% − 6% = 3%
-
-Hội sở giữ phần còn lại (6% − 5% trong ví dụ) = phần bù kỳ hạn và rủi ro lãi suất mà ALM gánh
-</code></pre></div>
+<figure class="fig"><svg aria-label="FTP: hội sở mua tiền gửi và bán vốn cho khoản vay theo giá nội bộ, nên tiền gửi cũng có lợi nhuận." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 232" width="720" height="232" role="img"><title>Dòng định giá điều chuyển vốn nội bộ FTP</title><style>
+.fg-t{fill:var(--ink,#172224);font:500 14px var(--sans,'Be Vietnam Pro',system-ui,sans-serif)}
+.fg-b{font-weight:600}
+.fg-m{fill:var(--muted,#56676A)}
+.fg-s{font-size:12.5px}
+.fg-l{font-size:16px}
+.fg-c{text-anchor:middle}
+.fg-e{text-anchor:end}
+.fg-box{fill:var(--surface,#fff);stroke:var(--rule,#D9E1E1);stroke-width:1.5}
+.fg-gray{fill:var(--code-bg,#EBF0F0);stroke:var(--rule,#D9E1E1);stroke-width:1.2}
+.fg-acc{fill:var(--accent,#0F5F63)}
+.fg-accs{fill:var(--accent-soft,#DCEAEA);stroke:var(--accent,#0F5F63);stroke-width:1.2}
+.fg-neg{fill:var(--t-bay,#96460A)}
+.fg-negs{fill:var(--t-bay-bg,#FBE9D8);stroke:var(--t-bay,#96460A);stroke-width:1.2}
+.fg-warns{fill:var(--warn-bg,#FDF3E4);stroke:var(--warn-rule,#D98E2B);stroke-width:1.5}
+.fg-ser2{fill:var(--muted,#56676A)}
+.fg-on{fill:var(--surface,#fff)}
+.fg-tacc{fill:var(--accent,#0F5F63)}
+.fg-tneg{fill:var(--t-bay,#96460A)}
+.fg-ln{stroke:var(--muted,#56676A);stroke-width:1.6;fill:none}
+.fg-lnd{stroke:var(--muted,#56676A);stroke-width:1;fill:none;stroke-dasharray:3 3}
+.fg-lna{stroke:var(--accent,#0F5F63);stroke-width:2;fill:none}
+.fg-lnn{stroke:var(--t-bay,#96460A);stroke-width:2;fill:none}
+.fg-arr{fill:var(--muted,#56676A)}
+</style><defs><marker id="ftp-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fg-arr"/></marker></defs><text x="10" y="24" class="fg-t fg-s fg-m">Tiền chảy từ trái sang phải; con số trên mũi tên là giá (lãi suất) của từng chặng.</text><rect x="10" y="56" width="98" height="56" rx="8" class="fg-box"/><text x="59.0" y="89.0" class="fg-t fg-c fg-s fg-b">Khách gửi</text><rect x="160" y="56" width="98" height="56" rx="8" class="fg-box"/><text x="209.0" y="89.0" class="fg-t fg-c fg-s fg-b">Chi nhánh A</text><rect x="310" y="56" width="98" height="56" rx="8" class="fg-acc"/><text x="359.0" y="89.0" class="fg-t fg-c fg-s fg-b fg-on">Hội sở / ALM</text><rect x="460" y="56" width="98" height="56" rx="8" class="fg-box"/><text x="509.0" y="89.0" class="fg-t fg-c fg-s fg-b">Chi nhánh B</text><rect x="610" y="56" width="98" height="56" rx="8" class="fg-box"/><text x="659.0" y="89.0" class="fg-t fg-c fg-s fg-b">Khách vay</text><line x1="110" y1="84.0" x2="156" y2="84.0" class="fg-ln" marker-end="url(#ftp-a)"/><text x="133.0" y="76.0" class="fg-t fg-c fg-s fg-b fg-tacc">4%</text><line x1="260" y1="84.0" x2="306" y2="84.0" class="fg-ln" marker-end="url(#ftp-a)"/><text x="283.0" y="76.0" class="fg-t fg-c fg-s fg-b fg-tacc">FTP 5%</text><line x1="410" y1="84.0" x2="456" y2="84.0" class="fg-ln" marker-end="url(#ftp-a)"/><text x="433.0" y="76.0" class="fg-t fg-c fg-s fg-b fg-tacc">FTP 6%</text><line x1="560" y1="84.0" x2="606" y2="84.0" class="fg-ln" marker-end="url(#ftp-a)"/><text x="583.0" y="76.0" class="fg-t fg-c fg-s fg-b fg-tacc">9%</text><line x1="209.0" y1="112" x2="209.0" y2="128" class="fg-lnd"/><rect x="154" y="130" width="110" height="44" rx="6" class="fg-accs"/><text x="209.0" y="149" class="fg-t fg-c fg-s fg-m">giữ</text><text x="209.0" y="166" class="fg-t fg-c fg-s fg-b">5% − 4% = 1%</text><line x1="359.0" y1="112" x2="359.0" y2="128" class="fg-lnd"/><rect x="304" y="130" width="110" height="44" rx="6" class="fg-accs"/><text x="359.0" y="149" class="fg-t fg-c fg-s fg-m">giữ</text><text x="359.0" y="166" class="fg-t fg-c fg-s fg-b">6% − 5% = 1%</text><line x1="509.0" y1="112" x2="509.0" y2="128" class="fg-lnd"/><rect x="454" y="130" width="110" height="44" rx="6" class="fg-accs"/><text x="509.0" y="149" class="fg-t fg-c fg-s fg-m">giữ</text><text x="509.0" y="166" class="fg-t fg-c fg-s fg-b">9% − 6% = 3%</text><text x="10" y="196" class="fg-t fg-s">Cộng lại: 9% − 4% = 5% = 1% + 1% + 3%. Không đồng nào của NII bị mất đi hay tính hai lần.</text><text x="10" y="216" class="fg-t fg-s fg-m">Phần hội sở giữ là phần bù kỳ hạn và rủi ro lãi suất mà ALM gánh. Giá FTP là ví dụ giả định.</text></svg>
+<figcaption>FTP: hội sở mua tiền gửi và bán vốn cho khoản vay theo giá nội bộ, nên tiền gửi cũng có lợi nhuận.</figcaption></figure>
 <p>Ba hệ quả mà người dựng dashboard hiệu quả chi nhánh <strong>bắt buộc</strong> phải biết:</p>
 <ol>
 <li><strong>Tiền gửi cũng có lợi nhuận.</strong> Không có FTP thì một chi nhánh huy động giỏi trông như chỉ toàn chi
@@ -1630,6 +1838,32 @@ tích là "chuẩn ngành" là trốn trách nhiệm.</p>
 </tr>
 </tbody>
 </table></div>
+<figure class="fig"><svg aria-label="Năm nhóm nợ theo số ngày quá hạn và tỷ lệ dự phòng cụ thể tương ứng." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" role="img"><title>Năm nhóm nợ và tỷ lệ dự phòng cụ thể</title><style>
+.fg-t{fill:var(--ink,#172224);font:500 14px var(--sans,'Be Vietnam Pro',system-ui,sans-serif)}
+.fg-b{font-weight:600}
+.fg-m{fill:var(--muted,#56676A)}
+.fg-s{font-size:12.5px}
+.fg-l{font-size:16px}
+.fg-c{text-anchor:middle}
+.fg-e{text-anchor:end}
+.fg-box{fill:var(--surface,#fff);stroke:var(--rule,#D9E1E1);stroke-width:1.5}
+.fg-gray{fill:var(--code-bg,#EBF0F0);stroke:var(--rule,#D9E1E1);stroke-width:1.2}
+.fg-acc{fill:var(--accent,#0F5F63)}
+.fg-accs{fill:var(--accent-soft,#DCEAEA);stroke:var(--accent,#0F5F63);stroke-width:1.2}
+.fg-neg{fill:var(--t-bay,#96460A)}
+.fg-negs{fill:var(--t-bay-bg,#FBE9D8);stroke:var(--t-bay,#96460A);stroke-width:1.2}
+.fg-warns{fill:var(--warn-bg,#FDF3E4);stroke:var(--warn-rule,#D98E2B);stroke-width:1.5}
+.fg-ser2{fill:var(--muted,#56676A)}
+.fg-on{fill:var(--surface,#fff)}
+.fg-tacc{fill:var(--accent,#0F5F63)}
+.fg-tneg{fill:var(--t-bay,#96460A)}
+.fg-ln{stroke:var(--muted,#56676A);stroke-width:1.6;fill:none}
+.fg-lnd{stroke:var(--muted,#56676A);stroke-width:1;fill:none;stroke-dasharray:3 3}
+.fg-lna{stroke:var(--accent,#0F5F63);stroke-width:2;fill:none}
+.fg-lnn{stroke:var(--t-bay,#96460A);stroke-width:2;fill:none}
+.fg-arr{fill:var(--muted,#56676A)}
+</style><defs></defs><path d="M294 38V26H710V38" class="fg-lnn"/><text x="502.0" y="18" class="fg-t fg-c fg-b fg-tneg">Nợ xấu (NPL) = nhóm 3 + 4 + 5</text><rect x="10" y="48" width="132" height="92" rx="8" class="fg-box"/><text x="76.0" y="70" class="fg-t fg-c fg-b">Nhóm 1</text><text x="76.0" y="90" class="fg-t fg-c fg-s">Đủ tiêu chuẩn</text><text x="76.0" y="128" class="fg-t fg-c fg-s fg-b fg-m">&lt; 10 ngày</text><line x1="20" y1="292" x2="132" y2="292" class="fg-lnd"/><text x="76.0" y="284.0" class="fg-t fg-c fg-b fg-l">0%</text><rect x="152" y="48" width="132" height="92" rx="8" class="fg-box"/><text x="218.0" y="70" class="fg-t fg-c fg-b">Nhóm 2</text><text x="218.0" y="90" class="fg-t fg-c fg-s">Cần chú ý</text><text x="218.0" y="128" class="fg-t fg-c fg-s fg-b fg-m">10–90 ngày</text><rect x="180" y="286.5" width="76" height="5.5" rx="3" class="fg-ser2"/><line x1="162" y1="292" x2="274" y2="292" class="fg-lnd"/><text x="218.0" y="278.5" class="fg-t fg-c fg-b fg-l">5%</text><rect x="294" y="48" width="132" height="92" rx="8" class="fg-negs"/><text x="360.0" y="70" class="fg-t fg-c fg-b">Nhóm 3</text><text x="360.0" y="90" class="fg-t fg-c fg-s">Dưới tiêu chuẩn</text><text x="360.0" y="128" class="fg-t fg-c fg-s fg-b fg-m">91–180 ngày</text><rect x="322" y="270.0" width="76" height="22.0" rx="3" class="fg-neg"/><line x1="304" y1="292" x2="416" y2="292" class="fg-lnd"/><text x="360.0" y="262.0" class="fg-t fg-c fg-b fg-l">20%</text><rect x="436" y="48" width="132" height="92" rx="8" class="fg-negs"/><text x="502.0" y="70" class="fg-t fg-c fg-b">Nhóm 4</text><text x="502.0" y="90" class="fg-t fg-c fg-s">Nghi ngờ</text><text x="502.0" y="128" class="fg-t fg-c fg-s fg-b fg-m">181–360 ngày</text><rect x="464" y="237.0" width="76" height="55.0" rx="3" class="fg-neg"/><line x1="446" y1="292" x2="558" y2="292" class="fg-lnd"/><text x="502.0" y="229.0" class="fg-t fg-c fg-b fg-l">50%</text><rect x="578" y="48" width="132" height="92" rx="8" class="fg-negs"/><text x="644.0" y="70" class="fg-t fg-c fg-b">Nhóm 5</text><text x="644.0" y="90" class="fg-t fg-c fg-s">Có khả năng</text><text x="644.0" y="106" class="fg-t fg-c fg-s">mất vốn</text><text x="644.0" y="128" class="fg-t fg-c fg-s fg-b fg-m">&gt; 360 ngày</text><rect x="606" y="182.0" width="76" height="110.0" rx="3" class="fg-neg"/><line x1="588" y1="292" x2="700" y2="292" class="fg-lnd"/><text x="644.0" y="174.0" class="fg-t fg-c fg-b fg-l">100%</text><text x="10" y="168" class="fg-t fg-b fg-s">Tỷ lệ dự phòng cụ thể</text><text x="10" y="324" class="fg-t fg-s fg-m">Độ rộng các cột không theo tỷ lệ thời gian. Dự phòng cụ thể tính trên (dư nợ − tài sản bảo đảm được khấu trừ).</text></svg>
+<figcaption>Năm nhóm nợ theo số ngày quá hạn và tỷ lệ dự phòng cụ thể tương ứng.</figcaption></figure>
 <p><strong>Nợ xấu (NPL) = nhóm 3 + 4 + 5.</strong></p>
 <p>Bảng trên chỉ ghi điều kiện <strong>số ngày quá hạn</strong>, nhưng đó không phải con đường duy nhất vào một nhóm. Hai
 quy tắc nữa quyết định hình dạng dữ liệu:</p>
@@ -2012,6 +2246,32 @@ rõ, sẽ làm hai người tính cùng một chỉ số ra hai con số khác n
 </tr>
 </tbody>
 </table></div>
+<figure class="fig"><svg aria-label="Quý, luỹ kế và trượt 12 tháng trên cùng một trục thời gian, kèm công thức quy đổi khi nguồn chỉ có số luỹ kế." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" role="img"><title>Quý, luỹ kế và trượt 12 tháng trên cùng một trục thời gian</title><style>
+.fg-t{fill:var(--ink,#172224);font:500 14px var(--sans,'Be Vietnam Pro',system-ui,sans-serif)}
+.fg-b{font-weight:600}
+.fg-m{fill:var(--muted,#56676A)}
+.fg-s{font-size:12.5px}
+.fg-l{font-size:16px}
+.fg-c{text-anchor:middle}
+.fg-e{text-anchor:end}
+.fg-box{fill:var(--surface,#fff);stroke:var(--rule,#D9E1E1);stroke-width:1.5}
+.fg-gray{fill:var(--code-bg,#EBF0F0);stroke:var(--rule,#D9E1E1);stroke-width:1.2}
+.fg-acc{fill:var(--accent,#0F5F63)}
+.fg-accs{fill:var(--accent-soft,#DCEAEA);stroke:var(--accent,#0F5F63);stroke-width:1.2}
+.fg-neg{fill:var(--t-bay,#96460A)}
+.fg-negs{fill:var(--t-bay-bg,#FBE9D8);stroke:var(--t-bay,#96460A);stroke-width:1.2}
+.fg-warns{fill:var(--warn-bg,#FDF3E4);stroke:var(--warn-rule,#D98E2B);stroke-width:1.5}
+.fg-ser2{fill:var(--muted,#56676A)}
+.fg-on{fill:var(--surface,#fff)}
+.fg-tacc{fill:var(--accent,#0F5F63)}
+.fg-tneg{fill:var(--t-bay,#96460A)}
+.fg-ln{stroke:var(--muted,#56676A);stroke-width:1.6;fill:none}
+.fg-lnd{stroke:var(--muted,#56676A);stroke-width:1;fill:none;stroke-dasharray:3 3}
+.fg-lna{stroke:var(--accent,#0F5F63);stroke-width:2;fill:none}
+.fg-lnn{stroke:var(--t-bay,#96460A);stroke-width:2;fill:none}
+.fg-arr{fill:var(--muted,#56676A)}
+</style><defs></defs><line x1="45" y1="40" x2="463" y2="40" class="fg-ln"/><text x="254.0" y="32" class="fg-t fg-c fg-s fg-b fg-m">Năm trước</text><line x1="469" y1="40" x2="675" y2="40" class="fg-ln"/><text x="572.0" y="32" class="fg-t fg-c fg-s fg-b fg-m">Năm nay</text><rect x="45" y="62" width="100" height="40" rx="6" class="fg-box"/><text x="95.0" y="88" class="fg-t fg-c fg-b">Q1</text><rect x="151" y="62" width="100" height="40" rx="6" class="fg-box"/><text x="201.0" y="88" class="fg-t fg-c fg-b">Q2</text><rect x="257" y="62" width="100" height="40" rx="6" class="fg-box"/><text x="307.0" y="88" class="fg-t fg-c fg-b">Q3</text><rect x="363" y="62" width="100" height="40" rx="6" class="fg-box"/><text x="413.0" y="88" class="fg-t fg-c fg-b">Q4</text><rect x="469" y="62" width="100" height="40" rx="6" class="fg-box"/><text x="519.0" y="88" class="fg-t fg-c fg-b">Q1</text><rect x="575" y="62" width="100" height="40" rx="6" class="fg-box"/><text x="625.0" y="88" class="fg-t fg-c fg-b">Q2</text><rect x="575" y="128" width="100" height="24" rx="4" class="fg-acc"/><text x="583" y="145" class="fg-t fg-s fg-b fg-on">Quý</text><text x="567" y="145" class="fg-t fg-s fg-m fg-e">chỉ ba tháng đó</text><rect x="469" y="166" width="206" height="24" rx="4" class="fg-ser2"/><text x="477" y="183" class="fg-t fg-s fg-b fg-on">Luỹ kế (YTD)</text><text x="461" y="183" class="fg-t fg-s fg-m fg-e">từ đầu năm đến hết kỳ — số công bố thường là loại này</text><rect x="257" y="204" width="418" height="24" rx="4" class="fg-neg"/><text x="265" y="221" class="fg-t fg-s fg-b fg-on">Trượt 12 tháng (TTM)</text><text x="249" y="221" class="fg-t fg-s fg-m fg-e">bốn quý gần nhất — bỏ mùa vụ</text><rect x="10" y="256" width="700" height="60" rx="6" class="fg-gray"/><text x="24" y="280" class="fg-t fg-s fg-b">Q2 = luỹ kế 6 tháng − luỹ kế 3 tháng</text><text x="24" y="302" class="fg-t fg-s fg-b">TTM = luỹ kế kỳ này + cả năm trước − luỹ kế cùng kỳ năm trước</text></svg>
+<figcaption>Quý, luỹ kế và trượt 12 tháng trên cùng một trục thời gian, kèm công thức quy đổi khi nguồn chỉ có số luỹ kế.</figcaption></figure>
 <p>⚠️ Bảng tóm tắt và bản trình bày cho nhà đầu tư (deck) ở Việt Nam thường chỉ có số <strong>luỹ kế</strong> — bảng
 kết quả kinh doanh của VCB trong deck Q2/2026 là ví dụ. Khi nguồn <strong>chỉ có luỹ kế</strong> thì muốn có số quý phải
 <strong>lấy hiệu hai kỳ luỹ kế liền nhau</strong>: <code>Q2 = 6 tháng − 3 tháng</code> (kiểm thêm xem kỳ trước có bị trình bày lại).
@@ -2861,6 +3121,32 @@ hoặc bình quân nhóm ngân hàng niêm yết.</p>
 <p>Phần 1–10 trả lời <em>"ngành là gì"</em>. Phần này trả lời câu đến ngay sau đó trong công việc thật: <strong>nhận một
 câu hỏi phân tích thì làm theo thứ tự nào?</strong> Hai việc làm trước khi mở dữ liệu (11.0), rồi năm bước chẩn
 đoán khi câu hỏi là <em>"vì sao chỉ số X tăng / giảm?"</em> (11.1–11.6).</p>
+<figure class="fig"><svg aria-label="Thứ tự làm khi một chỉ số biến động: gắn quyết định, năm bước chẩn đoán, rồi năm câu tự hỏi trước khi gửi kết luận." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" width="720" height="290" role="img"><title>Năm bước chẩn đoán khi một con số biến động</title><style>
+.fg-t{fill:var(--ink,#172224);font:500 14px var(--sans,'Be Vietnam Pro',system-ui,sans-serif)}
+.fg-b{font-weight:600}
+.fg-m{fill:var(--muted,#56676A)}
+.fg-s{font-size:12.5px}
+.fg-l{font-size:16px}
+.fg-c{text-anchor:middle}
+.fg-e{text-anchor:end}
+.fg-box{fill:var(--surface,#fff);stroke:var(--rule,#D9E1E1);stroke-width:1.5}
+.fg-gray{fill:var(--code-bg,#EBF0F0);stroke:var(--rule,#D9E1E1);stroke-width:1.2}
+.fg-acc{fill:var(--accent,#0F5F63)}
+.fg-accs{fill:var(--accent-soft,#DCEAEA);stroke:var(--accent,#0F5F63);stroke-width:1.2}
+.fg-neg{fill:var(--t-bay,#96460A)}
+.fg-negs{fill:var(--t-bay-bg,#FBE9D8);stroke:var(--t-bay,#96460A);stroke-width:1.2}
+.fg-warns{fill:var(--warn-bg,#FDF3E4);stroke:var(--warn-rule,#D98E2B);stroke-width:1.5}
+.fg-ser2{fill:var(--muted,#56676A)}
+.fg-on{fill:var(--surface,#fff)}
+.fg-tacc{fill:var(--accent,#0F5F63)}
+.fg-tneg{fill:var(--t-bay,#96460A)}
+.fg-ln{stroke:var(--muted,#56676A);stroke-width:1.6;fill:none}
+.fg-lnd{stroke:var(--muted,#56676A);stroke-width:1;fill:none;stroke-dasharray:3 3}
+.fg-lna{stroke:var(--accent,#0F5F63);stroke-width:2;fill:none}
+.fg-lnn{stroke:var(--t-bay,#96460A);stroke-width:2;fill:none}
+.fg-arr{fill:var(--muted,#56676A)}
+</style><defs><marker id="nb-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fg-arr"/></marker></defs><rect x="10" y="8" width="700" height="44" rx="8" class="fg-gray"/><text x="360" y="28" class="fg-t fg-c fg-b fg-s">Trước khi mở dữ liệu (11.0)</text><text x="360" y="45" class="fg-t fg-c fg-s fg-m">gắn câu hỏi với một quyết định · xếp câu hỏi vào một loại bài toán</text><line x1="360" y1="54" x2="360" y2="78" class="fg-ln" marker-end="url(#nb-a)"/><rect x="10.0" y="84" width="130" height="116" rx="8" class="fg-accs"/><rect x="20.0" y="94" width="52" height="20" rx="10" class="fg-acc"/><text x="46.0" y="108.5" class="fg-t fg-c fg-s fg-b fg-on">Bước 0</text><text x="130.0" y="108.5" class="fg-t fg-e fg-s fg-m">11.1</text><text x="75.0" y="142" class="fg-t fg-c fg-b fg-l">Kiểm số</text><text x="75.0" y="164" class="fg-t fg-c fg-s">đúng và so được</text><text x="75.0" y="181" class="fg-t fg-c fg-s">không?</text><line x1="141.0" y1="142" x2="151.5" y2="142" class="fg-ln" marker-end="url(#nb-a)"/><rect x="152.5" y="84" width="130" height="116" rx="8" class="fg-accs"/><rect x="162.5" y="94" width="52" height="20" rx="10" class="fg-acc"/><text x="188.5" y="108.5" class="fg-t fg-c fg-s fg-b fg-on">Bước 1</text><text x="272.5" y="108.5" class="fg-t fg-e fg-s fg-m">11.2</text><text x="217.5" y="142" class="fg-t fg-c fg-b fg-l">Tách</text><text x="217.5" y="164" class="fg-t fg-c fg-s">bốn phép tách</text><text x="217.5" y="181" class="fg-t fg-c fg-s">chuẩn của ngành</text><line x1="283.5" y1="142" x2="294.0" y2="142" class="fg-ln" marker-end="url(#nb-a)"/><rect x="295.0" y="84" width="130" height="116" rx="8" class="fg-accs"/><rect x="305.0" y="94" width="52" height="20" rx="10" class="fg-acc"/><text x="331.0" y="108.5" class="fg-t fg-c fg-s fg-b fg-on">Bước 2</text><text x="415.0" y="108.5" class="fg-t fg-e fg-s fg-m">11.3</text><text x="360.0" y="142" class="fg-t fg-c fg-b fg-l">Khoanh</text><text x="360.0" y="164" class="fg-t fg-c fg-s">cắt theo</text><text x="360.0" y="181" class="fg-t fg-c fg-s">chiều nào?</text><line x1="426.0" y1="142" x2="436.5" y2="142" class="fg-ln" marker-end="url(#nb-a)"/><rect x="437.5" y="84" width="130" height="116" rx="8" class="fg-accs"/><rect x="447.5" y="94" width="52" height="20" rx="10" class="fg-acc"/><text x="473.5" y="108.5" class="fg-t fg-c fg-s fg-b fg-on">Bước 3</text><text x="557.5" y="108.5" class="fg-t fg-e fg-s fg-m">11.4</text><text x="502.5" y="142" class="fg-t fg-c fg-b fg-l">Của ngành</text><text x="502.5" y="164" class="fg-t fg-c fg-s">hay của mình?</text><line x1="568.5" y1="142" x2="579.0" y2="142" class="fg-ln" marker-end="url(#nb-a)"/><rect x="580.0" y="84" width="130" height="116" rx="8" class="fg-accs"/><rect x="590.0" y="94" width="52" height="20" rx="10" class="fg-acc"/><text x="616.0" y="108.5" class="fg-t fg-c fg-s fg-b fg-on">Bước 4</text><text x="700.0" y="108.5" class="fg-t fg-e fg-s fg-m">11.5</text><text x="645.0" y="142" class="fg-t fg-c fg-b fg-l">Chạm đáy</text><text x="645.0" y="164" class="fg-t fg-c fg-s">hỏi “vì sao” đến</text><text x="645.0" y="181" class="fg-t fg-c fg-s">khi dừng được</text><line x1="360" y1="204" x2="360" y2="228" class="fg-ln" marker-end="url(#nb-a)"/><rect x="10" y="232" width="700" height="44" rx="8" class="fg-gray"/><text x="360" y="252" class="fg-t fg-c fg-b fg-s">Trước khi gửi kết luận (11.6): năm câu tự hỏi</text><text x="360" y="269" class="fg-t fg-c fg-s fg-m">câu trả lời phải quay về đúng quyết định đã gắn ở đầu</text></svg>
+<figcaption>Thứ tự làm khi một chỉ số biến động: gắn quyết định, năm bước chẩn đoán, rồi năm câu tự hỏi trước khi gửi kết luận.</figcaption></figure>
 <h3 id="110-truoc-khi-mo-du-lieu-gan-quyet-inh-xep-loai-bai-toan">11.0 Trước khi mở dữ liệu — gắn quyết định, xếp loại bài toán</h3>
 <p><strong>Việc 1 — Gắn câu hỏi với một quyết định.</strong> Hỏi lại người giao việc: <em>"Biết câu trả lời rồi thì anh/chị
 sẽ làm gì khác đi?"</em> Không có quyết định nào phía sau thì đó là việc báo cáo, chưa phải việc phân tích. Câu
@@ -2965,22 +3251,22 @@ nhóm nào"</em>.</p>
 trước/sau mà không có nhóm đối chứng thì không tách được tác động của chiến dịch khỏi mùa vụ (6.5) và mặt
 bằng lãi suất.</p>
 </blockquote>
-<p><strong>MECE trong thực tế.</strong> MECE theo khái niệm (<em>"do giá, do đối thủ, do sản phẩm…"</em>) rất dễ trùng và sót mà
-không ai nhận ra. Người làm số có hai cây gần như tự động MECE — luôn bắt đầu từ hai cây này:</p>
-<ul>
-<li><strong>Cây công thức</strong> — MECE vì là phép toán: bốn phép tách chuẩn ở 11.2.</li>
-<li><strong>Cây chiều cắt</strong> — MECE khi mỗi dòng ở grain đang cắt thuộc đúng một nhóm: 11.3.</li>
-</ul>
-<p>Cây giả thuyết theo khái niệm chỉ dùng <strong>sau</strong> hai cây đó, để giải thích <em>vì sao</em> ở đúng chỗ chúng đã chỉ
-ra (11.5), nên nhỏ và dễ làm hơn nhiều.</p>
-<p>Tự kiểm MECE bằng <strong>hai</strong> phép, vì một phép không đủ:</p>
+<p><strong>Chia nhỏ một câu hỏi cho khỏi trùng, khỏi sót (MECE).</strong> Chia theo hai cách, theo thứ tự này:</p>
 <ol>
-<li><strong>Cộng các nhánh có ra đúng tổng không?</strong> Cần, nhưng chưa đủ: phần trùng và phần sót có thể bù trừ
-   nhau mà tổng vẫn khớp.</li>
-<li><strong>Khoá có trùng ở grain đang cắt không?</strong> Ở grain khách hàng, chiều <em>sản phẩm</em> hay <em>chi nhánh</em> không
-   MECE, vì một khách có nhiều sản phẩm, nhiều chi nhánh — cộng theo chiều đó là nhân dòng (bẫy #15).</li>
+<li><strong>Chia theo công thức</strong> — luôn đủ và không trùng vì là phép toán. Bốn phép tách chuẩn ở 11.2.</li>
+<li><strong>Chia theo chiều cắt</strong> (chi nhánh, sản phẩm, kỳ hạn…) — đủ và không trùng khi mỗi dòng dữ liệu ở
+   grain đang cắt thuộc đúng một nhóm: 11.3.</li>
 </ol>
-<p>Với <strong>tỷ lệ</strong>, các nhánh không cộng thẳng ra tổng: tách thành hiệu ứng <strong>cơ cấu</strong> (tỷ trọng các nhóm đổi)
+<p>Chỉ sau hai bước đó mới lập giả thuyết để giải thích <em>vì sao</em> ở đúng chỗ đã khoanh ra (11.5). Lúc ấy
+cây giả thuyết nhỏ, dễ làm.</p>
+<p><strong>Kiểm lại bằng hai phép:</strong></p>
+<ol>
+<li><strong>Cộng các nhánh có ra đúng tổng không?</strong> Phép này cần nhưng chưa đủ, vì phần trùng và phần sót có thể
+   bù trừ nhau mà tổng vẫn khớp.</li>
+<li><strong>Khoá có trùng ở grain đang cắt không?</strong> Ở grain khách hàng, chiều <em>sản phẩm</em> hay <em>chi nhánh</em> không
+   chia được: một khách có nhiều sản phẩm, nhiều chi nhánh, nên cộng theo chiều đó là nhân dòng (bẫy #15).</li>
+</ol>
+<p><strong>Với tỷ lệ,</strong> các nhánh không cộng thẳng ra tổng. Tách thành hiệu ứng <strong>cơ cấu</strong> (tỷ trọng các nhóm đổi)
 và hiệu ứng <strong>tỷ lệ</strong> (tỷ lệ trong từng nhóm đổi).</p>
 <p><strong>Khi câu hỏi là "vì sao" — năm bước.</strong> Đây là loại gặp nhiều nhất. Thứ tự là điều quan trọng nhất, vì
 mỗi bước chặn một loại sai mà các bước sau không sửa được:</p>
@@ -3112,6 +3398,32 @@ như mọi câu "vì sao" đều bắt đầu bằng một trong ba. Phép tách
 "thu khác" — khoản đánh giá lại tài sản không lặp lại (3.5, bẫy #9). Các cấu phần cộng lại ra +7.329,
 lệch 1 tỷ do deck làm tròn từng dòng.</p>
 </blockquote>
+<figure class="fig"><svg aria-label="Ví dụ tách theo tầng: LNTT của VCB tăng +7.328 tỷ, trong đó phần lớn thu ngoài lãi là khoản không lặp lại." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 366" width="720" height="366" role="img"><title>Cầu nối tăng trưởng lợi nhuận trước thuế của VCB</title><style>
+.fg-t{fill:var(--ink,#172224);font:500 14px var(--sans,'Be Vietnam Pro',system-ui,sans-serif)}
+.fg-b{font-weight:600}
+.fg-m{fill:var(--muted,#56676A)}
+.fg-s{font-size:12.5px}
+.fg-l{font-size:16px}
+.fg-c{text-anchor:middle}
+.fg-e{text-anchor:end}
+.fg-box{fill:var(--surface,#fff);stroke:var(--rule,#D9E1E1);stroke-width:1.5}
+.fg-gray{fill:var(--code-bg,#EBF0F0);stroke:var(--rule,#D9E1E1);stroke-width:1.2}
+.fg-acc{fill:var(--accent,#0F5F63)}
+.fg-accs{fill:var(--accent-soft,#DCEAEA);stroke:var(--accent,#0F5F63);stroke-width:1.2}
+.fg-neg{fill:var(--t-bay,#96460A)}
+.fg-negs{fill:var(--t-bay-bg,#FBE9D8);stroke:var(--t-bay,#96460A);stroke-width:1.2}
+.fg-warns{fill:var(--warn-bg,#FDF3E4);stroke:var(--warn-rule,#D98E2B);stroke-width:1.5}
+.fg-ser2{fill:var(--muted,#56676A)}
+.fg-on{fill:var(--surface,#fff)}
+.fg-tacc{fill:var(--accent,#0F5F63)}
+.fg-tneg{fill:var(--t-bay,#96460A)}
+.fg-ln{stroke:var(--muted,#56676A);stroke-width:1.6;fill:none}
+.fg-lnd{stroke:var(--muted,#56676A);stroke-width:1;fill:none;stroke-dasharray:3 3}
+.fg-lna{stroke:var(--accent,#0F5F63);stroke-width:2;fill:none}
+.fg-lnn{stroke:var(--t-bay,#96460A);stroke-width:2;fill:none}
+.fg-arr{fill:var(--muted,#56676A)}
+</style><defs></defs><text x="10" y="20" class="fg-t fg-s fg-m">VCB, 6 tháng 2026 so với 6 tháng 2025, tỷ VND</text><text x="188" y="64" class="fg-t fg-e fg-s">Δ Thu nhập lãi thuần</text><rect x="200.0" y="46" width="254.961" height="28" rx="3" class="fg-accs"/><text x="462.961" y="65" class="fg-t fg-s fg-b">+8.946</text><text x="188" y="114" class="fg-t fg-e fg-s">Δ Thu ngoài lãi</text><rect x="454.961" y="96" width="10.6305" height="28" rx="3" class="fg-accs"/><rect x="465.5915" y="96" width="88.35000000000001" height="28" rx="3" class="fg-warns"/><text x="561.9415" y="115" class="fg-t fg-s fg-b">+3.473</text><text x="188" y="164" class="fg-t fg-e fg-s">− Δ Chi phí hoạt động</text><rect x="449.7455" y="146" width="104.196" height="28" rx="3" class="fg-neg"/><text x="561.9415" y="165" class="fg-t fg-s fg-b fg-tneg">−3.656</text><text x="188" y="214" class="fg-t fg-e fg-s">− Δ Dự phòng</text><rect x="408.8765" y="196" width="40.869" height="28" rx="3" class="fg-neg"/><text x="457.7455" y="215" class="fg-t fg-s fg-b fg-tneg">−1.434</text><text x="188" y="264" class="fg-t fg-e fg-s fg-b">= LNTT tăng</text><rect x="200.0" y="246" width="208.87650000000002" height="28" rx="3" class="fg-acc"/><text x="416.8765" y="265" class="fg-t fg-s fg-b">+7.328</text><line x1="200" y1="40" x2="200" y2="282" class="fg-lnd"/><rect x="10" y="294" width="700" height="62" rx="6" class="fg-warns"/><text x="24" y="318" class="fg-t fg-s fg-b">Trong +3.473 tỷ thu ngoài lãi, +3.100 tỷ (89%) là “thu khác” — đánh giá lại, không lặp lại.</text><text x="24" y="338" class="fg-t fg-s">Khối viền vàng trong thanh thứ hai là phần thu khác. Các cấu phần cộng lại +7.329, lệch 1 tỷ do làm tròn.</text></svg>
+<figcaption>Ví dụ tách theo tầng: LNTT của VCB tăng +7.328 tỷ, trong đó phần lớn thu ngoài lãi là khoản không lặp lại.</figcaption></figure>
 <p><strong>b) Tách khối lượng – lãi suất <em>(volume / rate)</em> — cho thu nhập lãi.</strong> NII thay đổi vì <strong>quy mô</strong> tài
 sản thay đổi, hoặc vì <strong>biên</strong> thay đổi:</p>
 <div class="wide"><pre><code>ΔNII  =  (TS bq mới − TS bq cũ) × NIM cũ      ← hiệu ứng khối lượng
@@ -3156,6 +3468,32 @@ thay đổi <strong>cơ cấu tài sản</strong>, không chỉ giá.</p>
 "NII tăng 32%" nghe như một thành tích về giá. Thực tế, hơn một nửa đến từ bảng cân đối to ra — kết luận
 này đứng vững dù chọn quy ước nào.</p>
 </blockquote>
+<figure class="fig"><svg aria-label="Ví dụ tách khối lượng và biên: tỷ trọng hai hiệu ứng đổi theo quy ước thứ tự, nhưng kết luận khối lượng chiếm hơn một nửa thì không đổi." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 276" width="720" height="276" role="img"><title>Tách NII thành hiệu ứng khối lượng và hiệu ứng biên</title><style>
+.fg-t{fill:var(--ink,#172224);font:500 14px var(--sans,'Be Vietnam Pro',system-ui,sans-serif)}
+.fg-b{font-weight:600}
+.fg-m{fill:var(--muted,#56676A)}
+.fg-s{font-size:12.5px}
+.fg-l{font-size:16px}
+.fg-c{text-anchor:middle}
+.fg-e{text-anchor:end}
+.fg-box{fill:var(--surface,#fff);stroke:var(--rule,#D9E1E1);stroke-width:1.5}
+.fg-gray{fill:var(--code-bg,#EBF0F0);stroke:var(--rule,#D9E1E1);stroke-width:1.2}
+.fg-acc{fill:var(--accent,#0F5F63)}
+.fg-accs{fill:var(--accent-soft,#DCEAEA);stroke:var(--accent,#0F5F63);stroke-width:1.2}
+.fg-neg{fill:var(--t-bay,#96460A)}
+.fg-negs{fill:var(--t-bay-bg,#FBE9D8);stroke:var(--t-bay,#96460A);stroke-width:1.2}
+.fg-warns{fill:var(--warn-bg,#FDF3E4);stroke:var(--warn-rule,#D98E2B);stroke-width:1.5}
+.fg-ser2{fill:var(--muted,#56676A)}
+.fg-on{fill:var(--surface,#fff)}
+.fg-tacc{fill:var(--accent,#0F5F63)}
+.fg-tneg{fill:var(--t-bay,#96460A)}
+.fg-ln{stroke:var(--muted,#56676A);stroke-width:1.6;fill:none}
+.fg-lnd{stroke:var(--muted,#56676A);stroke-width:1;fill:none;stroke-dasharray:3 3}
+.fg-lna{stroke:var(--accent,#0F5F63);stroke-width:2;fill:none}
+.fg-lnn{stroke:var(--t-bay,#96460A);stroke-width:2;fill:none}
+.fg-arr{fill:var(--muted,#56676A)}
+</style><defs></defs><text x="10" y="20" class="fg-t fg-s fg-m">VCB: NII 6 tháng 2026 tăng +8.946 tỷ, tách theo hai quy ước</text><text x="10" y="52" class="fg-t fg-s fg-b">Quy ước 1: khối lượng × NIM cũ, biên × tài sản mới</text><rect x="10" y="62" width="403.05164319248826" height="40" rx="4" class="fg-acc"/><rect x="413.05164319248826" y="62" width="296.94835680751174" height="40" rx="4" class="fg-accs"/><text x="22" y="87" class="fg-t fg-s fg-b fg-on">Khối lượng 5.151 · 58%</text><text x="698" y="87" class="fg-t fg-s fg-b fg-e">Biên 3.795 · 42%</text><text x="10" y="138" class="fg-t fg-s fg-b">Quy ước 2: đảo thứ tự</text><rect x="10" y="148" width="449.4020342014083" height="40" rx="4" class="fg-acc"/><rect x="459.4020342014083" y="148" width="250.5979657985917" height="40" rx="4" class="fg-accs"/><text x="22" y="173" class="fg-t fg-s fg-b fg-on">Khối lượng 5.744 · 64%</text><text x="698" y="173" class="fg-t fg-s fg-b fg-e">Biên 3.203 · 36%</text><rect x="10" y="214" width="700" height="52" rx="6" class="fg-warns"/><text x="24" y="236" class="fg-t fg-s fg-b">Khối lượng chiếm 58–64% tuỳ quy ước: hơn một nửa NII tăng đến từ bảng cân đối to ra.</text><text x="24" y="254" class="fg-t fg-s">Kết luận đứng vững dù chọn quy ước nào — vì thế nêu khoảng, không nêu một con số.</text></svg>
+<figcaption>Ví dụ tách khối lượng và biên: tỷ trọng hai hiệu ứng đổi theo quy ước thứ tự, nhưng kết luận khối lượng chiếm hơn một nửa thì không đổi.</figcaption></figure>
 <p><strong>c) Tách tử số – mẫu số — cho mọi tỷ lệ.</strong> NPL, CIR, CASA ratio, LDR đều là phân số; tỷ lệ đổi có thể
 vì tử số, vì mẫu số, hoặc vì cả hai đi ngược chiều. Cách tách: tính lại tỷ lệ kỳ mới <strong>với mẫu số kỳ
 cũ</strong>. Phần chênh so với tỷ lệ cũ là hiệu ứng tử số; phần còn lại là hiệu ứng mẫu số. Ví dụ đầy đủ ở
@@ -3177,6 +3515,32 @@ cho vay:
   Dư nợ cuối = dư nợ đầu + giải ngân − thu nợ gốc − xử lý rủi ro − bán nợ
                ± chênh lệch tỷ giá (dư nợ ngoại tệ)                                  (12.4)
 </code></pre></div>
+<figure class="fig"><svg aria-label="Cân đối dòng: số dư cuối kỳ bằng số dư đầu kỳ cộng gốc vào trừ gốc ra." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 364" width="720" height="364" role="img"><title>Cân đối dòng: số dư cuối kỳ bằng số dư đầu kỳ cộng vào trừ ra</title><style>
+.fg-t{fill:var(--ink,#172224);font:500 14px var(--sans,'Be Vietnam Pro',system-ui,sans-serif)}
+.fg-b{font-weight:600}
+.fg-m{fill:var(--muted,#56676A)}
+.fg-s{font-size:12.5px}
+.fg-l{font-size:16px}
+.fg-c{text-anchor:middle}
+.fg-e{text-anchor:end}
+.fg-box{fill:var(--surface,#fff);stroke:var(--rule,#D9E1E1);stroke-width:1.5}
+.fg-gray{fill:var(--code-bg,#EBF0F0);stroke:var(--rule,#D9E1E1);stroke-width:1.2}
+.fg-acc{fill:var(--accent,#0F5F63)}
+.fg-accs{fill:var(--accent-soft,#DCEAEA);stroke:var(--accent,#0F5F63);stroke-width:1.2}
+.fg-neg{fill:var(--t-bay,#96460A)}
+.fg-negs{fill:var(--t-bay-bg,#FBE9D8);stroke:var(--t-bay,#96460A);stroke-width:1.2}
+.fg-warns{fill:var(--warn-bg,#FDF3E4);stroke:var(--warn-rule,#D98E2B);stroke-width:1.5}
+.fg-ser2{fill:var(--muted,#56676A)}
+.fg-on{fill:var(--surface,#fff)}
+.fg-tacc{fill:var(--accent,#0F5F63)}
+.fg-tneg{fill:var(--t-bay,#96460A)}
+.fg-ln{stroke:var(--muted,#56676A);stroke-width:1.6;fill:none}
+.fg-lnd{stroke:var(--muted,#56676A);stroke-width:1;fill:none;stroke-dasharray:3 3}
+.fg-lna{stroke:var(--accent,#0F5F63);stroke-width:2;fill:none}
+.fg-lnn{stroke:var(--t-bay,#96460A);stroke-width:2;fill:none}
+.fg-arr{fill:var(--muted,#56676A)}
+</style><defs></defs><rect x="30" y="111.0" width="120" height="125.0" rx="4" class="fg-acc"/><text x="90.0" y="103.0" class="fg-t fg-c fg-b">100</text><text x="90.0" y="258" class="fg-t fg-c fg-b fg-s">Số dư đầu kỳ</text><rect x="210" y="61.0" width="120" height="50.0" rx="4" class="fg-accs"/><text x="270.0" y="53.0" class="fg-t fg-c fg-b">+40</text><text x="270.0" y="258" class="fg-t fg-c fg-b fg-s">+ Gốc vào</text><text x="270.0" y="276" class="fg-t fg-c fg-s fg-m">mở mới, gửi thêm</text><text x="270.0" y="291" class="fg-t fg-c fg-s fg-m">lãi nhập gốc khi tái tục</text><rect x="390" y="61.0" width="120" height="37.5" rx="4" class="fg-neg"/><text x="450.0" y="53.0" class="fg-t fg-c fg-b fg-tneg">−30</text><text x="450.0" y="258" class="fg-t fg-c fg-b fg-s">− Gốc ra</text><text x="450.0" y="276" class="fg-t fg-c fg-s fg-m">đáo hạn không tái tục</text><text x="450.0" y="291" class="fg-t fg-c fg-s fg-m">rút trước hạn</text><rect x="570" y="98.5" width="120" height="137.5" rx="4" class="fg-acc"/><text x="630.0" y="90.5" class="fg-t fg-c fg-b">110</text><text x="630.0" y="258" class="fg-t fg-c fg-b fg-s">Số dư cuối kỳ</text><line x1="150" y1="111.0" x2="210" y2="111.0" class="fg-lnd"/><line x1="330" y1="61.0" x2="390" y2="61.0" class="fg-lnd"/><line x1="510" y1="98.5" x2="570" y2="98.5" class="fg-lnd"/><line x1="10" y1="236" x2="710" y2="236" class="fg-ln"/><rect x="10" y="302" width="700" height="50" rx="6" class="fg-warns"/><text x="24" y="324" class="fg-t fg-s fg-b">Gốc chuyển từ sổ cũ sang sổ tái tục có mặt ở cả hai vế → triệt tiêu, không phải tiền mới.</text><text x="24" y="342" class="fg-t fg-s">Cộng (vào − ra) qua các tháng phải khớp chênh lệch số dư giữa hai ngày chốt. Số liệu minh hoạ.</text></svg>
+<figcaption>Cân đối dòng: số dư cuối kỳ bằng số dư đầu kỳ cộng gốc vào trừ gốc ra.</figcaption></figure>
 <p>Phép kiểm đi kèm: cộng (vào − ra) qua các tháng phải <strong>khớp</strong> chênh lệch số dư giữa hai ngày chốt. Khi đã
 đủ các dòng trên — kể cả tỷ giá — thì không có "phần dư" nào hợp lệ: không khớp nghĩa là định nghĩa vào/ra
 đang sai.</p>
